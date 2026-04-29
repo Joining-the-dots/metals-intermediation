@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Metals Intermediation Platform</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+<script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<style>
+  body { font-family: ui-sans-serif, system-ui, sans-serif; }
+  .pipeline-banner { background: linear-gradient(90deg, #1e293b, #334155); }
+</style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+<div id="root"></div>
+
+<script type="text/babel">
+const { useState, useEffect, useMemo } = React;
+
+function App() {
+  const [page, setPage] = useState("pipeline");
+  const [data, setData] = useState({});
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    Promise.all([
+      fetch("../data/companies.json").then(r => r.json()).catch(() => ({})),
+      fetch("../data/verified_memberships.json").then(r => r.json()).catch(() => ({})),
+      fetch("../data/sources.json").then(r => r.json()).catch(() => ({})),
+      fetch("../data/metal_uses.json").then(r => r.json()).catch(() => ({})),
+      fetch("../data/value_chain.json").then(r => r.json()).catch(() => ({})),
+    ]).then(([companies, memberships, sources, uses, chain]) => {
+      setData({ companies, memberships, sources, uses, chain });
+      setLoading(false);
+    });
+  }, []);
+
+  const navItems = [
+    { id: "pipeline", label: "★ Intermediation Pipeline", main: true },
+    { id: "companies", label: "Companies" },
+    { id: "memberships", label: "Verified Memberships" },
+    { id: "sources", label: "Sources" },
+    { id: "metals", label: "Metal Uses" },
+    { id: "value-chain", label: "Value Chain" },
+  ];
+
+  return (
+    <div className="min-h-screen flex">
+      <aside className="w-64 bg-slate-900 text-slate-100 p-4 flex flex-col">
+        <h1 className="text-lg font-bold mb-1">Metals Platform</h1>
+        <p className="text-xs text-slate-400 mb-6">Intermediation & Financing</p>
+        <nav className="flex flex-col gap-1">
+          {navItems.map(item => (
+            <button key={item.id} onClick={() => setPage(item.id)}
+              className={`text-left px-3 py-2 rounded text-sm transition
+                ${page === item.id ? "bg-amber-500 text-slate-900 font-semibold" : "hover:bg-slate-800"}
+                ${item.main && page !== item.id ? "border-l-4 border-amber-500 pl-2 font-semibold" : ""}`}>
+              {item.label}
+            </button>
+          ))}
+          <div className="text-xs text-slate-500 mt-2 px-3">Reference data</div>
+        </nav>
+        <div className="mt-auto text-xs text-slate-500">
+          <p className="mb-1">v0.1 starter</p>
+          <p>{data.companies?.companies?.length ?? "—"} companies</p>
+          <p>{data.memberships?.firms?.length ?? "—"} verified memberships</p>
+          <p>{data.sources?.categories?.reduce((s, c) => s + c.sources.length, 0) ?? "—"} sources</p>
+        </div>
+      </aside>
+      <main className="flex-1 p-8 overflow-auto">
+        {loading ? <p className="text-slate-500">Loading…</p> : <Page page={page} data={data} />}
+      </main>
+    </div>
+  );
+}
+
+function Page({ page, data }) {
+  if (page === "pipeline") return <PipelinePage />;
+  if (page === "companies") return <CompaniesPage data={data.companies} />;
+  if (page === "memberships") return <MembershipsPage data={data.memberships} />;
+  if (page === "sources") return <SourcesPage data={data.sources} />;
+  if (page === "metals") return <MetalsPage data={data.uses} />;
+  if (page === "value-chain") return <ValueChainPage data={data.chain} />;
+  return null;
+}
+
+function PipelinePage() {
+  return (
+    <div>
+      <div className="pipeline-banner text-white p-8 rounded-lg mb-6">
+        <h2 className="text-3xl font-bold">★ Intermediation Pipeline</h2>
+        <p className="mt-2 text-slate-300">The substantive deliverable — own dedicated page. Built next.</p>
+      </div>
+      <div className="bg-white border border-slate-200 rounded-lg p-6">
+        <h3 className="text-lg font-semibold mb-3">Placeholder</h3>
+        <p className="text-slate-700 mb-4">This is where the deal pipeline, counterparty intel, sanctions/KYC checks, cost-curve overlays, and intel-feed integrations will live. The reference data on the left exists to support this page.</p>
+        <p className="text-slate-700 mb-2">See <code className="bg-slate-100 px-2 py-0.5 rounded">docs/intermediation-pipeline.md</code> for the planned spec.</p>
+        <div className="grid grid-cols-5 gap-3 mt-6 text-xs">
+          {["Prospect", "Qualified", "Engaged", "Mandated", "Closing"].map(stage => (
+            <div key={stage} className="bg-slate-100 rounded p-3">
+              <p className="font-semibold text-slate-700">{stage}</p>
+              <p className="text-slate-400 mt-2">—</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function CompaniesPage({ data }) {
+  const [q, setQ] = useState("");
+  const [tag, setTag] = useState("");
+  const companies = data?.companies || [];
+  const useLabels = data?.use_labels || {};
+  const vcLabels = data?.vc_labels || {};
+  const allTags = useMemo(() => Object.keys({...useLabels, ...vcLabels}), [useLabels, vcLabels]);
+
+  const filtered = useMemo(() => companies.filter(c => {
+    if (q) {
+      const hay = (c.name + " " + c.hq_country + " " + c.bullets.join(" ")).toLowerCase();
+      if (!hay.includes(q.toLowerCase())) return false;
+    }
+    if (tag && !c.tags.includes(tag)) return false;
+    return true;
+  }), [companies, q, tag]);
+
+  return (
+    <div>
+      <h2 className="text-2xl font-bold mb-4">Companies <span className="text-slate-500 text-base">({companies.length})</span></h2>
+      <div className="flex gap-3 mb-4">
+        <input className="flex-1 border border-slate-300 rounded px-3 py-2" placeholder="Search name, HQ, description…" value={q} onChange={e => setQ(e.target.value)} />
+        <select className="border border-slate-300 rounded px-3 py-2" value={tag} onChange={e => setTag(e.target.value)}>
+          <option value="">All tags</option>
+          <optgroup label="Metal-uses">
+            {Object.entries(useLabels).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
+          </optgroup>
+          <optgroup label="Value chain">
+            {Object.entries(vcLabels).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
+          </optgroup>
+        </select>
+      </div>
+      <p className="text-sm text-slate-500 mb-2">Showing {filtered.length} of {companies.length}</p>
+      <div className="bg-white border border-slate-200 rounded-lg overflow-hidden">
+        <table className="w-full text-sm">
+          <thead className="bg-slate-100 text-left">
+            <tr><th className="p-3">Name</th><th className="p-3">HQ</th><th className="p-3">Operations</th><th className="p-3">Tags</th></tr>
+          </thead>
+          <tbody>
+            {filtered.slice(0, 200).map((c, i) => (
+              <tr key={i} className="border-t hover:bg-amber-50">
+                <td className="p-3 font-medium">{c.name}<div className="text-xs text-slate-500 mt-1">{c.bullets[0]}</div></td>
+                <td className="p-3 text-slate-700 whitespace-nowrap">{c.hq_country}</td>
+                <td className="p-3 text-slate-700">{c.country_of_operation}</td>
+                <td className="p-3"><div className="flex flex-wrap gap-1">{c.tags.map(t => <span key={t} className="bg-slate-200 text-xs rounded px-2 py-0.5">{t}</span>)}</div></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      {filtered.length > 200 && <p className="text-xs text-slate-500 mt-2">Showing first 200; refine filters to narrow down.</p>}
+    </div>
+  );
+}
+
+function MembershipsPage({ data }) {
+  const [q, setQ] = useState("");
+  const [flag, setFlag] = useState("");
+  const firms = data?.firms || [];
+  const flagOptions = ["LBMA Market Maker", "LBMA Full Member", "LBMA Affiliate",
+    "LBMA Good Delivery Gold", "LBMA Good Delivery Silver", "LPMCL Clearing", "LME Clear",
+    "SBMA", "SGE Main Board", "SGE International Board", "JPX/TOCOM", "SHFE"];
+
+  const filtered = firms.filter(f => {
+    if (q) {
+      const hay = (f.name + " " + (f.aliases || []).join(" ") + " " + f.hq_country).toLowerCase();
+      if (!hay.includes(q.toLowerCase())) return false;
+    }
+    if (flag && !f.memberships?.[flag]) return false;
+    return true;
+  });
+
+  return (
+    <div>
+      <h2 className="text-2xl font-bold mb-4">Verified Memberships <span className="text-slate-500 text-base">({firms.length})</span></h2>
+      <p className="text-sm text-slate-500 mb-4">All entries scraped from official sources (LBMA, LME Clear, LPMCL, SBMA, SGE, SGEI, JPX, SHFE).</p>
+      <div className="flex gap-3 mb-4">
+        <input className="flex-1 border border-slate-300 rounded px-3 py-2" placeholder="Search firm name or alias…" value={q} onChange={e => setQ(e.target.value)} />
+        <select className="border border-slate-300 rounded px-3 py-2" value={flag} onChange={e => setFlag(e.target.value)}>
+          <option value="">All memberships</option>
+          {flagOptions.map(f => <option key={f} value={f}>{f}</option>)}
+        </select>
+      </div>
+      <p className="text-sm text-slate-500 mb-2">Showing {filtered.length}</p>
+      <div className="bg-white border border-slate-200 rounded-lg overflow-hidden">
+        <table className="w-full text-sm">
+          <thead className="bg-slate-100 text-left">
+            <tr><th className="p-3">Name</th><th className="p-3">HQ</th><th className="p-3">LBMA</th><th className="p-3">Memberships</th></tr>
+          </thead>
+          <tbody>
+            {filtered.slice(0, 200).map((f, i) => (
+              <tr key={i} className="border-t hover:bg-amber-50">
+                <td className="p-3 font-medium">{f.name}{f.aliases?.length > 0 && <div className="text-xs text-slate-500 mt-1">aka: {f.aliases.slice(0,2).join(", ")}</div>}</td>
+                <td className="p-3 text-slate-700">{f.hq_country}</td>
+                <td className="p-3 text-slate-700 text-xs">{f.lbma_category}<br/>{f.lbma_type}</td>
+                <td className="p-3"><div className="flex flex-wrap gap-1">{Object.entries(f.memberships || {}).filter(([k,v]) => v && k !== 'LBMA Member').map(([k]) => <span key={k} className="bg-emerald-100 text-emerald-800 text-xs rounded px-2 py-0.5">{k}</span>)}</div></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  );
+}
+
+function SourcesPage({ data }) {
+  const [cat, setCat] = useState("");
+  const [minRel, setMinRel] = useState(1);
+  const allSources = useMemo(() => (data?.categories || []).flatMap(c => c.sources.map(s => ({...s, category: c.name}))), [data]);
+  const filtered = allSources.filter(s => (!cat || s.category === cat) && s.intermediation_relevance >= minRel);
+
+  return (
+    <div>
+      <h2 className="text-2xl font-bold mb-4">Information Sources <span className="text-slate-500 text-base">({allSources.length})</span></h2>
+      <div className="flex gap-3 mb-4">
+        <select className="border border-slate-300 rounded px-3 py-2" value={cat} onChange={e => setCat(e.target.value)}>
+          <option value="">All categories</option>
+          {(data?.categories || []).map(c => <option key={c.name} value={c.name}>{c.name} ({c.sources.length})</option>)}
+        </select>
+        <select className="border border-slate-300 rounded px-3 py-2" value={minRel} onChange={e => setMinRel(parseInt(e.target.value))}>
+          <option value={1}>All relevance</option>
+          <option value={5}>5 only (critical)</option>
+          <option value={4}>4+ (high+)</option>
+          <option value={3}>3+ (medium+)</option>
+        </select>
+      </div>
+      <p className="text-sm text-slate-500 mb-2">Showing {filtered.length}</p>
+      <div className="bg-white border border-slate-200 rounded-lg overflow-hidden">
+        <table className="w-full text-sm">
+          <thead className="bg-slate-100 text-left">
+            <tr><th className="p-3">Source</th><th className="p-3">Category</th><th className="p-3">Access</th><th className="p-3 text-center">Relevance</th></tr>
+          </thead>
+          <tbody>
+            {filtered.sort((a,b) => b.intermediation_relevance - a.intermediation_relevance).slice(0, 100).map((s, i) => {
+              const colour = s.intermediation_relevance === 5 ? "bg-emerald-200" :
+                             s.intermediation_relevance === 4 ? "bg-emerald-100" :
+                             s.intermediation_relevance === 3 ? "bg-amber-100" :
+                             s.intermediation_relevance === 2 ? "bg-orange-100" : "bg-rose-100";
+              return (
+                <tr key={i} className="border-t hover:bg-slate-50">
+                  <td className="p-3"><a href={s.url} target="_blank" rel="noreferrer" className="font-medium text-blue-700 hover:underline">{s.name}</a><div className="text-xs text-slate-500 mt-1">{s.notes}</div></td>
+                  <td className="p-3 text-slate-700 text-xs">{s.category}</td>
+                  <td className="p-3 text-slate-700 text-xs">{s.access}<br/>{s.region}</td>
+                  <td className={`p-3 text-center font-semibold ${colour}`}>{s.intermediation_relevance}</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  );
+}
+
+function MetalsPage({ data }) {
+  const metals = data?.metals || [];
+  return (
+    <div>
+      <h2 className="text-2xl font-bold mb-4">Metal Uses</h2>
+      <div className="grid grid-cols-2 gap-4">
+        {metals.map(m => (
+          <div key={m.metal} className="bg-white border border-slate-200 rounded-lg p-5">
+            <h3 className="text-lg font-bold">{m.metal} <span className="text-amber-600">({m.symbol})</span></h3>
+            <p className="text-xs text-slate-500 mb-3">{m.annual_demand}</p>
+            <p className="text-sm mb-2"><span className="font-semibold">Primary:</span> {m.primary_uses}</p>
+            <p className="text-sm mb-2"><span className="font-semibold">Secondary:</span> {m.secondary_uses}</p>
+            <p className="text-sm text-slate-700"><span className="font-semibold">Drivers:</span> {m.demand_drivers}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+function ValueChainPage({ data }) {
+  const stages = data?.stages || [];
+  return (
+    <div>
+      <h2 className="text-2xl font-bold mb-4">Value Chain</h2>
+      <div className="flex flex-col gap-3">
+        {stages.map(s => (
+          <div key={s.id} className="bg-white border border-slate-200 rounded-lg p-5">
+            <h3 className="text-lg font-bold">{s.stage}</h3>
+            <p className="text-sm text-slate-700 mt-2">{s.description}</p>
+            <p className="text-xs text-slate-500 mt-2"><span className="font-semibold">Examples:</span> {s.examples}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById("root")).render(<App />);
+</script>
+</body>
+</html>

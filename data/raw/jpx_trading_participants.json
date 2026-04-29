@@ -1,0 +1,658 @@
+[
+  {
+    "name": "General Trading Participants",
+    "rest": "Futures, etc. Trading Participants | Government bond futures, etc. Trading Participants | Commodity futures, etc. Trading Participants | Broker Participants | Trade Participants"
+  },
+  {
+    "name": "ABN AMRO Clearing Tokyo Co., Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "AIZAWA SECURITIES CO.,LTD.",
+    "rest": "● |  |  |  |  | "
+  },
+  {
+    "name": "Akatsuki Securities, Inc.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "Ando Securities Co.,Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "Aozora Bank, Ltd.",
+    "rest": " |  | ● |  |  | "
+  },
+  {
+    "name": "ARK SECURITIES CO.,LTD.",
+    "rest": "● |  |  |  |  | "
+  },
+  {
+    "name": "ASAHI YUGYO Co., Ltd.",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "ASTMAX Co., Ltd.",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "Banpu Power Trading G.K.",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "Bansei Securities Co.,Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "Barclays Securities Japan Limited",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "BNP Paribas Securities (Japan) Limited",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "BofA Securities Japan Co.,Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "The Chiba Bank, Ltd.",
+    "rest": " |  | ● |  |  | "
+  },
+  {
+    "name": "Chibagin Securities Co.,Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "China International Capital Corporation Hong Kong Futures Limited*1",
+    "rest": " |  |  |  | ● | "
+  },
+  {
+    "name": "The Chugoku Bank, Limited",
+    "rest": " |  | ● |  |  | "
+  },
+  {
+    "name": "Citadel Securities (Hong Kong) Limited (Remote Trading Participant)",
+    "rest": "● |  |  |  |  | "
+  },
+  {
+    "name": "Citigroup Global Markets Japan Inc.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "CLSA Securities Japan Co., Ltd.",
+    "rest": "● |  |  |  |  | "
+  },
+  {
+    "name": "COMTEX, Ltd.",
+    "rest": " |  |  | ● | ● | "
+  },
+  {
+    "name": "Credit Agricole Securities Asia B.V.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "General Trading Participants",
+    "rest": "Futures, etc. Trading Participants | Government bond futures, etc. Trading Participants | Commodity futures, etc. Trading Participants | Broker Participants | Trade Participants"
+  },
+  {
+    "name": "Daishi Hokuetsu Securities Co., Ltd.",
+    "rest": "● |  |  |  |  | "
+  },
+  {
+    "name": "Daiwa Securities Co.Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "Deutsche Securities Inc.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "DSB Co.,Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "EDF Trading Japan K.K.",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "Eiwa Securities Co.,Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "ElectroRoute Energy Trading Ltd.*2",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "Epoch Capital Pty Ltd.*2",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "erex Co.,Ltd.",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "FFG Securities Co., Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "Fujita Shoten Co.,Ltd.",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "FUJITOMI SECURITIES CO.,LTD.",
+    "rest": " |  |  | ● | ● | "
+  },
+  {
+    "name": "GMO CLICK Securities, Inc.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "Goldman Sachs Japan Co.,Ltd.",
+    "rest": "● | ● |  |  |  | ●"
+  },
+  {
+    "name": "GPSS Engineering Inc.",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "The Gunma Bank, Ltd.",
+    "rest": " |  | ● |  |  | "
+  },
+  {
+    "name": "HACHIJUNI SECURITIES Co., Ltd.",
+    "rest": "● |  |  |  |  | "
+  },
+  {
+    "name": "THE HIKARI SECURITIES CO., LTD.",
+    "rest": "● |  |  |  |  | "
+  },
+  {
+    "name": "Hirota Securities Co.,Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "Holly International Financial Holdings Limited*1",
+    "rest": " |  |  |  | ● | "
+  },
+  {
+    "name": "Hoxsin Bussan CO.,LTD.",
+    "rest": " |  |  | ● | ● | "
+  },
+  {
+    "name": "HSBC Securities (Japan) Co., Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "THE BANK OF FUKUOKA, LTD.",
+    "rest": " |  | ● |  |  | "
+  },
+  {
+    "name": "The Hokuriku Bank, Ltd",
+    "rest": " |  |  |  | ● | "
+  },
+  {
+    "name": "General Trading Participants",
+    "rest": "Futures, etc. Trading Participants | Government bond futures, etc. Trading Participants | Commodity futures, etc. Trading Participants | Broker Participants | Trade Participants"
+  },
+  {
+    "name": "Ichiyoshi Securities Co.,Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "Idemitsu Kosan Co.,Ltd.",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "The Imamura Securities Co.,Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "Interactive Brokers Securities Japan,Inc.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "ITOCHU ENEX CO., LTD.",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "Iwai Cosmo Securities Co.,Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "Jefferies (Japan) Limited",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "JERA Global Markets Co., Ltd.",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "JIA Securities Co., Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "The Joyo Bank, Ltd.",
+    "rest": " |  | ● |  |  | "
+  },
+  {
+    "name": "JPMorgan Securities Japan Co.,Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "KANEMATSU CORPORATION",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "Kimura Securities Co.,Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "The Kosei Securities Co.,Ltd",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "KYOKUTO SECURITIES CO.,LTD.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "The Bank of Kyoto, Ltd.",
+    "rest": " |  | ● |  |  | "
+  },
+  {
+    "name": "Kyowa Securities Co.,Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "Ｊ Trust Global Securities Co.,Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "General Trading Participants",
+    "rest": "Futures, etc. Trading Participants | Government bond futures, etc. Trading Participants | Commodity futures, etc. Trading Participants | Broker Participants | Trade Participants"
+  },
+  {
+    "name": "Leading Securities Co., Ltd.",
+    "rest": "● |  |  |  |  | "
+  },
+  {
+    "name": "Looop Inc",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "Macquarie Capital Securities (Japan) Limited",
+    "rest": "● |  |  |  |  | "
+  },
+  {
+    "name": "Marubeni Corporation",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "Marubeni Energy Corporation.",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "Marubeni Power Retail Corporation.",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "Maruhachi Securities Co.,Ltd.",
+    "rest": "● |  |  |  |  | "
+  },
+  {
+    "name": "MARUKAN CO.,LTD.",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "MARUKUNI SECURITIES CO., LTD.",
+    "rest": "● |  |  |  |  | "
+  },
+  {
+    "name": "Marusan Securities Co.,Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "MATSUI SECURITIES CO.,LTD.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "Mediotec Co.,Ltd",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "MEIWA SECURITIES CO., LTD.",
+    "rest": "● |  |  |  |  | "
+  },
+  {
+    "name": "MIKI SECURITIES CO.,LTD.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "MITA SECURITIES Co.,Ltd",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "Mito Securities Co.,Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "Mitsubishi Corporation",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "Mitsubishi Corporation Energy Co., Ltd.",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "Mitsubishi UFJ Morgan Stanley Securities Co.,Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "Mitsubishi ＵＦＪ eSmart Securities Co.,Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "Mitsui & Co., Ltd.",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "Mitsui Bussan Commodities Ltd*2",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "Mizuho Bank, Ltd.",
+    "rest": " |  | ● |  |  | "
+  },
+  {
+    "name": "Mizuho Securities Co.,Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "Monex,Inc.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "Moomoo Securities Japan Co., Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "Morgan Stanley MUFG Securities Co.,Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "MUFG Bank , Ltd.",
+    "rest": " |  | ● |  | ● | "
+  },
+  {
+    "name": "Munich Re Trading LLC*2",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "Musashi Securities Co.,Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "General Trading Participants",
+    "rest": "Futures, etc. Trading Participants | Government bond futures, etc. Trading Participants | Commodity futures, etc. Trading Participants | Broker Participants | Trade Participants"
+  },
+  {
+    "name": "NAGANO SECURITIES CO.,LTD.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "NAITO SECURITIES CO.,LTD.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "Nakagawa Bussan Co., Ltd.",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "The Nakahara Securities Co.,Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "Natixis Japan Securities Co., Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "New-S Securities CO., Ltd.",
+    "rest": "● |  |  |  |  | "
+  },
+  {
+    "name": "Nichiene Co. Ltd.",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "Nihon Tsusho",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "THE NISHI-NIPPON CITY BANK, LTD.",
+    "rest": " |  | ● |  |  | "
+  },
+  {
+    "name": "NISHIMURA SECURITIES CO ., LTD.",
+    "rest": "● |  |  |  |  | "
+  },
+  {
+    "name": "Nissan Securities Co., Ltd.",
+    "rest": "● | ● |  |  | ● | "
+  },
+  {
+    "name": "Nomura Securities Co.,Ltd.",
+    "rest": "● | ● |  |  |  | ●"
+  },
+  {
+    "name": "North Pacific Securities Co., Ltd.",
+    "rest": "● |  |  |  |  | "
+  },
+  {
+    "name": "Northenergy Inc.",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "Okachi & Co., Ltd.",
+    "rest": " |  |  | ● | ● | "
+  },
+  {
+    "name": "OKACHI SECURITIES CO.,LTD",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "Okamoto",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "OKASAN NIIGATA SECURITIES CO., LTD.",
+    "rest": "● |  |  |  |  | "
+  },
+  {
+    "name": "OKASAN SECURITIES CO.,LTD.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "Okayasu Securities Co.,Ltd.",
+    "rest": "● |  |  |  |  | "
+  },
+  {
+    "name": "Okayasu Shoji Co., Ltd.",
+    "rest": " |  |  | ● | ● | "
+  },
+  {
+    "name": "Phillip Securities Japan,Ltd.",
+    "rest": "● | ● |  |  | ● | "
+  },
+  {
+    "name": "Rakuten Securities,Inc.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "Resona Bank, Limited",
+    "rest": " |  | ● |  |  | "
+  },
+  {
+    "name": "Retela Crea Securities Co.,Ltd.",
+    "rest": "● |  |  |  |  | "
+  },
+  {
+    "name": "General Trading Participants",
+    "rest": "Futures, etc. Trading Participants | Government bond futures, etc. Trading Participants | Commodity futures, etc. Trading Participants | Broker Participants | Trade Participants"
+  },
+  {
+    "name": "The 77 Bank, Ltd.",
+    "rest": " |  | ● |  |  | "
+  },
+  {
+    "name": "SANKO SECURITIES CO.,LTD.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "Santoku Energy Corporation",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "SBI Neotrade Securities Co., Ltd.",
+    "rest": "● | ● |  |  |  | ●"
+  },
+  {
+    "name": "SBI SECURITIES Co.,Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "SBI Shinsei Bank, Limited",
+    "rest": " |  | ● |  |  | "
+  },
+  {
+    "name": "Securities Japan,Inc.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "Shell Japan Limited",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "Shinkin Central Bank",
+    "rest": " |  | ● |  |  | "
+  },
+  {
+    "name": "Shinkin Securities Co.,Ltd.",
+    "rest": "● |  | ● |  |  | "
+  },
+  {
+    "name": "THE SHIZUOKA BANK, LTD.",
+    "rest": " |  | ● |  |  | "
+  },
+  {
+    "name": "The shoko chukin Bank",
+    "rest": " |  | ● |  |  | "
+  },
+  {
+    "name": "Sinanen Co., Ltd.",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "SMBC Nikko Securities Inc.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "Societe Generale Securities Japan Limited",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "SUKAGAWA GAS Co.,Ltd.",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "Sumitomo Corporation",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "Sumitomo Mitsui Banking Corporation",
+    "rest": " |  | ● |  |  | "
+  },
+  {
+    "name": "Sumitomo Mitsui Trust Bank,Limited",
+    "rest": " |  | ● |  |  | "
+  },
+  {
+    "name": "SUNWARD SECURITIES INC.",
+    "rest": " |  |  | ● | ● | "
+  },
+  {
+    "name": "Susquehanna Hong Kong Limited (Remote Trading Participant)",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "SymEnergy Inc.",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "THE TACHIBANA SECURITIES CO.,LTD.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "Tokai Tokyo Securities Co.,Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "TotalEnergies Gas & Power Asia Private Limited*2",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "TOYO SECURITIES CO.,LTD.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "TOYOTA ENERGY CO.,LTD",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "Toyotsu Energy Corporation",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "General Trading Participants",
+    "rest": "Futures, etc. Trading Participants | Government bond futures, etc. Trading Participants | Commodity futures, etc. Trading Participants | Broker Participants | Trade Participants"
+  },
+  {
+    "name": "Webull Securities (Japan) Co. Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "UBS SECURITIES Japan Co., Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "UPDATER, Inc.",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "Yamani Securities Co.,Ltd.",
+    "rest": "● |  |  |  |  | "
+  },
+  {
+    "name": "YAMAWA SECURITIES CO.,LTD.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "The Bank of Yokohama, Ltd.",
+    "rest": " |  | ● |  |  | "
+  },
+  {
+    "name": "Yoshida Oil Co.,Ltd.",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "YUANTA FUTURES CO., LTD.*2",
+    "rest": " |  |  |  |  | ●"
+  },
+  {
+    "name": "The Yutaka Securities Co.,Ltd.",
+    "rest": "● | ● |  |  |  | "
+  },
+  {
+    "name": "YUTAKA TRUSTY SECURITIES CO.,LTD.",
+    "rest": " | ● |  |  | ● | "
+  }
+]

@@ -1,0 +1,582 @@
+[
+  {
+    "name": "ICBC Standard Bank PLC, Singapore Branch",
+    "category": "CATEGORY 1"
+  },
+  {
+    "name": "JP Morgan Chase Bank, N.A.",
+    "category": "CATEGORY 1"
+  },
+  {
+    "name": "United Overseas Bank Limited",
+    "category": "CATEGORY 1"
+  },
+  {
+    "name": "World Gold Council (Singapore) Pte Ltd",
+    "category": "CATEGORY 1"
+  },
+  {
+    "name": "Abaxx Singapore Pte. Ltd.",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Australia and New Zealand Banking Group Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Ashoka Global Sg Pte Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Boroo Pte Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "BR Metals Pte Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Brink's Global Services Pte Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Chow Tai Fook Jewellery Singapore Pte. Ltd.",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Citibank N.A. Singapore",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Clasic Bullion Jewellery Pte Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "CME Group Singapore Operations Pte Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "D'Exchange Pte Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "DBS Bank Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Deutsche Bank Aktiengesellschaft",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Dillon Gage Asia Pte. Ltd.",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "ECO-Mastermelt Pte Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "FinMet Pte Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Global Precious Metals Pte Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "GoldSilver Central Pte Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Heraeus Materials Singapore Pte Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Hua Seng Heng Singapore Pte Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "HydraX Pte Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "J. Rotbart & Co. (Strategic Transactions (Singapore) Pte Ltd)",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Le Freeport Management Pte Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Loomis International (SG) Pte Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Mahesh & Co Pte Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Malca-Amit Singapore Pte Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Marex Spectron Asia Pte Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Metals Focus Singapore Pte Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Metal Market Asia Pte. Ltd.",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Metalor Technologies (Singapore) Pte Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "MIND ID Trading Pte Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "MKS PAMP (Singapore) Pte Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Morgan Stanley Capital Group (Singapore) Pte",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "MTS Gold Global Trading Pte Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Mustafa's Pte Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Oversea-Chinese Banking Corporation Limited",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Phillip Nova Pte Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "SEA Bullion Pte Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Silver Bullion Pte Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Singapore Exchange Limited",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Sino-Platinum Metals (Singapore) Pte Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "SK Jewellery Group Limited",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Standard Chartered Bank (Singapore) Limited",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "StoneX APAC Pte Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Sumitomo Corporation Global Commodities Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "The Singapore Mint",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "The Toronto-Dominion Bank Singapore Branch",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "TXY (Singapore) Private Limited",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "UBS AG",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "YLG Bullion Singapore Pte Ltd",
+    "category": "LOCAL ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "ABC Bullion",
+    "category": "FOREIGN ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "AC Precious Metals Refinery Ltd",
+    "category": "FOREIGN ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "ASAHI METALFINE Inc",
+    "category": "FOREIGN ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "aXedras Group AG",
+    "category": "FOREIGN ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Best Profit Capital Limited",
+    "category": "FOREIGN ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Certiline Srl",
+    "category": "FOREIGN ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "CPC Resources Limited",
+    "category": "FOREIGN ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Derekdoris Limited",
+    "category": "FOREIGN ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "DSV Trading Limited",
+    "category": "FOREIGN ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Eliz Precious Metals Sdn Bhd",
+    "category": "FOREIGN ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Go Capital Growth Sdn Bhd",
+    "category": "FOREIGN ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Gold.com, Inc.",
+    "category": "FOREIGN ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Gold Corporation (trading as The Perth Mint)",
+    "category": "FOREIGN ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Golden Link International Industrial Limited",
+    "category": "FOREIGN ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Golden Phoenix Global Limited",
+    "category": "FOREIGN ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Helveticor AG",
+    "category": "FOREIGN ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Korea Gold Exchange Co., Ltd",
+    "category": "FOREIGN ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Lao Bullion Bank",
+    "category": "FOREIGN ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Matrix Infinitus (Hong Kong) Limited",
+    "category": "FOREIGN ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Nadir Metal Rafineri San Ve Tic AS",
+    "category": "FOREIGN ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Nihon Material Co., Ltd",
+    "category": "FOREIGN ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Phu Nhuan Jewelry Joint Stock Company (PNJ)",
+    "category": "FOREIGN ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "PT Brinks Solutions Indonesia",
+    "category": "FOREIGN ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "PT Hartadinata Abadi, Tbk.",
+    "category": "FOREIGN ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "PT J Resources Asia Pasifik Tbk",
+    "category": "FOREIGN ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "PT Simba Jaya Utama",
+    "category": "FOREIGN ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Public Gold Marketing Sdn Bhd",
+    "category": "FOREIGN ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Rand Refinery (Pty) Ltd",
+    "category": "FOREIGN ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Sun Yip Hong Gold Dealers Ltd",
+    "category": "FOREIGN ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Tak Fung International (HK) Ltd",
+    "category": "FOREIGN ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "The Hongkong and Shanghai Banking Corporation Limited",
+    "category": "FOREIGN ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "The Royal Mint",
+    "category": "FOREIGN ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "World Platinum Investment Council",
+    "category": "FOREIGN ASSOCIATE MEMBERSHIP"
+  },
+  {
+    "name": "Integral Software Singapore Pte Ltd",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Strategic Wealth Preservation (SWP)",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "TXG Bullion Sdn Bhd",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Facebook",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Linkedin",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Twitter",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Terms and Conditions of Use",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Privacy Policy",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Copyright © 2026 Singapore Bullion Market Association",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Mr Bernard Sin",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Regional Director, Greater China",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "MKS PAMP (Singapore) Pte Ltd",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Albert Cheng",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "CHIEF EXECUTIVE OFFICER",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Margaret Wong",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "BUSINESS DIRECTOR",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Fabian Lew",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "MARKETING & COMMUNICATIONS OFFICER",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "He has joined SBMA since February, 2022.",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Ms Crystal Xu",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Vice President",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "TD Securities",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Clara Chang",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "MARKETING & COMMUNICATIONS EXECUTIVE",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Emily Oh",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "OPERATIONS & ADMIN EXECUTIVE",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Lee Jia Yi",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "OPERATIONS & ADMIN EXECUTIVE",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Ms Pawan Nawawattanasub",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "CEO",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "YLG Bullion Singapore Pte Ltd",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Mr Shaokai Fan",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Head of Asia-Pacific (ex China) and Global Head of Central Banks",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "World Gold Council",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Mr Alan Liew",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Head of Bullion & Commodities Trading",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "United Overseas Bank Limited",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Mr KL Yap",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "General Manager, Singapore Refining Business Unit",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Metalor Technologies (Singapore) Pte Ltd",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Mr Vinh Nguyen",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Head of Precious Metals, Asia",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "StoneX APAC Pte Ltd",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Mr Kazuya Naoki",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Head of Metals, Asia",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "ICBC Standard Bank Plc, Singapore Branch",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Mr Andrew Clarke",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Head of Brink’s Global Services",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Brink’s Global Services Pte Ltd",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Mr Raman Walia",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Executive Director, Head of Commodities Sales – APAC",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "JP Morgan Chase Bank N.A.",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Mr Nuttapong Hirunyasiri",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "CEO",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "MTS Gold Global Trading Pte Ltd",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Mr Nikos Kavalis",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Managing Director",
+    "category": "AFFILIATE MEMBERSHIP"
+  },
+  {
+    "name": "Metals Focus Singapore Pte Ltd",
+    "category": "AFFILIATE MEMBERSHIP"
+  }
+]

@@ -1,0 +1,1166 @@
+[
+  {
+    "name": "A-Mark Precious Metals, Inc.",
+    "category": "Affiliate Member",
+    "type": "Trader",
+    "country": "USA"
+  },
+  {
+    "name": "ABC Bullion (NSW) Pty Ltd",
+    "category": "Full Member",
+    "type": "Trader",
+    "country": "Australia"
+  },
+  {
+    "name": "ABC Refinery (Australia) Pty Ltd",
+    "category": "Full Member",
+    "type": "Refiner",
+    "country": "Australia"
+  },
+  {
+    "name": "Agosi AG",
+    "category": "Affiliate Member",
+    "type": "Refiner",
+    "country": "Germany"
+  },
+  {
+    "name": "Alex Stewart International",
+    "category": "Affiliate Member",
+    "type": "Assayer",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Alfred H Knight Group",
+    "category": "Affiliate Member",
+    "type": "Assayer",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Almalyk Mining - Metallurgical Complex",
+    "category": "Affiliate Member",
+    "type": "Refiner",
+    "country": "Uzbekistan"
+  },
+  {
+    "name": "ALS Inspection",
+    "category": "Affiliate Member",
+    "type": "Assayer",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Amalgamated Metal Trading Ltd",
+    "category": "Full Member",
+    "type": "Dealer",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Ames Goldsmith UK Limited",
+    "category": "Full Member",
+    "type": "Fabricator",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Andean Precious Metals",
+    "category": "Affiliate Member",
+    "type": "Trader",
+    "country": "Canada"
+  },
+  {
+    "name": "Andorrano Joyeria",
+    "category": "Affiliate Member",
+    "type": "Dealer",
+    "country": "Spain"
+  },
+  {
+    "name": "AngloGold Ashanti Limited",
+    "category": "Affiliate Member",
+    "type": "Miner",
+    "country": "South Africa"
+  },
+  {
+    "name": "Argor-Heraeus SA",
+    "category": "Full Member",
+    "type": "Refiner",
+    "country": "Switzerland"
+  },
+  {
+    "name": "Asahi Refining Canada Limited",
+    "category": "Full Member",
+    "type": "Refiner",
+    "country": "Canada"
+  },
+  {
+    "name": "Ashoka Global FZCO",
+    "category": "Affiliate Member",
+    "type": "Trader",
+    "country": "United Arab Emirates"
+  },
+  {
+    "name": "Atkinsons Bullion and Coins",
+    "category": "Affiliate Member",
+    "type": "Dealer",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Auramet International, Inc",
+    "category": "Affiliate Member",
+    "type": "Trader",
+    "country": "USA"
+  },
+  {
+    "name": "Aurum International (FZC)",
+    "category": "Affiliate Member",
+    "type": "Trader",
+    "country": "United Arab Emirates"
+  },
+  {
+    "name": "Australia & New Zealand Banking Group Ltd",
+    "category": "Full Member",
+    "type": "Bank",
+    "country": "Australia"
+  },
+  {
+    "name": "Ava Global Logistics Ltd",
+    "category": "Affiliate Member",
+    "type": "Transporter",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "AXedras AG",
+    "category": "Affiliate Member",
+    "type": "Technology",
+    "country": "Switzerland"
+  },
+  {
+    "name": "Baird & Co Ltd",
+    "category": "Full Member",
+    "type": "Dealer",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Bank Julius Baer",
+    "category": "Full Member",
+    "type": "Bank",
+    "country": "Switzerland"
+  },
+  {
+    "name": "Bank of America N.A",
+    "category": "Full Member",
+    "type": "Bank",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Bank of China",
+    "category": "Full Member",
+    "type": "Bank",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Bank of Communications Co., Ltd.",
+    "category": "Full Member",
+    "type": "Bank",
+    "country": "China"
+  },
+  {
+    "name": "Bank of Montreal",
+    "category": "Full Member",
+    "type": "Bank",
+    "country": "Canada"
+  },
+  {
+    "name": "BASF Metal Limited",
+    "category": "Full Member",
+    "type": "Dealer",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "BayernL",
+    "category": "Full Member",
+    "type": "Bank",
+    "country": "Germany"
+  },
+  {
+    "name": "BFI Bullion AG",
+    "category": "Affiliate Member",
+    "type": "Broker",
+    "country": "Switzerland"
+  },
+  {
+    "name": "Blackrock",
+    "category": "Affiliate Member",
+    "type": "ETF",
+    "country": "USA"
+  },
+  {
+    "name": "BMG Group Inc.",
+    "category": "Affiliate Member",
+    "type": "Dealer",
+    "country": "Canada"
+  },
+  {
+    "name": "BNP Paribas",
+    "category": "Market Maker",
+    "type": "Bank",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Borsa İstanbul A.Ş.",
+    "category": "Affiliate Member",
+    "type": "Exchange",
+    "country": "Turkey"
+  },
+  {
+    "name": "Brink's Limited",
+    "category": "Full Member",
+    "type": "Transporter",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "BullionVault.com",
+    "category": "Full Member",
+    "type": "Dealer",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Bulmint One Ltd",
+    "category": "Affiliate Member",
+    "type": "Fabricator",
+    "country": "Bulgaria"
+  },
+  {
+    "name": "Bureau Veritas Commodities UK",
+    "category": "Affiliate Member",
+    "type": "Assayer",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "C.HAFNER GmbH + Co. KG",
+    "category": "Affiliate Member",
+    "type": "Refiner",
+    "country": "Germany"
+  },
+  {
+    "name": "Canadian Imperial Bank of Commerce",
+    "category": "Full Member",
+    "type": "Bank",
+    "country": "Canada"
+  },
+  {
+    "name": "Chards Coin and Bullion Dealer",
+    "category": "Full Member",
+    "type": "Dealer",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Chimet S.p.A",
+    "category": "Affiliate Member",
+    "type": "Refiner",
+    "country": "Italy"
+  },
+  {
+    "name": "China Construction Banking Corporation",
+    "category": "Full Member",
+    "type": "Bank",
+    "country": "China"
+  },
+  {
+    "name": "China Industrial Bank Co., Ltd",
+    "category": "Full Member",
+    "type": "Bank",
+    "country": "China"
+  },
+  {
+    "name": "China Minsheng Bank",
+    "category": "Full Member",
+    "type": "Bank",
+    "country": "China"
+  },
+  {
+    "name": "China Platinum Company 中博世金科贸有限责任公司",
+    "category": "Full Member",
+    "type": "Trader",
+    "country": "China"
+  },
+  {
+    "name": "Choksi Heraeus PVT LTD",
+    "category": "Affiliate Member",
+    "type": "Refiner",
+    "country": "India"
+  },
+  {
+    "name": "Citibank N A",
+    "category": "Market Maker",
+    "type": "Bank",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "CITIC Securities",
+    "category": "Full Member",
+    "type": "Trader",
+    "country": "China"
+  },
+  {
+    "name": "CitiGroup Global Markets Ltd",
+    "category": "Full Member",
+    "type": "Trader",
+    "country": ""
+  },
+  {
+    "name": "CME Group",
+    "category": "Affiliate Member",
+    "type": "Exchange",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Coins N' Things (CNT, Inc)",
+    "category": "Affiliate Member",
+    "type": "Trader",
+    "country": "USA"
+  },
+  {
+    "name": "Commerzbank AG",
+    "category": "Full Member",
+    "type": "Bank",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Commonwealth Bank of Australia",
+    "category": "Full Member",
+    "type": "Bank",
+    "country": "Australia"
+  },
+  {
+    "name": "Cookson Precious Metals Ltd",
+    "category": "Full Member",
+    "type": "Fabricator",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Degussa Sonne/Mond Goldhandel GmbH",
+    "category": "Full Member",
+    "type": "Trader",
+    "country": "Germany"
+  },
+  {
+    "name": "Deutsche Bank AG",
+    "category": "Market Maker",
+    "type": "Bank",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Dillon Gage Inc.",
+    "category": "Affiliate Member",
+    "type": "Trader",
+    "country": "USA"
+  },
+  {
+    "name": "Doduco Contacts & Refining GmbH",
+    "category": "Affiliate Member",
+    "type": "Refiner",
+    "country": "Germany"
+  },
+  {
+    "name": "DRW Investments, LLC",
+    "category": "Full Member",
+    "type": "Trader",
+    "country": "USA"
+  },
+  {
+    "name": "DSV Trading Limited",
+    "category": "Affiliate Member",
+    "type": "Trader",
+    "country": "Hong Kong (Special Administrative Region of China)"
+  },
+  {
+    "name": "DV Trading LLC",
+    "category": "Full Member",
+    "type": "Trader",
+    "country": "USA"
+  },
+  {
+    "name": "Edgewater Markets LLC",
+    "category": "Full Member",
+    "type": "Trader",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "FideliTrade Incorporated",
+    "category": "Affiliate Member",
+    "type": "Trader",
+    "country": "USA"
+  },
+  {
+    "name": "Geiger Edelmetalle AG",
+    "category": "Affiliate Member",
+    "type": "Dealer",
+    "country": "Germany"
+  },
+  {
+    "name": "Gerrards (Precious Metals) Ltd",
+    "category": "Affiliate Member",
+    "type": "Trader",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "GFI Securities Ltd",
+    "category": "Full Member",
+    "type": "Broker",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Gold Standard DMCC",
+    "category": "Affiliate Member",
+    "type": "Dealer",
+    "country": "United Arab Emirates"
+  },
+  {
+    "name": "GoldCore Ltd",
+    "category": "Affiliate Member",
+    "type": "Dealer",
+    "country": "Ireland"
+  },
+  {
+    "name": "Goldinvest Edelmetalle GmbH",
+    "category": "Affiliate Member",
+    "type": "Trader",
+    "country": "Austria"
+  },
+  {
+    "name": "Goldman Sachs International",
+    "category": "Market Maker",
+    "type": "Bank",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "GT Commodities LLC",
+    "category": "Affiliate Member",
+    "type": "Trader",
+    "country": "USA"
+  },
+  {
+    "name": "Hatton Garden Metals Ltd",
+    "category": "Affiliate Member",
+    "type": "Dealer",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Heimerle + Meule GmbH",
+    "category": "Affiliate Member",
+    "type": "Refiner",
+    "country": "Germany"
+  },
+  {
+    "name": "Helveticor AG",
+    "category": "Full Member",
+    "type": "Transporter",
+    "country": "Switzerland"
+  },
+  {
+    "name": "Heraeus Precious Metals GmbH and Co. KG",
+    "category": "Full Member",
+    "type": "Refiner",
+    "country": "Germany"
+  },
+  {
+    "name": "Hindustan Platinum Pvt. Ltd",
+    "category": "Affiliate Member",
+    "type": "Refiner",
+    "country": "India"
+  },
+  {
+    "name": "Holland Gold",
+    "category": "Affiliate Member",
+    "type": "Dealer",
+    "country": ""
+  },
+  {
+    "name": "HSBC Bank Plc",
+    "category": "Market Maker",
+    "type": "Bank",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "HSBC Bank USA NA",
+    "category": "Full Member",
+    "type": "Bank",
+    "country": "USA"
+  },
+  {
+    "name": "IBI International Logistics Limited",
+    "category": "Full Member",
+    "type": "Transporter",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "ICBC Standard Bank Plc",
+    "category": "Market Maker",
+    "type": "Bank",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "ICE Clear US Inc",
+    "category": "Affiliate Member",
+    "type": "Exchange",
+    "country": "USA"
+  },
+  {
+    "name": "IGR Metals Trading DMCC",
+    "category": "Affiliate Member",
+    "type": "Trader",
+    "country": "United Arab Emirates"
+  },
+  {
+    "name": "IKOI S.p.A",
+    "category": "Affiliate Member",
+    "type": "",
+    "country": "Italy"
+  },
+  {
+    "name": "Indigo Precious Metals",
+    "category": "Affiliate Member",
+    "type": "Trader",
+    "country": "Singapore"
+  },
+  {
+    "name": "Industrial and Commercial Bank of China",
+    "category": "Full Member",
+    "type": "Bank",
+    "country": "China"
+  },
+  {
+    "name": "International Depository Services of Canada Inc.",
+    "category": "Affiliate Member",
+    "type": "Custodian",
+    "country": "Canada"
+  },
+  {
+    "name": "International Depository Services of Delaware",
+    "category": "Affiliate Member",
+    "type": "Custodian",
+    "country": "USA"
+  },
+  {
+    "name": "Italpreziosi SpA",
+    "category": "Affiliate Member",
+    "type": "Refiner",
+    "country": "Italy"
+  },
+  {
+    "name": "Jane Street Global Trading LLC",
+    "category": "Full Member",
+    "type": "Trader",
+    "country": "USA"
+  },
+  {
+    "name": "Jewellery Quarter Bullion Ltd",
+    "category": "Full Member",
+    "type": "Dealer",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Johnson Matthey PLC",
+    "category": "Full Member",
+    "type": "Refiner",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "JP Morgan Chase Bank",
+    "category": "Market Maker",
+    "type": "Bank",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "JP Morgan SE",
+    "category": "Full Member",
+    "type": "Bank",
+    "country": "Germany"
+  },
+  {
+    "name": "JP Morgan Securities Plc",
+    "category": "Full Member",
+    "type": "Trader",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Jump Trading",
+    "category": "Full Member",
+    "type": "Trader",
+    "country": "USA"
+  },
+  {
+    "name": "Kazzinc Ltd",
+    "category": "Affiliate Member",
+    "type": "Refiner",
+    "country": "Kazakhstan"
+  },
+  {
+    "name": "Kennecott Utah Copper LLC",
+    "category": "Affiliate Member",
+    "type": "Miner",
+    "country": "USA"
+  },
+  {
+    "name": "KGHM Polska Miedz S.A",
+    "category": "Affiliate Member",
+    "type": "Refiner",
+    "country": "Poland"
+  },
+  {
+    "name": "Kitco Metals Inc",
+    "category": "Affiliate Member",
+    "type": "Trader",
+    "country": "Canada"
+  },
+  {
+    "name": "Koch Commodities Europe Limited",
+    "category": "Full Member",
+    "type": "Trader",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Koch Supply & Trading LP",
+    "category": "Full Member",
+    "type": "Trader",
+    "country": "USA"
+  },
+  {
+    "name": "Kuveyt Türk Katılım Bankası A.Ş",
+    "category": "Affiliate Member",
+    "type": "Bank",
+    "country": "Turkey"
+  },
+  {
+    "name": "Ledoux and Company",
+    "category": "Affiliate Member",
+    "type": "Assayer",
+    "country": "USA"
+  },
+  {
+    "name": "Limpid Markets Ltd",
+    "category": "Full Member",
+    "type": "Broker",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Loomis International (UK) Ltd",
+    "category": "Full Member",
+    "type": "Transporter",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Macquarie Bank Limited",
+    "category": "Full Member",
+    "type": "Bank",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Malca-Amit Commodities Ltd",
+    "category": "Full Member",
+    "type": "Transporter",
+    "country": "Hong Kong (Special Administrative Region of China)"
+  },
+  {
+    "name": "Marex Financial",
+    "category": "Full Member",
+    "type": "Dealer",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Mastermelt Ltd",
+    "category": "Affiliate Member",
+    "type": "Dealer",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Mennica Polska S.A.",
+    "category": "Affiliate Member",
+    "type": "Fabricator",
+    "country": "Poland"
+  },
+  {
+    "name": "Mennica Skarbowa SA",
+    "category": "Affiliate Member",
+    "type": "Dealer",
+    "country": "Poland"
+  },
+  {
+    "name": "Merril Lynch Commodities",
+    "category": "Full Member",
+    "type": "Trader",
+    "country": ""
+  },
+  {
+    "name": "Merrill Lynch International",
+    "category": "Market Maker",
+    "type": "Dealer",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Met-Mex Peñoles S.A. de C.V.",
+    "category": "Affiliate Member",
+    "type": "Refiner",
+    "country": "Mexico"
+  },
+  {
+    "name": "Metalor Technologies SA",
+    "category": "Full Member",
+    "type": "Refiner",
+    "country": "Switzerland"
+  },
+  {
+    "name": "Metals Focus Limited",
+    "category": "Affiliate Member",
+    "type": "Consultant",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Mitsubishi Corporation International (Europe) Plc",
+    "category": "Full Member",
+    "type": "Dealer",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Mitsubishi Materials Corporation",
+    "category": "Affiliate Member",
+    "type": "Refiner",
+    "country": "Japan"
+  },
+  {
+    "name": "Mitsui & Co., Ltd.",
+    "category": "Affiliate Member",
+    "type": "Market",
+    "country": "Japan"
+  },
+  {
+    "name": "Mitsui Bussan Commodities Ltd",
+    "category": "Full Member",
+    "type": "Trader",
+    "country": ""
+  },
+  {
+    "name": "MKS PAMP SA",
+    "category": "Full Member",
+    "type": "Refiner",
+    "country": "Switzerland"
+  },
+  {
+    "name": "MMTC-PAMP India Private Limited",
+    "category": "Full Member",
+    "type": "Refiner",
+    "country": "India"
+  },
+  {
+    "name": "Morgan Stanley & Co International Ltd",
+    "category": "Market Maker",
+    "type": "Bank",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Muenze Oesterreich AG",
+    "category": "Affiliate Member",
+    "type": "Fabricator",
+    "country": "Austria"
+  },
+  {
+    "name": "National Australia Bank Limited",
+    "category": "Full Member",
+    "type": "Bank",
+    "country": "Australia"
+  },
+  {
+    "name": "Natixis London Branch",
+    "category": "Full Member",
+    "type": "Bank",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Navoi Mining & Metallurgical Combinat",
+    "category": "Affiliate Member",
+    "type": "Refiner",
+    "country": "Uzbekistan"
+  },
+  {
+    "name": "OCIM Finance SA",
+    "category": "Full Member",
+    "type": "Trader",
+    "country": "Switzerland"
+  },
+  {
+    "name": "Peekay Intermark Limited",
+    "category": "Affiliate Member",
+    "type": "Dealer",
+    "country": "United Arab Emirates"
+  },
+  {
+    "name": "Perth Mint",
+    "category": "Full Member",
+    "type": "Refiner",
+    "country": "Australia"
+  },
+  {
+    "name": "Pictet & Cie",
+    "category": "Affiliate Member",
+    "type": "Bank",
+    "country": "Switzerland"
+  },
+  {
+    "name": "Ping An Bank Co., Ltd.",
+    "category": "Full Member",
+    "type": "Bank",
+    "country": "China"
+  },
+  {
+    "name": "Pro Aurum",
+    "category": "Affiliate Member",
+    "type": "Trader",
+    "country": "Germany"
+  },
+  {
+    "name": "Prosegur Cash",
+    "category": "Affiliate Member",
+    "type": "Transporter",
+    "country": "Spain"
+  },
+  {
+    "name": "PX Précinox SA",
+    "category": "Affiliate Member",
+    "type": "Refiner",
+    "country": "Switzerland"
+  },
+  {
+    "name": "Raiffeisen Schweiz Genossenschaft",
+    "category": "Full Member",
+    "type": "Bank",
+    "country": "Switzerland"
+  },
+  {
+    "name": "Rand Merchant Bank a division of First Rand Bank Ltd",
+    "category": "Full Member",
+    "type": "Bank",
+    "country": "South Africa"
+  },
+  {
+    "name": "Rand Refinery Limited",
+    "category": "Full Member",
+    "type": "Refiner",
+    "country": "South Africa"
+  },
+  {
+    "name": "Royal Bank of Canada Limited",
+    "category": "Full Member",
+    "type": "Bank",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Royal Canadian Mint",
+    "category": "Full Member",
+    "type": "Refiner",
+    "country": "Canada"
+  },
+  {
+    "name": "SCMI Ltd",
+    "category": "Full Member",
+    "type": "Trader",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Sempsa Joyeria Plateria SA",
+    "category": "Affiliate Member",
+    "type": "Refiner",
+    "country": "Spain"
+  },
+  {
+    "name": "Sequel Logistics Pvt Limited",
+    "category": "Affiliate Member",
+    "type": "Logistics and Vaulting",
+    "country": "India"
+  },
+  {
+    "name": "Shanghai Pudong Development Bank",
+    "category": "Full Member",
+    "type": "Bank",
+    "country": "China"
+  },
+  {
+    "name": "Sharps Pixley Ltd",
+    "category": "Full Member",
+    "type": "Dealer",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Shenzhen Jindingfeng Precious Metal Equipment",
+    "category": "Affiliate Member",
+    "type": "",
+    "country": ""
+  },
+  {
+    "name": "Silver Bullion Pte Ltd",
+    "category": "Affiliate Member",
+    "type": "Trader",
+    "country": "Singapore"
+  },
+  {
+    "name": "Silver Gold Bull Inc",
+    "category": "Affiliate Member",
+    "type": "Trader",
+    "country": "Canada"
+  },
+  {
+    "name": "Skandinaviska Enskilda Banken",
+    "category": "Full Member",
+    "type": "Bank",
+    "country": "Sweden"
+  },
+  {
+    "name": "Société Générale SA",
+    "category": "Full Member",
+    "type": "Bank",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Solar Applied Materials Technology Corp.",
+    "category": "Affiliate Member",
+    "type": "Refiner",
+    "country": "Taiwan"
+  },
+  {
+    "name": "SOLIT Group",
+    "category": "Affiliate Member",
+    "type": "Trader",
+    "country": "Germany"
+  },
+  {
+    "name": "Standard Chartered Bank",
+    "category": "Market Maker",
+    "type": "Bank",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "StoneX Bullion GmbH",
+    "category": "Affiliate Member",
+    "type": "Dealer",
+    "country": "Germany"
+  },
+  {
+    "name": "StoneX Financial Ltd",
+    "category": "Full Member",
+    "type": "Trader",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "StoneX Metals Ltd",
+    "category": "Affiliate Member",
+    "type": "Refiner",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Strategic Wealth Preservation",
+    "category": "Affiliate Member",
+    "type": "Dealer",
+    "country": "Cayman Islands"
+  },
+  {
+    "name": "Sucden Financial Limited",
+    "category": "Full Member",
+    "type": "Dealer",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Sumitomo Corporation Global Commodities Limited",
+    "category": "Full Member",
+    "type": "Trader",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Sumitomo Metal Mining Co Ltd",
+    "category": "Affiliate Member",
+    "type": "Refiner",
+    "country": "Japan"
+  },
+  {
+    "name": "Sunshine Minting Inc",
+    "category": "Affiliate Member",
+    "type": "Fabricator",
+    "country": "USA"
+  },
+  {
+    "name": "T.C.A S.p.A",
+    "category": "Affiliate Member",
+    "type": "Refiner",
+    "country": "Italy"
+  },
+  {
+    "name": "TANAKA PRECIOUS METAL TECHNOLOGIES Co., Ltd.",
+    "category": "Full Member",
+    "type": "Refiner",
+    "country": "Japan"
+  },
+  {
+    "name": "Techemet Metal Trading, LLC",
+    "category": "Affiliate Member",
+    "type": "Trader",
+    "country": "USA"
+  },
+  {
+    "name": "Tenn Trading",
+    "category": "Full Member",
+    "type": "Trader",
+    "country": "USA"
+  },
+  {
+    "name": "Texas Precious Metals",
+    "category": "Affiliate Member",
+    "type": "Dealer",
+    "country": "USA"
+  },
+  {
+    "name": "The Great Wall Precious Metals Co., LTD. of CBPM",
+    "category": "Affiliate Member",
+    "type": "Refiner",
+    "country": "China"
+  },
+  {
+    "name": "The Pure Gold Company",
+    "category": "Affiliate Member",
+    "type": "Dealer",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "The Royal Mint",
+    "category": "Full Member",
+    "type": "Fabricator",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Toronto-Dominion Bank",
+    "category": "Market Maker",
+    "type": "Bank",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "TP ICAP E&C Limited",
+    "category": "Full Member",
+    "type": "Broker",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Tradition Dubai LTD",
+    "category": "Full Member",
+    "type": "Broker",
+    "country": "United Arab Emirates"
+  },
+  {
+    "name": "Transguard",
+    "category": "Affiliate Member",
+    "type": "Transporter",
+    "country": "United Arab Emirates"
+  },
+  {
+    "name": "Triland Metals Ltd",
+    "category": "Full Member",
+    "type": "Dealer",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "UBS AG",
+    "category": "Market Maker",
+    "type": "Bank",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "UBS Switzerland AG",
+    "category": "Full Member",
+    "type": "Bank",
+    "country": "Switzerland"
+  },
+  {
+    "name": "Umicore SA/NV",
+    "category": "Affiliate Member",
+    "type": "Refiner",
+    "country": "Belgium"
+  },
+  {
+    "name": "United Overseas Bank Limited",
+    "category": "Full Member",
+    "type": "Bank",
+    "country": "Singapore"
+  },
+  {
+    "name": "United Precious Metal Refining Inc",
+    "category": "Affiliate Member",
+    "type": "Refiner",
+    "country": "USA"
+  },
+  {
+    "name": "Valcambi SA",
+    "category": "Full Member",
+    "type": "Refiner",
+    "country": "Switzerland"
+  },
+  {
+    "name": "Valterra Platinum Marketing Limited",
+    "category": "Affiliate Member",
+    "type": "Miner",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Velocity Trade International",
+    "category": "Full Member",
+    "type": "Broker",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Vintage Commodities FZCO",
+    "category": "Affiliate Member",
+    "type": "Trader",
+    "country": "United Arab Emirates"
+  },
+  {
+    "name": "Virtu Financial Global Markets LLC",
+    "category": "Full Member",
+    "type": "Trader",
+    "country": "USA"
+  },
+  {
+    "name": "Wells Fargo Bank",
+    "category": "Full Member",
+    "type": "Bank",
+    "country": "USA"
+  },
+  {
+    "name": "Westpac Banking Corporation",
+    "category": "Full Member",
+    "type": "Bank",
+    "country": "Australia"
+  },
+  {
+    "name": "WisdomTree UK Limited",
+    "category": "Affiliate Member",
+    "type": "ETF",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "World Gold Trust Services LLC",
+    "category": "Affiliate Member",
+    "type": "ETF",
+    "country": "USA"
+  },
+  {
+    "name": "Zaveri & Co Pvt Ltd",
+    "category": "Affiliate Member",
+    "type": "Trader",
+    "country": "India"
+  },
+  {
+    "name": "ZIEMANN VALOR GmbH",
+    "category": "Affiliate Member",
+    "type": "Trader",
+    "country": "Germany"
+  },
+  {
+    "name": "Zürcher Kantonalbank",
+    "category": "Full Member",
+    "type": "Bank",
+    "country": "Switzerland"
+  }
+]

@@ -1,0 +1,103 @@
+{
+  "metadata": {
+    "built": "2026-04-28"
+  },
+  "metals": [
+    {
+      "metal": "Gold",
+      "symbol": "Au",
+      "annual_demand": "~4,500 tonnes/yr",
+      "primary_uses": "Jewellery (~50%); investment bars and coins; gold-backed ETFs; central bank reserves.",
+      "secondary_uses": "Electronics (bonding wire, connectors, plating); dental/medical; aerospace; gilding; hydrogen catalysis.",
+      "demand_drivers": "Inflation/store-of-value flows; CB purchases (China, Russia, India, Turkey, Poland); Indian/Chinese wedding demand; ETF positioning; real US yields and DXY."
+    },
+    {
+      "metal": "Silver",
+      "symbol": "Ag",
+      "annual_demand": "~1,000 million oz/yr",
+      "primary_uses": "Industrial (~50%): solar PV, electrical contacts, brazing, EV/electronics.",
+      "secondary_uses": "Jewellery and silverware; investment; medical/antibacterial; photography (declining); chemical catalysts.",
+      "demand_drivers": "Solar PV build-out; EV electrification; structural mine-supply deficit since 2021."
+    },
+    {
+      "metal": "Platinum",
+      "symbol": "Pt",
+      "annual_demand": "~8 million oz/yr",
+      "primary_uses": "Autocatalysts (~40%): diesel + gasoline; industrial chemical/petroleum catalysts; glass-fibre.",
+      "secondary_uses": "Jewellery (China); investment; hydrogen fuel cells / PEM electrolysis.",
+      "demand_drivers": "Hydrogen economy; Pt-for-Pd substitution in catalysts; SA supply risk."
+    },
+    {
+      "metal": "Palladium",
+      "symbol": "Pd",
+      "annual_demand": "~10 million oz/yr",
+      "primary_uses": "Autocatalysts (~80%): gasoline three-way catalysts.",
+      "secondary_uses": "Electronics (MLCCs); dental; white-gold; H2 storage.",
+      "demand_drivers": "ICE demand declining as EVs rise; Russian supply concentration (Nornickel ~40%)."
+    },
+    {
+      "metal": "Rhodium",
+      "symbol": "Rh",
+      "annual_demand": "~1 million oz/yr",
+      "primary_uses": "Autocatalysts (~80%, NOx reduction).",
+      "secondary_uses": "Glass; chemical catalysis; jewellery plating.",
+      "demand_drivers": "Tightening emissions standards (Euro 7, China 6b); thin SA supply; small market with extreme volatility."
+    },
+    {
+      "metal": "Iridium / Ruthenium",
+      "symbol": "Ir / Ru",
+      "annual_demand": "Niche (<1 million oz combined)",
+      "primary_uses": "Iridium: PEM electrolyser anodes. Ruthenium: chip mfg, HDD coatings, chemical catalysts.",
+      "secondary_uses": "Spark plugs (Ir); chlor-alkali electrodes; specialty alloys.",
+      "demand_drivers": "Green-H2 electrolyser deployment; advanced semi nodes (Ru); SA supply concentration."
+    },
+    {
+      "metal": "Copper",
+      "symbol": "Cu",
+      "annual_demand": "~26 million tonnes/yr",
+      "primary_uses": "Construction wiring + plumbing (~30%); electrical grid; electronics; industrial machinery.",
+      "secondary_uses": "Transport (EVs use 2-4× ICE); renewables; appliances; brass/bronze.",
+      "demand_drivers": "Energy transition (EVs, grid, data centres); structural mine deficit late 2020s."
+    },
+    {
+      "metal": "Aluminium",
+      "symbol": "Al",
+      "annual_demand": "~70 million tonnes/yr (primary)",
+      "primary_uses": "Transportation (~25% — autos, aero, rail); packaging (~20%); construction.",
+      "secondary_uses": "Electrical transmission; machinery; durables; renewables (solar frames, EV battery enclosures).",
+      "demand_drivers": "Lightweighting; can-sheet demand; energy-intensive smelting under decarbonisation pressure."
+    },
+    {
+      "metal": "Zinc",
+      "symbol": "Zn",
+      "annual_demand": "~14 million tonnes/yr",
+      "primary_uses": "Galvanising steel (~50%); die-castings.",
+      "secondary_uses": "Brass/bronze (~17%); zinc oxide (tyres/rubber/ceramics); batteries; chemicals.",
+      "demand_drivers": "Construction + auto galvanised steel; mine-supply tightness (Nyrstar restructuring, Boliden Tara closure)."
+    },
+    {
+      "metal": "Lead",
+      "symbol": "Pb",
+      "annual_demand": "~12 million tonnes/yr",
+      "primary_uses": "Lead-acid batteries (~85%): auto SLI + 12V (incl. EVs), stationary backup, industrial.",
+      "secondary_uses": "Ammunition; radiation shielding; cable sheathing; pigments.",
+      "demand_drivers": "Auto fleet (every car, including EVs, has 12V Pb); UPS/data-centre backup; recycling supplies ~60%."
+    },
+    {
+      "metal": "Nickel",
+      "symbol": "Ni",
+      "annual_demand": "~3.4 million tonnes/yr",
+      "primary_uses": "Stainless steel (~65-70%).",
+      "secondary_uses": "EV batteries (NCM/NCA, fastest-growing ~15% rising); superalloys (aerospace); plating.",
+      "demand_drivers": "Indonesian supply boom (Tsingshan, Harita, Vale Indo); EV cathode chemistry (LFP vs Ni-rich); Class-1 vs Class-2 divergence."
+    },
+    {
+      "metal": "Tin",
+      "symbol": "Sn",
+      "annual_demand": "~370,000 tonnes/yr",
+      "primary_uses": "Solder (~50%): electronics manufacture (PCBs, semi packaging).",
+      "secondary_uses": "Tinplate (food cans); chemicals (PVC stabilisers); alloys; Pb-acid grids.",
+      "demand_drivers": "Electronics + AI build-out; Myanmar Wa State + Indonesian export policy supply risks."
+    }
+  ]
+}

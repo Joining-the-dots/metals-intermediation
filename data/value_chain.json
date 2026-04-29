@@ -1,0 +1,79 @@
+{
+  "metadata": {
+    "built": "2026-04-28"
+  },
+  "stages": [
+    {
+      "id": "VC-Mining",
+      "stage": "1. Exploration & Mining",
+      "description": "Discovery, development and extraction of ore from primary mines + as byproduct.",
+      "examples": "Newmont, Barrick, AngloGold, BHP, Rio, Freeport, Codelco, FQM, KGHM, Vale, Norilsk, Glencore, Zijin, Shandong Gold."
+    },
+    {
+      "id": "VC-Concentrate",
+      "stage": "2. Concentrate Trading & Logistics",
+      "description": "Mine concentrates sold to smelters under offtake or merchant trades.",
+      "examples": "Trafigura, Glencore, IXM, Mercuria, Concord, Traxys, Gerald Group, Wogen, Mitsui, Mitsubishi, Sumitomo, Marubeni."
+    },
+    {
+      "id": "VC-Smelting",
+      "stage": "3. Smelting",
+      "description": "Pyrometallurgical processing into anode/blister metal; TC/RCs are key margin lever.",
+      "examples": "Aurubis, Boliden, KGHM, Atlantic Copper, Pan Pacific Copper, LS-Nikko, Jiangxi Cu, Tongling, Yunnan Cu, Daye, Korea Zinc, Nyrstar, Mitsubishi Materials, SMM."
+    },
+    {
+      "id": "VC-Refining",
+      "stage": "4. Refining",
+      "description": "Electrolytic refining produces LME-deliverable cathode/ingot ≥99.9%.",
+      "examples": "All major Cu/Zn/Pb/Ni smelters above; aluminium primary: Hongqiao, Chalco, Rusal, Rio Alcan, Alcoa, Hydro, EGA, Vedanta. Au/Ag/PGM: 151 LBMA Good Delivery refiners."
+    },
+    {
+      "id": "VC-Vaulting",
+      "stage": "5. Vaulting & Secure Logistics",
+      "description": "Allocated/unallocated vault custody; intra-vault transfers; secure transport.",
+      "examples": "HSBC, JPM, ICBC Standard (LBMA London vaults); Brink's, Loomis, Malca-Amit, G4S; Le Freeport, Safe House, BoE, NY Fed."
+    },
+    {
+      "id": "VC-OTC",
+      "stage": "6. Wholesale OTC / Merchant Trading",
+      "description": "Bullion banks make markets in spot/forwards/options; merchants trade physical.",
+      "examples": "JPM, HSBC, UBS, Citi, Goldman, ICBC Standard, BNP, StanChart, ANZ, Mitsui PM. Merchants: Trafigura, Glencore, Mercuria, IXM."
+    },
+    {
+      "id": "VC-Clearing",
+      "stage": "7. Clearing & Settlement",
+      "description": "Net settlement via LPMCL (London) and LME Clear, CME, SHFE, SGE clearing.",
+      "examples": "LPMCL: HSBC, JPM, ICBC Standard, UBS. LME Clear: 42 firms incl. Marex, Sucden, AMT, GS, MS, Macquarie, ABN AMRO."
+    },
+    {
+      "id": "VC-Exchange",
+      "stage": "8. Exchanges & Brokerage",
+      "description": "Centralised exchanges + broker-dealers for futures, options, physical auctions.",
+      "examples": "LBMA, COMEX, TOCOM, SGE, SGEI, ICE, MCX, DGCX, Borsa Istanbul. Brokers: Marex, Sucden, AMT, StoneX, GFFM, CCBI, Sigma, Clear Street."
+    },
+    {
+      "id": "VC-Fab",
+      "stage": "9. Fabrication & Semis",
+      "description": "Casting + rolling into wire, sheet, foil, extrusion, bars, tubes, alloys.",
+      "examples": "Al rolling: Novelis, Constellium, Hindalco, Alcoa Howmet, Hydro, UACJ. Cu semis: Wieland, KME, Aurubis, Mitsubishi Shindoh. Cable: Prysmian, Nexans, NKT. Mints: Royal Mint, RCM, Perth, Austrian, US Mint, MKS PAMP, Argor-Heraeus."
+    },
+    {
+      "id": "VC-Industrial",
+      "stage": "10. Industrial / Tech End-Use",
+      "description": "Auto OEMs, aerospace, electronics, construction, batteries, jewellers.",
+      "examples": "Auto: Toyota, VW, Stellantis, GM, BYD, Tesla. Aero: Boeing, Airbus, GE Aerospace. Tech: TSMC, Samsung, Intel, Foxconn. Battery: CATL, BYD FinDreams, LG ES, Panasonic."
+    },
+    {
+      "id": "VC-Retail",
+      "stage": "11. Jewellery & Retail Distribution",
+      "description": "Jewellery design + casting + retail; central role for India + Greater China.",
+      "examples": "Chow Tai Fook, Lao Feng Xiang, Chow Sang Sang, Luk Fook (China). Tanishq, Kalyan, Malabar, Joyalukkas (India). Tiffany, Cartier, Bulgari, Pandora, Signet (Western)."
+    },
+    {
+      "id": "VC-Recycling",
+      "stage": "12. Recycling & Secondary Supply",
+      "description": "Old + new scrap; ~30-35% of refined Cu, ~30% Al, ~30% Zn, ~60% Pb.",
+      "examples": "Aurubis, Glencore Recycling, Sims, EMR, Schnitzer, Ecobat (Pb), Li-Cycle, Redwood, Brunp, GEM (battery), DOWA, Stena."
+    }
+  ]
+}

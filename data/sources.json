@@ -1,0 +1,2433 @@
+{
+  "metadata": {
+    "version": "v1",
+    "built": "2026-04-28",
+    "total_sources": 261
+  },
+  "categories": [
+    {
+      "name": "News - Trade Press",
+      "sources": [
+        {
+          "name": "S&P Global Commodity Insights (Platts)",
+          "type": "Specialist commodities news + price assessments",
+          "url": "https://www.spglobal.com/commodityinsights/en/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "The largest assessed-price publisher for metals; gold-standard for daily benchmarks.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "Argus Media",
+          "type": "Specialist commodities news + assessments",
+          "url": "https://www.argusmedia.com/en/metals",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Strong in non-ferrous, secondary metals, premiums.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "Fastmarkets (Metal Bulletin / AMM)",
+          "type": "Metals-specialist news + price assessments",
+          "url": "https://www.fastmarkets.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Consolidated Metal Bulletin / AMM / Industrial Minerals; deep granularity on premiums.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "CRU Group",
+          "type": "Metals-specialist research + news",
+          "url": "https://www.crugroup.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Cost curves, supply-demand, conferences. Less news-driven, more analytical.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "Bloomberg Commodities Desk",
+          "type": "Wire news + terminal",
+          "url": "https://www.bloomberg.com/markets/commodities",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Real-time market-moving news; terminal users access via {METAL} GO.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "Reuters Metals",
+          "type": "Wire news",
+          "url": "https://www.reuters.com/business/commodities/",
+          "access": "Free + Subscription",
+          "region": "Global",
+          "notes": "Strong on Chinese physical flows; Andy Home column is essential reading.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "SMM (Shanghai Metals Market)",
+          "type": "Chinese metals news + spot pricing",
+          "url": "https://www.metal.com/",
+          "access": "Free + Subscription",
+          "region": "China / Asia",
+          "notes": "Best granular Chinese flow data; premium tier required for primary research.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "Asian Metal",
+          "type": "Specialty + minor metals news",
+          "url": "https://www.asianmetal.com/",
+          "access": "Subscription",
+          "region": "Asia / Global",
+          "notes": "Subscription required for prices; daily news available.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Mining Weekly",
+          "type": "Mining-specialist news",
+          "url": "https://www.miningweekly.com/",
+          "access": "Free",
+          "region": "Global (S Africa-led)",
+          "notes": "Strong African + South African mining coverage.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Mining.com",
+          "type": "Mining news aggregator",
+          "url": "https://www.mining.com/",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Daily aggregator; commodity prices + project news.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "The Northern Miner",
+          "type": "Mining publication (Canadian focus)",
+          "url": "https://www.northernminer.com/",
+          "access": "Subscription",
+          "region": "Canada / Global",
+          "notes": "Canadian mining-specific; strong on TSX/TSXV-listed names.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Mining Journal",
+          "type": "Global mining publication",
+          "url": "https://www.mining-journal.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Long-form mining stories; subscription gates most.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Engineering and Mining Journal (E&MJ)",
+          "type": "Mining trade press",
+          "url": "https://www.e-mj.com/",
+          "access": "Free + Premium",
+          "region": "Global",
+          "notes": "Established trade publication; project + technical focus.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Australian Mining",
+          "type": "Mining news (ANZ)",
+          "url": "https://www.australianmining.com.au/",
+          "access": "Free",
+          "region": "Australia",
+          "notes": "Australian mining sector specifically.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Kitco News",
+          "type": "Precious metals news",
+          "url": "https://www.kitco.com/news/",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Precious metals retail-investor lens; useful for sentiment.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "BullionStar Insights",
+          "type": "Bullion industry blog",
+          "url": "https://www.bullionstar.com/blogs/",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Long-form physical bullion analysis (Ronan Manly); deep on LBMA/COMEX mechanics.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "LBMA Alchemist",
+          "type": "Industry magazine",
+          "url": "https://www.lbma.org.uk/alchemist",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Quarterly LBMA magazine; primary-source articles from industry insiders.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "World Gold Council Goldhub",
+          "type": "Gold demand/supply data + commentary",
+          "url": "https://www.gold.org/goldhub",
+          "access": "Free + Premium data",
+          "region": "Global",
+          "notes": "Gold-standard demand-side data; central bank reserves; ETF flows.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "The Silver Institute",
+          "type": "Silver association publications",
+          "url": "https://www.silverinstitute.org/",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Annual World Silver Survey is the demand-supply reference.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "World Platinum Investment Council",
+          "type": "Platinum quarterly + research",
+          "url": "https://platinuminvestment.com/",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Quarterly Pt market reports.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Recycling Today / Resource Recycling",
+          "type": "Recycling industry news",
+          "url": "https://www.recyclingtoday.com/",
+          "access": "Free",
+          "region": "Global / N. America",
+          "notes": "Scrap metal markets; secondary supply intel.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Caixin Global",
+          "type": "Chinese business press",
+          "url": "https://www.caixinglobal.com/",
+          "access": "Free + Subscription",
+          "region": "China",
+          "notes": "Strong Chinese policy + commodity coverage in English.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "South China Morning Post Business",
+          "type": "HK business press",
+          "url": "https://www.scmp.com/business",
+          "access": "Free + Subscription",
+          "region": "Greater China",
+          "notes": "China commodity + corporate news lens.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Nikkei Asia",
+          "type": "Asian business press",
+          "url": "https://asia.nikkei.com/",
+          "access": "Subscription",
+          "region": "Asia",
+          "notes": "Japanese trading houses + Asian metals coverage.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "FT Commodities",
+          "type": "FT commodity coverage",
+          "url": "https://www.ft.com/commodities",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Long-form features; weekly coverage.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "WSJ Markets - Commodities",
+          "type": "WSJ coverage",
+          "url": "https://www.wsj.com/news/markets/commodities-futures",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "US-centric; sometimes gets exclusive scoops.",
+          "intermediation_relevance": 2
+        },
+        {
+          "name": "Mysteel",
+          "type": "Chinese steel + base metals",
+          "url": "https://www.mysteel.net/",
+          "access": "Free + Subscription",
+          "region": "China",
+          "notes": "Steel and ferrous-related base metals.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Jewellery News Asia (JNA)",
+          "type": "Jewellery industry trade",
+          "url": "https://www.jewellerynet.com/jna/",
+          "access": "Free + Subscription",
+          "region": "Asia",
+          "notes": "Asian jewellery industry specific.",
+          "intermediation_relevance": 2
+        },
+        {
+          "name": "Reuters Breakingviews — Metals",
+          "type": "Editorial commentary",
+          "url": "https://www.breakingviews.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Critical commentary on M&A and corporate moves.",
+          "intermediation_relevance": 2
+        },
+        {
+          "name": "The Assay (precious metals)",
+          "type": "Mining-investor publication",
+          "url": "https://www.theassay.com/",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Retail investor lens on miners.",
+          "intermediation_relevance": 2
+        }
+      ]
+    },
+    {
+      "name": "Government - Multilateral",
+      "sources": [
+        {
+          "name": "USGS Mineral Commodity Summaries",
+          "type": "Annual global production / reserves / trade",
+          "url": "https://www.usgs.gov/centers/national-minerals-information-center/mineral-commodity-summaries",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Single most cited reference for global mineral production / reserves; published every January.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "USGS Mineral Yearbook",
+          "type": "Annual detailed commodity reviews",
+          "url": "https://www.usgs.gov/centers/national-minerals-information-center/mineral-yearbook-metals-and-minerals",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Deeper than Mineral Commodity Summaries; per-country chapters.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "British Geological Survey (BGS)",
+          "type": "UK government commodity reviews",
+          "url": "https://www.bgs.ac.uk/mineralsuk/",
+          "access": "Free",
+          "region": "Global",
+          "notes": "World Mineral Production publication and commodity factsheets.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "JOGMEC (Japan)",
+          "type": "Japanese government metals research",
+          "url": "https://mric.jogmec.go.jp/en/",
+          "access": "Free",
+          "region": "Japan / Global",
+          "notes": "Strong analytical coverage on critical minerals + Japanese supply chain.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Geoscience Australia / DISR",
+          "type": "Australian government resource data",
+          "url": "https://www.industry.gov.au/publications/resources-and-energy-quarterly",
+          "access": "Free",
+          "region": "Australia",
+          "notes": "Quarterly Resource and Energy outlook; project pipeline.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "China NDRC",
+          "type": "Chinese national reform commission",
+          "url": "https://en.ndrc.gov.cn/",
+          "access": "Free (limited English)",
+          "region": "China",
+          "notes": "Mining and rare-earth quotas; export licences.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "China Customs (Haiguan)",
+          "type": "Chinese trade flow statistics",
+          "url": "http://english.customs.gov.cn/statistics/",
+          "access": "Free",
+          "region": "China",
+          "notes": "Monthly imports/exports; metal-by-metal codes.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Indian Ministry of Mines",
+          "type": "Indian mining policy + statistics",
+          "url": "https://mines.gov.in/",
+          "access": "Free",
+          "region": "India",
+          "notes": "Mining policy, royalty rates, production data.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Indian Bureau of Mines",
+          "type": "Indian mineral data",
+          "url": "https://ibm.gov.in/",
+          "access": "Free",
+          "region": "India",
+          "notes": "Production statistics by mine.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "DRC Ministry of Mines",
+          "type": "DRC mining policy",
+          "url": "https://mines.gov.cd/",
+          "access": "Free (French)",
+          "region": "DRC",
+          "notes": "DRC Cu/Co/Sn licences + policy; key for ITSCi-traced supply.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "MIND.id Indonesia",
+          "type": "Indonesian state mining holding",
+          "url": "https://mind.id/",
+          "access": "Free",
+          "region": "Indonesia",
+          "notes": "Indonesian Ni/Sn/Au consolidation; PT Vale + Antam parent.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Saudi Ministry of Industry & Mineral Resources",
+          "type": "Saudi mining policy",
+          "url": "https://mim.gov.sa/",
+          "access": "Free",
+          "region": "Saudi Arabia",
+          "notes": "Critical for Maaden flows + Saudi mining strategy.",
+          "intermediation_relevance": 2
+        },
+        {
+          "name": "South Africa DMRE",
+          "type": "SA Department of Mineral Resources & Energy",
+          "url": "https://www.dmre.gov.za/",
+          "access": "Free",
+          "region": "South Africa",
+          "notes": "Mining licences + production data; PGM supply.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Chile Cochilco",
+          "type": "Chilean state copper commission",
+          "url": "https://www.cochilco.cl/",
+          "access": "Free (Spanish)",
+          "region": "Chile",
+          "notes": "Authoritative copper market data; quarterly forecasts.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Peru MINEM",
+          "type": "Peruvian Ministry of Energy and Mines",
+          "url": "https://www.gob.pe/minem",
+          "access": "Free (Spanish)",
+          "region": "Peru",
+          "notes": "Cu/Zn/Pb/Ag/Au production + project pipeline.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "EU CRMA / DG GROW",
+          "type": "EU Critical Raw Materials Act dashboard",
+          "url": "https://single-market-economy.ec.europa.eu/sectors/raw-materials_en",
+          "access": "Free",
+          "region": "EU",
+          "notes": "EU strategic projects + supply-chain risk assessment.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "IEA Critical Minerals",
+          "type": "IEA energy-transition minerals tracker",
+          "url": "https://www.iea.org/topics/critical-minerals",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Key reference on energy-transition demand outlook.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "World Bank Pink Sheet",
+          "type": "World Bank commodity prices",
+          "url": "https://www.worldbank.org/en/research/commodity-markets",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Monthly commodity price series; freely downloadable.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "World Bank Commodity Markets Outlook",
+          "type": "Quarterly commodity report",
+          "url": "https://openknowledge.worldbank.org/",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Macro context; commodity price forecasts.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "IMF International Financial Statistics",
+          "type": "Sovereign reserves data",
+          "url": "https://data.imf.org/",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Authoritative central-bank gold reserves data.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "OECD Due Diligence Guidance",
+          "type": "Responsible-sourcing standard",
+          "url": "https://www.oecd.org/corporate/mne/mining.htm",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Reference standard for high-risk supply chain due diligence.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "US Treasury OFAC",
+          "type": "US sanctions + SDN list",
+          "url": "https://ofac.treasury.gov/",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Mandatory check for any Russian, Iranian, Venezuelan or DPRK metal counterparty.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "UK OFSI",
+          "type": "UK sanctions list",
+          "url": "https://www.gov.uk/government/organisations/office-of-financial-sanctions-implementation",
+          "access": "Free",
+          "region": "Global",
+          "notes": "UK consolidated sanctions list.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "EU Sanctions Map",
+          "type": "EU sanctions tracker",
+          "url": "https://www.sanctionsmap.eu/",
+          "access": "Free",
+          "region": "Global",
+          "notes": "EU restrictive measures map.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "USTR / Commerce Tariffs",
+          "type": "US trade measures",
+          "url": "https://ustr.gov/",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Section 232 tariffs (steel/Al), Section 301 China tariffs.",
+          "intermediation_relevance": 4
+        }
+      ]
+    },
+    {
+      "name": "Exchanges - Associations",
+      "sources": [
+        {
+          "name": "LBMA — London Bullion Market Association",
+          "type": "Self-regulatory association + Good Delivery",
+          "url": "https://www.lbma.org.uk/",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Members + GD lists scraped into Verified DB; benchmark prices via ICE.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "LPMCL",
+          "type": "London precious metals clearing",
+          "url": "https://www.lpmcl.com/",
+          "access": "Free",
+          "region": "London",
+          "notes": "4 clearing banks; settlement statistics.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "LME — London Metal Exchange",
+          "type": "Base metals exchange",
+          "url": "https://www.lme.com/",
+          "access": "Free + Subscription data",
+          "region": "London / Global",
+          "notes": "Cu/Al/Zn/Pb/Ni/Sn benchmark; warehouse stocks; member directory.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "CME Group / COMEX / NYMEX",
+          "type": "US derivatives exchange",
+          "url": "https://www.cmegroup.com/",
+          "access": "Free + Subscription data",
+          "region": "USA / Global",
+          "notes": "Gold + Silver + Copper futures benchmarks; ClearPort OTC.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "ICE Futures",
+          "type": "Atlanta-based exchange",
+          "url": "https://www.theice.com/",
+          "access": "Free + Subscription",
+          "region": "Global",
+          "notes": "Hosts the LBMA Gold/Silver Price auctions.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "SHFE / INE",
+          "type": "Shanghai Futures Exchange + International Energy",
+          "url": "https://www.shfe.com.cn/eng/",
+          "access": "Free",
+          "region": "China",
+          "notes": "Cu/Al/Zn/Pb/Ni/Sn/Au/Ag in CNY; member list (200) in our DB.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "SGE / SGEI — Shanghai Gold Exchange",
+          "type": "Chinese physical gold/silver exchange",
+          "url": "https://en.sge.com.cn/",
+          "access": "Free",
+          "region": "China / Global",
+          "notes": "Main Board + International Board; benchmark Shanghai Gold Price.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "JPX / Osaka Exchange (TOCOM)",
+          "type": "Japanese commodity exchange",
+          "url": "https://www.jpx.co.jp/english/",
+          "access": "Free",
+          "region": "Japan",
+          "notes": "Pt/Pd/Au/Ag + base metals in JPY; trading participants list (164).",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "HKEX",
+          "type": "Hong Kong stock + commodities",
+          "url": "https://www.hkex.com.hk/",
+          "access": "Free + Paid data",
+          "region": "HK",
+          "notes": "Mining issuer disclosures + LME (HKEX-owned).",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Borsa Istanbul Gold Market",
+          "type": "Turkish gold exchange",
+          "url": "https://www.borsaistanbul.com/",
+          "access": "Free",
+          "region": "Turkey",
+          "notes": "Turkish gold reference.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "MCX India",
+          "type": "Multi Commodity Exchange of India",
+          "url": "https://www.mcxindia.com/",
+          "access": "Free",
+          "region": "India",
+          "notes": "Indian benchmark for gold/silver/Cu/Al.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "DGCX (Dubai Gold and Commodities Exchange)",
+          "type": "GCC commodities exchange",
+          "url": "https://www.dgcx.ae/",
+          "access": "Free",
+          "region": "GCC",
+          "notes": "GCC + India delivery hub.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "TFEX (Thailand Futures Exchange)",
+          "type": "Thai derivatives exchange",
+          "url": "https://www.tfex.co.th/",
+          "access": "Free",
+          "region": "Thailand",
+          "notes": "Gold/silver in THB.",
+          "intermediation_relevance": 2
+        },
+        {
+          "name": "ICSG — International Copper Study Group",
+          "type": "UN-affiliated copper org",
+          "url": "https://icsg.org/",
+          "access": "Free + Subscription",
+          "region": "Global",
+          "notes": "Monthly copper bulletin; supply-demand statistics.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "ILZSG — International Lead and Zinc Study Group",
+          "type": "UN-affiliated Pb/Zn org",
+          "url": "https://www.ilzsg.org/",
+          "access": "Free + Subscription",
+          "region": "Global",
+          "notes": "Monthly Pb/Zn statistics.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "INSG — International Nickel Study Group",
+          "type": "UN-affiliated nickel org",
+          "url": "https://www.insg.org/",
+          "access": "Free + Subscription",
+          "region": "Global",
+          "notes": "Monthly nickel statistics; cobalt stats included.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "ITA — International Tin Association",
+          "type": "Tin industry body",
+          "url": "https://internationaltin.org/",
+          "access": "Free + Subscription",
+          "region": "Global",
+          "notes": "Tin supply-demand and ITSCi parent.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "IAI — International Aluminium Institute",
+          "type": "Global aluminium body",
+          "url": "https://international-aluminium.org/",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Monthly primary Al production stats.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "World Steel Association",
+          "type": "Global steel body",
+          "url": "https://worldsteel.org/",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Steel demand drives Zn galvanising and Ni stainless.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "World Gold Council (WGC)",
+          "type": "Gold industry body",
+          "url": "https://www.gold.org/",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Quarterly Gold Demand Trends; central-bank survey.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "Silver Institute / GFMS",
+          "type": "Silver industry body / consultancy",
+          "url": "https://www.silverinstitute.org/",
+          "access": "Free + Premium",
+          "region": "Global",
+          "notes": "World Silver Survey is the reference.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "ICMM — International Council on Mining and Metals",
+          "type": "Mining sustainability body",
+          "url": "https://www.icmm.com/",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Sustainability reporting framework + member list (top 27 miners).",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "IPMI — International Precious Metals Institute",
+          "type": "Precious metals professional body",
+          "url": "https://ipmi.org/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "PGM-focused; technical conference programme.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Eurometaux",
+          "type": "EU non-ferrous metals lobby",
+          "url": "https://eurometaux.eu/",
+          "access": "Free",
+          "region": "EU",
+          "notes": "EU policy + member list (smelters, refiners).",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "China Gold Association",
+          "type": "Chinese gold industry body",
+          "url": "http://www.cngold.org.cn/",
+          "access": "Free (Chinese)",
+          "region": "China",
+          "notes": "Chinese mine production + retail data.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "China Nonferrous Metals Industry Association (CNIA)",
+          "type": "Chinese non-ferrous body",
+          "url": "http://www.chinania.org.cn/",
+          "access": "Free (Chinese)",
+          "region": "China",
+          "notes": "Cu/Al/Zn/Pb/Ni/Sn industry coordination.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Indian Bullion & Jewellers Association (IBJA)",
+          "type": "Indian bullion association",
+          "url": "https://www.ibja.co/",
+          "access": "Free",
+          "region": "India",
+          "notes": "India bullion benchmark + retail flow.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Bombay Bullion Association (BBA)",
+          "type": "Indian bullion trade body",
+          "url": "https://bombaybullion.com/",
+          "access": "Free",
+          "region": "India",
+          "notes": "Mumbai gold/silver wholesale.",
+          "intermediation_relevance": 2
+        },
+        {
+          "name": "Singapore Bullion Market Association (SBMA)",
+          "type": "SG bullion association",
+          "url": "https://sbma.org.sg/",
+          "access": "Free",
+          "region": "Singapore",
+          "notes": "Members list (90) in our Verified DB.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Minerals Council South Africa",
+          "type": "SA mining lobby",
+          "url": "https://www.mineralscouncil.org.za/",
+          "access": "Free",
+          "region": "South Africa",
+          "notes": "PGM, gold, diamond, coal members.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Mining Association of Canada",
+          "type": "Canadian mining lobby",
+          "url": "https://mining.ca/",
+          "access": "Free",
+          "region": "Canada",
+          "notes": "Canadian miner directory.",
+          "intermediation_relevance": 2
+        },
+        {
+          "name": "Copper Development Association Inc.",
+          "type": "US copper trade body",
+          "url": "https://www.copper.org/",
+          "access": "Free",
+          "region": "USA",
+          "notes": "End-use applications + recycling statistics.",
+          "intermediation_relevance": 2
+        },
+        {
+          "name": "Aluminum Association",
+          "type": "US aluminium trade body",
+          "url": "https://www.aluminum.org/",
+          "access": "Free",
+          "region": "USA",
+          "notes": "US Al supply-demand and recycling.",
+          "intermediation_relevance": 2
+        },
+        {
+          "name": "Responsible Jewellery Council (RJC)",
+          "type": "Jewellery industry body",
+          "url": "https://www.responsiblejewellery.com/",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Audit / certification scheme; members include all majors.",
+          "intermediation_relevance": 4
+        }
+      ]
+    },
+    {
+      "name": "Company Filings",
+      "sources": [
+        {
+          "name": "SEC EDGAR",
+          "type": "US securities filings",
+          "url": "https://www.sec.gov/edgar/",
+          "access": "Free",
+          "region": "USA / Global",
+          "notes": "10-K, 10-Q, 20-F (foreign), 8-K — Newmont, Freeport, Alcoa, Tesla, etc. all here.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "ASX Announcements",
+          "type": "Australian listing platform",
+          "url": "https://www.asx.com.au/asx/v2/statistics/announcements.do",
+          "access": "Free",
+          "region": "Australia",
+          "notes": "Mining quarterlies released within 30 days of period-end — gold standard for project intel.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "LSE RNS (Regulatory News Service)",
+          "type": "UK regulatory disclosures",
+          "url": "https://www.londonstockexchange.com/news?tab=news-explorer",
+          "access": "Free",
+          "region": "UK / Global",
+          "notes": "Glencore, Anglo, Antofagasta, Polymetal, etc.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "HKEXnews",
+          "type": "HKEX listed-company disclosures",
+          "url": "https://www1.hkexnews.hk/",
+          "access": "Free",
+          "region": "Greater China",
+          "notes": "Zijin, Chinalco, Chow Tai Fook, Luk Fook, etc.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "SEDAR+ Canada",
+          "type": "Canadian listing disclosures",
+          "url": "https://www.sedarplus.ca/",
+          "access": "Free",
+          "region": "Canada",
+          "notes": "Barrick, Agnico, Kinross, First Quantum, Teck, etc.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "BSE India / NSE India",
+          "type": "Indian listing disclosures",
+          "url": "https://www.bseindia.com/",
+          "access": "Free",
+          "region": "India",
+          "notes": "Hindalco, Vedanta, Hindustan Zinc, Tata Steel, etc.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Tadawul (Saudi Stock Exchange)",
+          "type": "Saudi listings",
+          "url": "https://www.saudiexchange.sa/",
+          "access": "Free",
+          "region": "Saudi Arabia",
+          "notes": "Maaden, L'azurde.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Tokyo Stock Exchange TDnet",
+          "type": "Japanese listing disclosures",
+          "url": "https://www.release.tdnet.info/inbs/I_main_00.html",
+          "access": "Free",
+          "region": "Japan",
+          "notes": "Sumitomo Metal Mining, Mitsubishi Materials, Tanaka, Toho Zinc, JX, Mitsui & Co.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Korean DART",
+          "type": "Korean listing disclosures",
+          "url": "https://dart.fss.or.kr/main.do",
+          "access": "Free",
+          "region": "Korea",
+          "notes": "Korea Zinc, LS-Nikko, Posco, Samsung SDI, LG Energy.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "SSE / SZSE Disclosures",
+          "type": "Mainland China listings",
+          "url": "http://www.sse.com.cn/",
+          "access": "Free (Chinese)",
+          "region": "China",
+          "notes": "Jiangxi Copper, Tongling, Yunnan Tin, Hongqiao subsidiaries.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Borsa Italiana / Frankfurt / Euronext",
+          "type": "European listings",
+          "url": "Various",
+          "access": "Free",
+          "region": "Europe",
+          "notes": "Aurubis, Boliden, Hydro, Constellium, Glencore, Anglo, Rio Tinto.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Sustainability / ESG Reports",
+          "type": "Annual ESG disclosures by issuer",
+          "url": "Issuer websites",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Look at Glencore, BHP, Newmont, Freeport, Aurubis, Boliden ESG reports — water, tailings, Scope 3.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "LBMA Responsible Sourcing Reports",
+          "type": "Refinery audit reports",
+          "url": "https://www.lbma.org.uk/responsible-sourcing",
+          "access": "Free",
+          "region": "Global",
+          "notes": "All 66 GD gold + 85 GD silver refiners audited annually; reports public.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "Mining Quarterlies (project-by-project)",
+          "type": "Per-mine production reports",
+          "url": "Issuer websites",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Tonnage, grades, AISC — most useful for credit modelling.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "Investor Presentations / Capital Markets Days",
+          "type": "Strategic disclosures",
+          "url": "Issuer websites + IR",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Forward-looking capacity + capex guidance.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "RJC (Responsible Jewellery Council) audits",
+          "type": "Jewellery supply-chain audits",
+          "url": "https://www.responsiblejewellery.com/",
+          "access": "Free + Member access",
+          "region": "Global",
+          "notes": "Member firms publish certification.",
+          "intermediation_relevance": 3
+        }
+      ]
+    },
+    {
+      "name": "Data - Pricing Vendors",
+      "sources": [
+        {
+          "name": "Bloomberg Terminal",
+          "type": "Financial data terminal",
+          "url": "https://www.bloomberg.com/professional/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Industry standard; commodity pricing + corporate fundamentals + news.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "Refinitiv (LSEG) Eikon",
+          "type": "Financial data terminal",
+          "url": "https://www.lseg.com/en/data-analytics/products/refinitiv-eikon",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Bloomberg alternative; better for FX + commodities series.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "S&P Capital IQ Pro",
+          "type": "Company fundamentals platform",
+          "url": "https://www.spglobal.com/marketintelligence/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Best for mining-specific company fundamentals + project pipeline.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "S&P Global Market Intelligence (Mining)",
+          "type": "Mining-specific data subset",
+          "url": "https://www.spglobal.com/marketintelligence/en/campaigns/metals-mining",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Project database, M&A tracker, exploration spend.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "Wood Mackenzie",
+          "type": "Commodity research + cost curves",
+          "url": "https://www.woodmac.com/metals-and-mining/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Cost-curve gold standard; underlies most credit analysis on miners.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "CRU Group Database",
+          "type": "Commodity research",
+          "url": "https://www.crugroup.com/data/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Strong on Cu/Al/Steel/Zn cost curves and capacity.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "Project Blue / Roskill (now Wood Mackenzie)",
+          "type": "Specialty / battery metals research",
+          "url": "https://www.projectblue.io/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Battery metals + critical minerals depth.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Metals Focus",
+          "type": "Precious metals research",
+          "url": "https://www.metalsfocus.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Independent precious metals consultancy; SI / WGC contributor.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "GFMS (LSEG/Refinitiv)",
+          "type": "Precious metals research arm",
+          "url": "https://www.lseg.com/en/data-analytics/financial-data/commodities-data/gold-silver-precious-metals",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "GFMS Gold Survey, Silver Survey.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "BMI / Fitch Solutions",
+          "type": "Country + commodity outlooks",
+          "url": "https://www.fitchsolutions.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Macro + country risk + commodity forecasts.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Asian Metal",
+          "type": "Granular Asian metal pricing",
+          "url": "https://www.asianmetal.com/",
+          "access": "Subscription",
+          "region": "Asia",
+          "notes": "Best for minor metals + Chinese spot.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "SMM (Shanghai Metals Market)",
+          "type": "Chinese spot pricing + flows",
+          "url": "https://www.metal.com/",
+          "access": "Free + Subscription",
+          "region": "China",
+          "notes": "Chinese physical premium discovery.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "Argus Direct",
+          "type": "Argus subscription platform",
+          "url": "https://direct.argusmedia.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Daily and weekly assessed prices; metal-specific reports.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "Platts (S&P) Metals",
+          "type": "Platts metals platform",
+          "url": "https://www.spglobal.com/commodityinsights/en/products/platts-metals",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Steel/iron-ore + non-ferrous benchmarks.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "Quandl / Nasdaq Data Link",
+          "type": "Historical price database",
+          "url": "https://data.nasdaq.com/",
+          "access": "Free + Subscription",
+          "region": "Global",
+          "notes": "Historical price series via API; some free metals data.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Trading Economics",
+          "type": "Macro + commodity dashboards",
+          "url": "https://tradingeconomics.com/",
+          "access": "Free + Subscription",
+          "region": "Global",
+          "notes": "Quick access to country macro + commodity series.",
+          "intermediation_relevance": 2
+        },
+        {
+          "name": "Benchmark Mineral Intelligence",
+          "type": "Battery / EV metals research",
+          "url": "https://www.benchmarkminerals.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Lithium, cobalt, nickel-cathode-grade pricing + project tracker.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Adamas Intelligence",
+          "type": "Rare earths + battery metals",
+          "url": "https://www.adamasintel.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "REE-specific specialist.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Rystad Energy Critical Minerals",
+          "type": "Critical minerals platform",
+          "url": "https://www.rystadenergy.com/services/commodity-markets-services/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Battery and energy-transition metals projection.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Skarn Associates",
+          "type": "Mining ESG benchmarks",
+          "url": "https://skarnassociates.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Per-mine GHG/Scope 1+2/water benchmarks; useful for ESG-linked financing.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "World Bureau of Metal Statistics (WBMS)",
+          "type": "Historical metals data",
+          "url": "https://www.world-bureau.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Long-form historical production/consumption series.",
+          "intermediation_relevance": 3
+        }
+      ]
+    },
+    {
+      "name": "Sell-side Research",
+      "sources": [
+        {
+          "name": "Goldman Sachs Commodities Research",
+          "type": "Commodity research",
+          "url": "https://www.goldmansachs.com/insights/",
+          "access": "Subscription / Client only",
+          "region": "Global",
+          "notes": "Most-cited commodities desk for macro views.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "JP Morgan Commodities Research",
+          "type": "Commodity research",
+          "url": "https://www.jpmorgan.com/insights/",
+          "access": "Subscription / Client only",
+          "region": "Global",
+          "notes": "Strong on Cu/Al + precious metals; Natasha Kaneva is widely followed.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Morgan Stanley Metals & Mining Research",
+          "type": "Equity + commodity research",
+          "url": "https://www.morganstanley.com/im/en-us/individual-investor/insights.html",
+          "access": "Client only",
+          "region": "Global",
+          "notes": "Strong equity coverage of miners + commodity views.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Citigroup Commodity Strategy",
+          "type": "Commodity research",
+          "url": "https://www.citigroup.com/global/insights",
+          "access": "Client only",
+          "region": "Global",
+          "notes": "Aakash Doshi, Max Layton, Tom Mulqueen on metals.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "HSBC Global Research (Commodities)",
+          "type": "Commodity research",
+          "url": "https://www.hsbc.com/insight/topics",
+          "access": "Client only",
+          "region": "Global",
+          "notes": "James Steel on gold; precious metals strong.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Macquarie Commodities and Global Markets",
+          "type": "Commodity research + sales",
+          "url": "https://www.macquarie.com/",
+          "access": "Client only",
+          "region": "Global / APAC",
+          "notes": "Strongest mining IB+research franchise in APAC.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Standard Chartered Commodities Research",
+          "type": "Commodity research",
+          "url": "https://www.sc.com/en/insights/",
+          "access": "Client only",
+          "region": "Global / Asia / Africa",
+          "notes": "Suki Cooper on precious metals; Asian + African physical flow.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "ANZ Commodity Insights",
+          "type": "Commodity research",
+          "url": "https://www.research.anz.com/",
+          "access": "Client only",
+          "region": "APAC / Global",
+          "notes": "APAC-focused; weekly metals updates.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Commerzbank Commodities Daily",
+          "type": "Daily commodity research",
+          "url": "https://www.commerzbank.com/",
+          "access": "Client only",
+          "region": "Global",
+          "notes": "Daily morning notes — widely circulated.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "TD Securities Metals",
+          "type": "Mining + metals coverage",
+          "url": "https://www.tdsecurities.com/",
+          "access": "Client only",
+          "region": "Global",
+          "notes": "Strong mining equity + commodity coverage; Bart Melek on PMs.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "RBC Capital Markets Mining",
+          "type": "Mining equity research",
+          "url": "https://www.rbccm.com/",
+          "access": "Client only",
+          "region": "Global / Canada-led",
+          "notes": "Top-3 mining equity research house globally.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "BMO Capital Markets Mining",
+          "type": "Mining equity research",
+          "url": "https://capitalmarkets.bmo.com/",
+          "access": "Client only",
+          "region": "Global / Canada-led",
+          "notes": "Strongest single-name miner coverage; annual Global Metals & Mining Conference.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "Scotiabank Commodity Strategy",
+          "type": "Commodity research",
+          "url": "https://www.gbm.scotiabank.com/",
+          "access": "Client only",
+          "region": "Global / Canada",
+          "notes": "Strong precious metals — but reduced after ScotiaMocatta wind-down.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Bernstein Mining and Metals",
+          "type": "Equity research",
+          "url": "https://www.bernsteinresearch.com/",
+          "access": "Client only",
+          "region": "Global",
+          "notes": "Independent equity research — often contrarian views.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Citi Mining Equity Research",
+          "type": "Equity research",
+          "url": "(client only)",
+          "access": "Client only",
+          "region": "Global",
+          "notes": "Major mining equity coverage.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Heraeus Precious Metals Forecasts",
+          "type": "Independent PGM forecasts",
+          "url": "https://www.heraeus.com/en/hpm/about_hpm/about-precious-metals.html",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Quarterly Pt/Pd/Rh forecasts; widely cited.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Tanaka PGM Reports",
+          "type": "Tanaka research",
+          "url": "https://www.tanaka.co.jp/english/",
+          "access": "Free",
+          "region": "Asia / Global",
+          "notes": "PGM market reports and Japan industrial demand.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "MKS PAMP Weekly Bullion",
+          "type": "Trading desk weekly",
+          "url": "https://mkspamp.com/insights/",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Mid-week + Friday updates; popular among traders.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Sprott Insights",
+          "type": "Sprott investment commentary",
+          "url": "https://sprott.com/insights/",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Pro-precious-metals view; Paul Wong, Maria Smirnova.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Bloomberg NEF (BNEF)",
+          "type": "Energy + transition research",
+          "url": "https://about.bnef.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "EV battery + energy storage metals demand modelling.",
+          "intermediation_relevance": 4
+        }
+      ]
+    },
+    {
+      "name": "Trade - Customs Data",
+      "sources": [
+        {
+          "name": "UN Comtrade",
+          "type": "Global imports/exports HS code level",
+          "url": "https://comtradeplus.un.org/",
+          "access": "Free + API",
+          "region": "Global",
+          "notes": "Single best source for cross-border metal flows; HS codes 71/72/74/75/76/78/79/80/81.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "Eurostat Comext",
+          "type": "EU detailed trade statistics",
+          "url": "https://ec.europa.eu/eurostat/web/international-trade-in-goods",
+          "access": "Free",
+          "region": "EU",
+          "notes": "Detailed EU imports/exports.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "USITC DataWeb",
+          "type": "US trade statistics",
+          "url": "https://dataweb.usitc.gov/",
+          "access": "Free",
+          "region": "USA",
+          "notes": "Detailed US imports/exports; sanctions impact analysis.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "China Customs (Haiguan)",
+          "type": "Chinese trade statistics",
+          "url": "http://english.customs.gov.cn/statistics/",
+          "access": "Free",
+          "region": "China",
+          "notes": "Monthly Chinese metal imports/exports.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "Indian DGCIS",
+          "type": "Indian trade statistics",
+          "url": "https://www.dgciskol.gov.in/",
+          "access": "Free",
+          "region": "India",
+          "notes": "Indian imports/exports — gold/silver/Cu/Al critical.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Japan Trade Statistics",
+          "type": "Japanese trade data",
+          "url": "https://www.customs.go.jp/toukei/",
+          "access": "Free",
+          "region": "Japan",
+          "notes": "Japanese metal flows.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Korea International Trade Association (KITA)",
+          "type": "Korean trade stats",
+          "url": "https://www.kita.org/",
+          "access": "Free",
+          "region": "Korea",
+          "notes": "Korean metal trade data.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "S&P Global Panjiva",
+          "type": "Shipment-level B/L data",
+          "url": "https://panjiva.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Bill of lading-level shipment intelligence; counterparty discovery.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "ImportGenius",
+          "type": "Shipment-level B/L data",
+          "url": "https://www.importgenius.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Alternative to Panjiva; B/L data + supplier intel.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Volza",
+          "type": "Shipment data (India-strong)",
+          "url": "https://www.volza.com/",
+          "access": "Subscription",
+          "region": "India / Global",
+          "notes": "Strong on Indian gold + base metal flows.",
+          "intermediation_relevance": 3
+        }
+      ]
+    },
+    {
+      "name": "ESG - Compliance - Sanctions",
+      "sources": [
+        {
+          "name": "OECD Due Diligence Guidance for Minerals",
+          "type": "Industry standard",
+          "url": "https://www.oecd.org/corporate/mne/mining.htm",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Reference standard for high-risk supply chain DD.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "LBMA Responsible Sourcing Programme",
+          "type": "LBMA refinery audits",
+          "url": "https://www.lbma.org.uk/responsible-sourcing",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Audit reports for all 151 LBMA GD refiners.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "ITSCi (Tin / Tantalum / Tungsten)",
+          "type": "Conflict minerals tracking",
+          "url": "https://www.itsci.org/",
+          "access": "Free + Member access",
+          "region": "Global / DRC",
+          "notes": "Smelter membership lookup.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "Responsible Minerals Initiative (RMI)",
+          "type": "Conflict minerals industry programme",
+          "url": "https://www.responsiblemineralsinitiative.org/",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Conformant Smelter list (Cu/Au/Ag/Sn/Ta/W/Co); definitive.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "Initiative for Responsible Mining Assurance (IRMA)",
+          "type": "Mining-site standard",
+          "url": "https://responsiblemining.net/",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Site-level mining assessments.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Equator Principles",
+          "type": "Project finance standard",
+          "url": "https://equator-principles.com/",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Risk framework + Equator Principles signatories list (financial institutions).",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "IFC Performance Standards",
+          "type": "Project finance E&S standard",
+          "url": "https://www.ifc.org/en/insights-reports/2012/ifc-performance-standards",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Multilateral project-finance reference.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "World Gold Council Conflict-Free Gold Standard",
+          "type": "Gold-specific standard",
+          "url": "https://www.gold.org/industry/conflict-free-gold-standard",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Gold supply-chain standard.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Dodd-Frank 1502 Conflict Minerals filings",
+          "type": "US conflict-minerals disclosures",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar",
+          "access": "Free",
+          "region": "USA",
+          "notes": "SEC Form SD; available via EDGAR.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "EU Conflict Minerals Regulation",
+          "type": "EU CMR supply-chain rules",
+          "url": "https://policy.trade.ec.europa.eu/development-and-sustainability/conflict-minerals-regulation_en",
+          "access": "Free",
+          "region": "EU",
+          "notes": "EU equivalent of Dodd-Frank 1502.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "UK Modern Slavery Act statements",
+          "type": "Required corporate disclosures",
+          "url": "https://modernslaveryregister.gov.uk/",
+          "access": "Free",
+          "region": "UK / Global",
+          "notes": "Public registry of modern-slavery statements.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "EU CBAM (Carbon Border Adjustment)",
+          "type": "EU carbon mechanism affecting Al/steel/Cu",
+          "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en",
+          "access": "Free",
+          "region": "EU",
+          "notes": "Carbon-cost on imports — major impact on Al / steel / Cu trade.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "US Treasury OFAC SDN",
+          "type": "US sanctions list",
+          "url": "https://ofac.treasury.gov/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Mandatory KYC check.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "UK OFSI Consolidated List",
+          "type": "UK sanctions list",
+          "url": "https://www.gov.uk/government/publications/financial-sanctions-consolidated-list-of-targets",
+          "access": "Free",
+          "region": "Global",
+          "notes": "UK consolidated sanctions list.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "EU Restrictive Measures Map",
+          "type": "EU sanctions tracker",
+          "url": "https://www.sanctionsmap.eu/",
+          "access": "Free",
+          "region": "Global",
+          "notes": "EU sanctions including against Russian metals (Rusal, Polyus, Polymetal).",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "Aurubis ESG Report",
+          "type": "Aurubis Scope 1/2/3 disclosure",
+          "url": "https://www.aurubis.com/sustainability",
+          "access": "Free",
+          "region": "Europe / USA",
+          "notes": "Best-in-class smelter sustainability disclosure.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Tracr (De Beers)",
+          "type": "Diamond traceability blockchain",
+          "url": "https://www.tracr.com/",
+          "access": "Member access",
+          "region": "Global",
+          "notes": "Diamond provenance tracking.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "aXedras (LBMA-backed)",
+          "type": "Gold provenance blockchain",
+          "url": "https://www.axedras.com/",
+          "access": "Member access",
+          "region": "Global",
+          "notes": "Gold bar provenance from refiner to vault to bar.",
+          "intermediation_relevance": 4
+        }
+      ]
+    },
+    {
+      "name": "Shipping - Logistics",
+      "sources": [
+        {
+          "name": "Kpler",
+          "type": "Vessel + bulk commodity tracking",
+          "url": "https://www.kpler.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Best-in-class shipping intel; metals (Cu/Al/Steel) and energy.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "Vortexa",
+          "type": "Vessel + commodity tracking",
+          "url": "https://www.vortexa.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Energy-led but expanding to metals.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Lloyd's List Intelligence",
+          "type": "Maritime data",
+          "url": "https://www.lloydslistintelligence.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Vessel + ports + sanctions screening.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "LSEG (Refinitiv) Vessel Tracking",
+          "type": "Maritime intel",
+          "url": "https://www.lseg.com/en/data-analytics/financial-data/maritime-data",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Integrated with Refinitiv terminal.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Drewry / Container xChange",
+          "type": "Container market data",
+          "url": "https://www.drewry.co.uk/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Container freight rates affect concentrate flows.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "LME Stocks Reports",
+          "type": "LME warehouse stocks",
+          "url": "https://www.lme.com/en/market-data/lme-stocks-data",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Daily per-metal per-warehouse per-location stocks; on/off-warrant.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "SHFE Stocks",
+          "type": "Chinese exchange stocks",
+          "url": "https://www.shfe.com.cn/eng/",
+          "access": "Free",
+          "region": "China",
+          "notes": "Weekly Chinese exchange stocks.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "COMEX Stocks (CME)",
+          "type": "COMEX warehouse data",
+          "url": "https://www.cmegroup.com/markets/metals.html",
+          "access": "Free",
+          "region": "USA",
+          "notes": "Eligible / registered Cu, Au, Ag stocks.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Access World",
+          "type": "Major LME warehouse operator",
+          "url": "https://www.accessworld.com/",
+          "access": "Free site",
+          "region": "Global",
+          "notes": "LME-licensed warehouse network.",
+          "intermediation_relevance": 2
+        },
+        {
+          "name": "C. Steinweg",
+          "type": "Major LME warehouse operator",
+          "url": "https://www.steinweg.com/",
+          "access": "Free site",
+          "region": "Global",
+          "notes": "LME-licensed warehouse network.",
+          "intermediation_relevance": 2
+        },
+        {
+          "name": "Pacorini Metals (USA + EU)",
+          "type": "LME warehouse operator",
+          "url": "https://www.pacorini.com/",
+          "access": "Free site",
+          "region": "USA / EU",
+          "notes": "LME-licensed warehouse network.",
+          "intermediation_relevance": 2
+        },
+        {
+          "name": "Henry Bath & Son",
+          "type": "Historic LME warehouse operator",
+          "url": "https://www.henrybath.com/",
+          "access": "Free site",
+          "region": "Global",
+          "notes": "LME-licensed warehouse network.",
+          "intermediation_relevance": 2
+        },
+        {
+          "name": "ISTIM (formerly Metro)",
+          "type": "Major LME warehouse",
+          "url": "https://www.istimwarehousing.com/",
+          "access": "Free site",
+          "region": "Global",
+          "notes": "Metro International successor; held by Reuben Brothers.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Brink's Global Services",
+          "type": "Secure logistics + vault",
+          "url": "https://www.brinks.com/",
+          "access": "Free site",
+          "region": "Global",
+          "notes": "LBMA-approved London vault custodian; precious metals security.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Loomis International",
+          "type": "Secure logistics + vault",
+          "url": "https://www.loomis.com/",
+          "access": "Free site",
+          "region": "Global",
+          "notes": "LBMA-approved London vault custodian.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Malca-Amit Global",
+          "type": "Secure logistics + vault",
+          "url": "https://www.malca-amit.com/",
+          "access": "Free site",
+          "region": "Global",
+          "notes": "LBMA-approved London vault + Singapore Freeport.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "G4S Cash Solutions",
+          "type": "Secure logistics + vault",
+          "url": "https://www.g4s.com/",
+          "access": "Free site",
+          "region": "Global",
+          "notes": "LBMA-approved London vault custodian.",
+          "intermediation_relevance": 3
+        }
+      ]
+    },
+    {
+      "name": "Conferences",
+      "sources": [
+        {
+          "name": "LBMA / LPPM Annual Precious Metals Conference",
+          "type": "Annual conference",
+          "url": "https://www.lbma.org.uk/events",
+          "access": "Paid (~£3-4k)",
+          "region": "Global",
+          "notes": "Most important annual precious metals gathering (Oct/Nov).",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "LME Week",
+          "type": "Annual conference + dinner",
+          "url": "https://www.lmeweek.com/",
+          "access": "Paid (~£3k+)",
+          "region": "Global",
+          "notes": "Most important annual base-metals gathering (October).",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "CRU World Copper Conference",
+          "type": "Annual copper conference",
+          "url": "https://www.crugroup.com/events/",
+          "access": "Paid (~$3-4k)",
+          "region": "Santiago",
+          "notes": "Major annual copper gathering (April, Santiago) — Cesco Week.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "CRU Aluminium Conference",
+          "type": "Annual aluminium gathering",
+          "url": "https://www.crugroup.com/events/",
+          "access": "Paid",
+          "region": "Global",
+          "notes": "Major aluminium industry conference.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Cesco Week / Cesco Asia",
+          "type": "Copper industry gatherings",
+          "url": "https://www.cesco.cl/",
+          "access": "Paid",
+          "region": "Chile / China",
+          "notes": "Chilean copper industry parallel to CRU; Cesco Asia in Shanghai.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "PDAC Toronto",
+          "type": "Mining investor + corporate gathering",
+          "url": "https://www.pdac.ca/convention",
+          "access": "Paid (~CAD 1k+)",
+          "region": "Toronto",
+          "notes": "World's largest mining gathering (March).",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Mining Indaba Cape Town",
+          "type": "African mining gathering",
+          "url": "https://miningindaba.com/",
+          "access": "Paid (~$3k+)",
+          "region": "South Africa",
+          "notes": "Most important African mining conference (February).",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Mines and Money",
+          "type": "Mining investor gatherings",
+          "url": "https://minesandmoney.com/",
+          "access": "Paid",
+          "region": "London / HK",
+          "notes": "London + Hong Kong; investor + corporate.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "China Gold Congress",
+          "type": "Chinese gold industry gathering",
+          "url": "https://www.cngold.org/",
+          "access": "Paid",
+          "region": "China",
+          "notes": "Chinese gold industry annual.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "IPMI Annual Conference",
+          "type": "Precious metals technical conference",
+          "url": "https://ipmi.org/",
+          "access": "Paid",
+          "region": "USA / Global",
+          "notes": "PGM-focused technical gathering.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Argus Battery Materials",
+          "type": "Battery / EV metals",
+          "url": "https://www.argusmedia.com/en/conferences-events",
+          "access": "Paid",
+          "region": "Global",
+          "notes": "Key battery-metals gathering.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Fastmarkets International Steel / Battery",
+          "type": "Industry gatherings",
+          "url": "https://www.fastmarkets.com/events",
+          "access": "Paid",
+          "region": "Global",
+          "notes": "Multiple metals/battery gatherings annually.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "World Copper Conference (CRU + Cesco)",
+          "type": "Copper gathering",
+          "url": "https://www.worldcopperconference.com/",
+          "access": "Paid",
+          "region": "Santiago",
+          "notes": "April Santiago — combined CRU/Cesco premiere event.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "DMCC Precious Metals Conference",
+          "type": "Dubai precious metals",
+          "url": "https://www.dmcc.ae/events",
+          "access": "Paid",
+          "region": "Dubai",
+          "notes": "Important MENA precious metals gathering.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Asian Steel Week / Steel Outlook (CRU/Argus)",
+          "type": "Asian steel gathering",
+          "url": "Various",
+          "access": "Paid",
+          "region": "Asia",
+          "notes": "Steel demand drives Zn galvanising / Ni stainless.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "LME Asia Week",
+          "type": "Regional LME equivalent",
+          "url": "https://www.lme.com/en/events",
+          "access": "Paid",
+          "region": "Hong Kong / Singapore",
+          "notes": "Regional metals gathering (May).",
+          "intermediation_relevance": 4
+        }
+      ]
+    },
+    {
+      "name": "Specialised Platforms",
+      "sources": [
+        {
+          "name": "S&P Global Mining Intelligence (Glacier Resource)",
+          "type": "Mining-project pipeline DB",
+          "url": "https://www.spglobal.com/marketintelligence/en/mi/products/mining-intelligence.html",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Project-by-project pipeline, M&A, exploration spend; absolutely critical.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "Wood Mackenzie Lens",
+          "type": "Asset-level mining + smelting DB",
+          "url": "https://www.woodmac.com/our-expertise/focus/Lens/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Asset-level cost curves + ownership.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "Project Blue",
+          "type": "Critical / specialty metals DB",
+          "url": "https://www.projectblue.io/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Battery metals + critical minerals project tracker.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Benchmark Mineral Intelligence",
+          "type": "Battery metals platform",
+          "url": "https://source.benchmarkminerals.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Lithium/cobalt/Ni-cathode-grade platform.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Adamas Intelligence",
+          "type": "REE + battery metals",
+          "url": "https://www.adamasintel.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Rare earths + EV motor/battery metals.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Rystad Critical Minerals",
+          "type": "Critical minerals platform",
+          "url": "https://www.rystadenergy.com/services/commodity-markets-services/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Project-pipeline + supply-demand.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "S&P Panjiva",
+          "type": "Bill-of-lading shipment data",
+          "url": "https://panjiva.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Counterparty discovery via shipment records.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "ImportGenius",
+          "type": "B/L shipment data",
+          "url": "https://www.importgenius.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Alternative to Panjiva.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Numerco",
+          "type": "Uranium / nuclear data (related)",
+          "url": "https://numerco.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Less relevant for base/precious; included for completeness.",
+          "intermediation_relevance": 1
+        },
+        {
+          "name": "Fastmarkets Battery Materials",
+          "type": "Battery materials platform",
+          "url": "https://www.fastmarkets.com/markets/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Lithium, cobalt, nickel cathode benchmarks.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "MetalMiner",
+          "type": "Procurement-focused platform",
+          "url": "https://agmetalminer.com/",
+          "access": "Free + Subscription",
+          "region": "USA",
+          "notes": "Procurement / hedging insights for industrials.",
+          "intermediation_relevance": 2
+        },
+        {
+          "name": "Scrap Monster",
+          "type": "Scrap metal pricing platform",
+          "url": "https://www.scrapmonster.com/",
+          "access": "Free + Subscription",
+          "region": "Global",
+          "notes": "Secondary supply side; recycler intel.",
+          "intermediation_relevance": 2
+        },
+        {
+          "name": "Bullion By Post Live Charts",
+          "type": "Retail bullion charts",
+          "url": "https://www.bullionbypost.eu/index/",
+          "access": "Free",
+          "region": "UK / EU",
+          "notes": "Retail-flow proxy.",
+          "intermediation_relevance": 1
+        }
+      ]
+    },
+    {
+      "name": "Academic - Think-tank",
+      "sources": [
+        {
+          "name": "CSIS Critical Minerals Programme",
+          "type": "DC think-tank",
+          "url": "https://www.csis.org/programs/energy-security-and-climate-change-program/projects/critical-minerals-supply-chain",
+          "access": "Free",
+          "region": "USA / Global",
+          "notes": "Strong on US critical minerals strategy + China supply chain.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "IISS Strategic Comments",
+          "type": "London think-tank",
+          "url": "https://www.iiss.org/",
+          "access": "Free + Subscription",
+          "region": "Global",
+          "notes": "Commentary on metals supply-chain geopolitics.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Carnegie Endowment Asia Programme",
+          "type": "Think-tank",
+          "url": "https://carnegieendowment.org/",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Asia / China commodity coverage.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Bruegel Critical Raw Materials Tracker",
+          "type": "EU think-tank",
+          "url": "https://www.bruegel.org/",
+          "access": "Free",
+          "region": "EU",
+          "notes": "EU critical-minerals policy analysis.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Atlantic Council Geoeconomics",
+          "type": "DC think-tank",
+          "url": "https://www.atlanticcouncil.org/programs/geoeconomics-center/",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Sanctions + commodity geopolitics.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Wilson Center China Environment Forum",
+          "type": "DC think-tank",
+          "url": "https://www.wilsoncenter.org/program/china-environment-forum",
+          "access": "Free",
+          "region": "Global",
+          "notes": "China resource + mining policy lens.",
+          "intermediation_relevance": 2
+        },
+        {
+          "name": "Resources for the Future (RFF)",
+          "type": "DC think-tank",
+          "url": "https://www.rff.org/",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Mining + environmental economics.",
+          "intermediation_relevance": 2
+        },
+        {
+          "name": "MIT Mining, Minerals and Society",
+          "type": "Academic",
+          "url": "https://mit.edu/",
+          "access": "Free (papers)",
+          "region": "Global",
+          "notes": "Academic research on mining + supply chains.",
+          "intermediation_relevance": 2
+        },
+        {
+          "name": "Imperial College Energy Futures Lab",
+          "type": "Academic",
+          "url": "https://www.imperial.ac.uk/energy-futures-lab/",
+          "access": "Free",
+          "region": "UK",
+          "notes": "Energy transition + critical minerals.",
+          "intermediation_relevance": 2
+        },
+        {
+          "name": "Resources Policy (Elsevier)",
+          "type": "Academic journal",
+          "url": "https://www.sciencedirect.com/journal/resources-policy",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Top-tier minerals economics journal.",
+          "intermediation_relevance": 2
+        },
+        {
+          "name": "Mineral Economics (Springer)",
+          "type": "Academic journal",
+          "url": "https://www.springer.com/journal/13563",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Minerals economics + finance.",
+          "intermediation_relevance": 2
+        },
+        {
+          "name": "ETC Group / Global Witness",
+          "type": "Civil society",
+          "url": "https://www.globalwitness.org/",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Investigative / NGO reports on mining sector ethics.",
+          "intermediation_relevance": 2
+        }
+      ]
+    },
+    {
+      "name": "Political Risk - Sanctions",
+      "sources": [
+        {
+          "name": "Eurasia Group",
+          "type": "Political risk consultancy",
+          "url": "https://www.eurasiagroup.net/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Top-of-class political risk; metals / mining focus on country risk + sanctions.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "Control Risks",
+          "type": "Political + integrity risk",
+          "url": "https://www.controlrisks.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "On-the-ground political risk + integrity DD.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "RWR Advisory Group",
+          "type": "China-focused risk",
+          "url": "https://www.rwradvisory.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Chinese state-linked entity tracking.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Verisk Maplecroft",
+          "type": "Country risk indices",
+          "url": "https://www.maplecroft.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Mining-specific country risk indices; ESG + political.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Refinitiv World-Check",
+          "type": "PEP + sanctions screening",
+          "url": "https://www.refinitiv.com/en/financial-data/risk-management/world-check-kyc-screening",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Industry-standard KYC tool.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "Dow Jones Risk & Compliance",
+          "type": "Sanctions + PEP screening",
+          "url": "https://www.dowjones.com/professional/risk/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Major alternative to World-Check.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "LexisNexis Risk Solutions",
+          "type": "KYC / AML data",
+          "url": "https://risk.lexisnexis.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "KYC + sanctions screening.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Sayari Graph",
+          "type": "Corporate-network DD",
+          "url": "https://sayari.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Beneficial ownership + UBO tracing; great for opaque counterparties.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "Open Sanctions / OpenCorporates",
+          "type": "Open-source DD",
+          "url": "https://www.opensanctions.org/",
+          "access": "Free + API",
+          "region": "Global",
+          "notes": "Open sanctions + UBO data; useful free tier.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "RUSI Centre for Financial Crime",
+          "type": "London think-tank",
+          "url": "https://www.rusi.org/",
+          "access": "Free",
+          "region": "UK / Global",
+          "notes": "Sanctions + financial crime in commodities trade.",
+          "intermediation_relevance": 3
+        }
+      ]
+    },
+    {
+      "name": "Patents - Technology",
+      "sources": [
+        {
+          "name": "Lens.org",
+          "type": "Free patent search",
+          "url": "https://www.lens.org/",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Patents + scholarly works; very strong free tier.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Google Patents",
+          "type": "Free patent search",
+          "url": "https://patents.google.com/",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Easy patent discovery.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Espacenet (EPO)",
+          "type": "European patent office",
+          "url": "https://worldwide.espacenet.com/",
+          "access": "Free",
+          "region": "Europe / Global",
+          "notes": "EPO patent search.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "USPTO Patent Search",
+          "type": "US patent office",
+          "url": "https://www.uspto.gov/patents/search",
+          "access": "Free",
+          "region": "USA",
+          "notes": "US patents.",
+          "intermediation_relevance": 2
+        },
+        {
+          "name": "Derwent Innovation",
+          "type": "Commercial patent platform",
+          "url": "https://www.derwentinnovation.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Commercial patent intelligence.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "PatSnap",
+          "type": "Commercial patent platform",
+          "url": "https://www.patsnap.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Patent + R&D analytics.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "aXedras (LBMA gold provenance)",
+          "type": "Industry blockchain platform",
+          "url": "https://www.axedras.com/",
+          "access": "Member access",
+          "region": "Global",
+          "notes": "Bar-level gold provenance from refiner to vault.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Tracr (De Beers diamonds)",
+          "type": "Industry blockchain",
+          "url": "https://www.tracr.com/",
+          "access": "Member access",
+          "region": "Global",
+          "notes": "Diamond provenance.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Provenance Proof (Gübelin)",
+          "type": "Gemstone provenance",
+          "url": "https://www.provenanceproof.com/",
+          "access": "Member access",
+          "region": "Global",
+          "notes": "Coloured stone + emerald-paint tech.",
+          "intermediation_relevance": 2
+        },
+        {
+          "name": "Benchmark Mineral Intelligence Patents Tracker",
+          "type": "Battery-metal patent watch",
+          "url": "https://www.benchmarkminerals.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "EV battery cathode-chemistry IP tracking.",
+          "intermediation_relevance": 3
+        }
+      ]
+    },
+    {
+      "name": "AI - Alt-Data",
+      "sources": [
+        {
+          "name": "RavenPack News Analytics",
+          "type": "AI news sentiment",
+          "url": "https://www.ravenpack.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "News-sentiment tagging across commodities + miners.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Brain Sentiment Indicator",
+          "type": "AI commodity sentiment",
+          "url": "https://www.braincompany.co/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Commodities-specific sentiment.",
+          "intermediation_relevance": 2
+        },
+        {
+          "name": "Stockbridge Risk Management",
+          "type": "Mining-sector AI",
+          "url": "https://www.stockbridge.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Mining-equity flow analysis.",
+          "intermediation_relevance": 2
+        },
+        {
+          "name": "Earthi / Capella Space (sat imagery)",
+          "type": "Satellite-derived mining data",
+          "url": "https://earthi.space/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Sat-derived mining/smelter activity.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Spire Global / Planet Labs",
+          "type": "Earth observation",
+          "url": "https://www.planet.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Mine-pit area, smelter heat, port loading vessel detection.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Marine Traffic",
+          "type": "Ship tracking (free + paid)",
+          "url": "https://www.marinetraffic.com/",
+          "access": "Free + Subscription",
+          "region": "Global",
+          "notes": "Public AIS — free vessel tracking.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Vessel Finder",
+          "type": "Ship tracking",
+          "url": "https://www.vesselfinder.com/",
+          "access": "Free + Subscription",
+          "region": "Global",
+          "notes": "Public AIS — alternative to Marine Traffic.",
+          "intermediation_relevance": 2
+        },
+        {
+          "name": "Skarn Associates Mining ESG",
+          "type": "Mine-level GHG / water benchmarks",
+          "url": "https://skarnassociates.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Per-mine ESG benchmarking — critical for green-financed deals.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "ESG Book / MSCI ESG",
+          "type": "ESG ratings",
+          "url": "https://www.esgbook.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Mining-sector ESG ratings.",
+          "intermediation_relevance": 3
+        }
+      ]
+    }
+  ]
+}
