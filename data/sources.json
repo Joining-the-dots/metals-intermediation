@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "version": "v1",
+    "version": "v2",
     "built": "2026-04-28",
-    "total_sources": 261
+    "total_sources": 287
   },
   "categories": [
     {
@@ -507,6 +507,60 @@
           "region": "Global",
           "notes": "Section 232 tariffs (steel/Al), Section 301 China tariffs.",
           "intermediation_relevance": 4
+        },
+        {
+          "name": "World Nuclear Association (WNA)",
+          "type": "Nuclear industry body",
+          "url": "https://www.world-nuclear.org/",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Authoritative on global reactor + uranium statistics.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "International Atomic Energy Agency (IAEA)",
+          "type": "UN nuclear agency",
+          "url": "https://www.iaea.org/",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Reactor inventory + fuel-cycle data; Power Reactor Information System (PRIS).",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "OECD Nuclear Energy Agency (NEA)",
+          "type": "OECD nuclear body",
+          "url": "https://www.oecd-nea.org/",
+          "access": "Free",
+          "region": "OECD",
+          "notes": "Red Book — biennial uranium resources + production reference.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "US EIA Nuclear Statistics",
+          "type": "US Energy Information Administration",
+          "url": "https://www.eia.gov/nuclear/",
+          "access": "Free",
+          "region": "USA",
+          "notes": "US reactor + uranium statistics.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "US Department of Energy NNSA",
+          "type": "Nuclear Security Administration",
+          "url": "https://www.energy.gov/nnsa/",
+          "access": "Free",
+          "region": "USA",
+          "notes": "HEU policy, naval fuel, HALEU programmes.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "UK Nuclear Decommissioning Authority",
+          "type": "UK nuclear",
+          "url": "https://www.gov.uk/government/organisations/nuclear-decommissioning-authority",
+          "access": "Free",
+          "region": "UK",
+          "notes": "UK fuel cycle + decommissioning.",
+          "intermediation_relevance": 3
         }
       ]
     },
@@ -1161,6 +1215,114 @@
           "region": "Global",
           "notes": "Long-form historical production/consumption series.",
           "intermediation_relevance": 3
+        },
+        {
+          "name": "UxC LLC (Ux Consulting)",
+          "type": "Uranium price assessment + research",
+          "url": "https://www.uxc.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Most-cited Western uranium spot + LT price publisher.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "TradeTech",
+          "type": "Uranium price + market research",
+          "url": "https://www.uranium.info/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Alternative U-price publisher; weekly U3O8 spot + term.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Mysteel (Steel + Iron Ore)",
+          "type": "Chinese steel + iron ore",
+          "url": "https://www.mysteel.net/",
+          "access": "Free + Subscription",
+          "region": "China",
+          "notes": "Daily Chinese rebar/HRC/iron ore prices; the China benchmark.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "Argus Iron Ore Daily",
+          "type": "Iron ore daily assessments",
+          "url": "https://www.argusmedia.com/en/metals/iron-ore",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Argus Iron Ore prices + China port stock.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "Platts Iron Ore (S&P)",
+          "type": "Iron ore + steel benchmarks",
+          "url": "https://www.spglobal.com/commodityinsights/en/products/iron-ore",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Source of LME iron-ore-fines benchmark + IODEX.",
+          "intermediation_relevance": 5
+        },
+        {
+          "name": "World Steel Dynamics (WSD)",
+          "type": "Steel research + cost curves",
+          "url": "https://www.worldsteeldynamics.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Independent steel research; cost-curve gold standard.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "CRU Steel",
+          "type": "Steel research",
+          "url": "https://www.crugroup.com/analysis/steel/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Major steel cost-curve + supply-demand modelling.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Steel Business Briefing (SBB - Platts)",
+          "type": "Steel news + assessments",
+          "url": "https://www.spglobal.com/commodityinsights/en/products/sbb-platts",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Daily steel news + global price assessments.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Tex Report (Japan)",
+          "type": "Steel + scrap news (Japan)",
+          "url": "https://www.tex-report.co.jp/",
+          "access": "Subscription",
+          "region": "Japan / Asia",
+          "notes": "Japanese steel + scrap pricing reference.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "SteelHome (China)",
+          "type": "Chinese steel pricing",
+          "url": "https://www.steelhome.cn/",
+          "access": "Subscription",
+          "region": "China",
+          "notes": "Granular Chinese steel + iron ore data.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "SteelOrbis",
+          "type": "Global steel news + pricing",
+          "url": "https://www.steelorbis.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Steel global price + news service.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Kallanish Steel",
+          "type": "Steel news + assessments",
+          "url": "https://www.kallanish.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Steel commercial intelligence.",
+          "intermediation_relevance": 3
         }
       ]
     },
@@ -1346,6 +1508,42 @@
           "region": "Global",
           "notes": "EV battery + energy storage metals demand modelling.",
           "intermediation_relevance": 4
+        },
+        {
+          "name": "Numerco Uranium Trading",
+          "type": "Uranium trader + research",
+          "url": "https://numerco.com/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Specialty uranium broker + research.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Cantor Fitzgerald Uranium Trading",
+          "type": "Sell-side uranium desk",
+          "url": "https://www.cantorprime.com/",
+          "access": "Client only",
+          "region": "Global",
+          "notes": "One of few investment-bank uranium desks.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "BMO Uranium Equity Research",
+          "type": "Mining equity research",
+          "url": "https://capitalmarkets.bmo.com/",
+          "access": "Client only",
+          "region": "Global",
+          "notes": "Strong uranium issuer coverage.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "Haywood Securities Uranium",
+          "type": "Uranium equity research",
+          "url": "https://www.haywood.com/",
+          "access": "Client only",
+          "region": "Canada / Global",
+          "notes": "Specialist uranium-issuer coverage.",
+          "intermediation_relevance": 3
         }
       ]
     },
@@ -2037,6 +2235,42 @@
           "region": "UK / EU",
           "notes": "Retail-flow proxy.",
           "intermediation_relevance": 1
+        },
+        {
+          "name": "UxC Lookout (uranium)",
+          "type": "Uranium market dashboard",
+          "url": "https://www.uxc.com/p/products/",
+          "access": "Subscription",
+          "region": "Global",
+          "notes": "Companion to UxC pricing.",
+          "intermediation_relevance": 4
+        },
+        {
+          "name": "CME / NYMEX Uranium Futures",
+          "type": "Uranium futures benchmark",
+          "url": "https://www.cmegroup.com/markets/metals.html",
+          "access": "Free + Subscription",
+          "region": "USA / Global",
+          "notes": "U3O8 futures (UX); newer instrument.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Iron Ore Investor Relations Hub (IRIO)",
+          "type": "Iron ore-specific IR aggregator",
+          "url": "https://www.irio.io/",
+          "access": "Free",
+          "region": "Global",
+          "notes": "Iron ore producer earnings calls + materials.",
+          "intermediation_relevance": 3
+        },
+        {
+          "name": "Pellet Premium Index (Vale + Cliffs)",
+          "type": "Iron ore quality premium",
+          "url": "Issuer reports",
+          "access": "Free (issuer)",
+          "region": "Global",
+          "notes": "DR pellet vs fines premium tracking.",
+          "intermediation_relevance": 3
         }
       ]
     },

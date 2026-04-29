@@ -1,0 +1,144 @@
+{
+  "metadata": {
+    "built": "2026-04-28",
+    "version": "v1",
+    "note": "Stock levels rotate fast. Use these as schema templates; refresh from listed sources daily/weekly."
+  },
+  "lme_stocks": {
+    "source": "https://www.lme.com/en/market-data/lme-stocks-data",
+    "refresh_cadence": "Daily 9am London",
+    "schema": [
+      "metal",
+      "total_warrants",
+      "on_warrant",
+      "cancelled_warrants",
+      "by_location"
+    ],
+    "metals_tracked": [
+      "Aluminium",
+      "Aluminium Alloy",
+      "Copper",
+      "Lead",
+      "Nickel",
+      "Tin",
+      "Zinc",
+      "Cobalt",
+      "Lithium Hydroxide"
+    ],
+    "key_locations": [
+      "Rotterdam (NL)",
+      "Vlissingen (NL)",
+      "Hamburg (DE)",
+      "Antwerp (BE)",
+      "Singapore (SG)",
+      "Busan (KR)",
+      "Port Klang (MY)",
+      "Johor (MY)",
+      "Detroit (US)",
+      "Chicago (US)",
+      "Mobile (US)",
+      "New Orleans (US)",
+      "Genoa (IT)"
+    ],
+    "interpretation": {
+      "Falling on-warrant + rising cancelled": "Bullish physical signal; metal moving off-exchange",
+      "Rising on-warrant": "Bearish physical signal; metal returning to exchange (often forced)",
+      "Concentration in one warehouse + one owner": "Squeeze signal; check FCA Section 84"
+    }
+  },
+  "shfe_stocks": {
+    "source": "https://www.shfe.com.cn/eng/",
+    "refresh_cadence": "Weekly Friday",
+    "schema": [
+      "metal",
+      "total_stock",
+      "by_location"
+    ],
+    "metals_tracked": [
+      "Copper",
+      "Aluminium",
+      "Zinc",
+      "Lead",
+      "Nickel",
+      "Tin",
+      "Gold",
+      "Silver"
+    ]
+  },
+  "comex_stocks": {
+    "source": "https://www.cmegroup.com/markets/metals.html",
+    "refresh_cadence": "Daily settlement",
+    "schema": [
+      "metal",
+      "registered",
+      "eligible"
+    ],
+    "metals_tracked": [
+      "Copper (HG)",
+      "Gold (GC)",
+      "Silver (SI)"
+    ]
+  },
+  "physical_premiums": {
+    "Yangshan Copper Premium": {
+      "source": "SMM",
+      "use": "Chinese physical demand barometer"
+    },
+    "Midwest US Aluminium Premium": {
+      "source": "Platts MWP",
+      "use": "US tariff + physical premium"
+    },
+    "Rotterdam Aluminium DUP": {
+      "source": "Argus / Platts",
+      "use": "EU physical premium"
+    },
+    "Singapore Aluminium MJP": {
+      "source": "Argus",
+      "use": "Asia ex-China premium"
+    },
+    "European Cu billet premium": {
+      "source": "Platts",
+      "use": "European fabrication demand"
+    },
+    "Indian gold premium/discount to London": {
+      "source": "MMTC, ICEX",
+      "use": "Indian retail gold demand"
+    }
+  },
+  "etf_custody_signals": {
+    "Au": [
+      "SPDR Gold Shares (GLD)",
+      "iShares Gold Trust (IAU)",
+      "Aberdeen Standard Physical Gold"
+    ],
+    "Ag": [
+      "iShares Silver Trust (SLV)",
+      "Aberdeen Physical Silver"
+    ],
+    "Pt": [
+      "Aberdeen Standard Physical Platinum (PPLT)",
+      "WisdomTree Physical Platinum"
+    ],
+    "Pd": [
+      "Aberdeen Standard Physical Palladium (PALL)"
+    ],
+    "U": [
+      "Sprott Physical Uranium Trust (U.UN)",
+      "Yellow Cake plc (YCA.L)"
+    ]
+  },
+  "trade_flow_pointers": [
+    "Panjiya bills-of-lading database (subscription)",
+    "ImportGenius shipment data",
+    "China Customs (haiguan) monthly metal imports/exports",
+    "USITC DataWeb",
+    "UN Comtrade HS codes 71/72/74/75/76/78/79/80/81"
+  ],
+  "warehousing_company_disclosures": {
+    "Access World": "https://www.accessworld.com/",
+    "C. Steinweg": "https://www.steinweg.com/",
+    "Pacorini Metals": "https://www.pacorini.com/",
+    "Henry Bath": "https://www.henrybath.com/",
+    "ISTIM": "https://www.istimwarehousing.com/"
+  }
+}

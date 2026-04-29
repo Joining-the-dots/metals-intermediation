@@ -1,6 +1,7 @@
 {
   "metadata": {
-    "built": "2026-04-28"
+    "built": "2026-04-28",
+    "total_metals": 15
   },
   "metals": [
     {
@@ -98,6 +99,30 @@
       "primary_uses": "Solder (~50%): electronics manufacture (PCBs, semi packaging).",
       "secondary_uses": "Tinplate (food cans); chemicals (PVC stabilisers); alloys; Pb-acid grids.",
       "demand_drivers": "Electronics + AI build-out; Myanmar Wa State + Indonesian export policy supply risks."
+    },
+    {
+      "metal": "Iron Ore",
+      "symbol": "Fe2O3 / Fe3O4",
+      "annual_demand": "~2,500 million tonnes/yr",
+      "primary_uses": "Steelmaking (>98%) — blast furnace burden, DRI/HBI feed, sinter, pellet plants.",
+      "secondary_uses": "Pigments; sinker weights; magnet manufacture; cement additive (ferrites).",
+      "demand_drivers": "Chinese real estate + infrastructure (50%+ of global steel); Indian + SE Asian growth; energy transition (wind tower steel, EV chassis); pellet premium for green DR-EAF steel."
+    },
+    {
+      "metal": "Steel",
+      "symbol": "Fe + C alloys",
+      "annual_demand": "~1,900 million tonnes crude/yr",
+      "primary_uses": "Construction (~52%) — rebar, structural beams, sheet pile, decking; mechanical equipment (~16%); metal goods (~13%); transportation (~12%); domestic appliances (~2%).",
+      "secondary_uses": "Energy infrastructure (pipelines + wind towers + nuclear pressure vessels); electrical steels (transformers + motors); tool + speciality steel (aerospace, oil & gas OCTG).",
+      "demand_drivers": "Construction cycle (China decline, India/SEA growth); EV uptake (lighter but still steel-heavy); decarbonisation (DRI-EAF green steel transition); offshore wind (towers + monopiles); LNG/H2 pipeline build-out."
+    },
+    {
+      "metal": "Uranium",
+      "symbol": "U (U3O8)",
+      "annual_demand": "~75,000 tU/yr produced; ~67,000 tU consumed",
+      "primary_uses": "Nuclear power generation (~99%) — LWR fuel (PWR + BWR); CANDU heavy-water; Russian VVER fleet.",
+      "secondary_uses": "Naval propulsion (subs + carriers, HEU); medical isotope production (Mo-99 generators); academic + industrial research; SMR HALEU fuel pipeline; depleted U for armour-piercing rounds.",
+      "demand_drivers": "Nuclear renaissance (Western policy reversals 2022+); SMR deployment 2026+; Chinese + Indian reactor build-out (China >250 reactors planned by 2050); Russian/Kazakh supply geopolitics; Sprott Physical U Trust spot demand; AI data-centre PPAs (Constellation/Microsoft, Talen/AWS, Kairos/Google)."
     }
   ]
 }

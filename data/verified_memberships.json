@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "version": "v1",
+    "version": "v3-cleaned",
     "built": "2026-04-28",
-    "total_firms": 957
+    "total_firms": 925
   },
   "firms": [
     {
@@ -204,18 +204,6 @@
       "aliases": [],
       "memberships": {
         "JPX/TOCOM": true
-      },
-      "shfe_id": ""
-    },
-    {
-      "name": "Albert Cheng",
-      "hq_country": "",
-      "lbma_category": "",
-      "lbma_type": "",
-      "aliases": [],
-      "memberships": {
-        "SBMA": true,
-        "SBMA Category": "Affiliate"
       },
       "shfe_id": ""
     },
@@ -1363,18 +1351,6 @@
       "shfe_id": ""
     },
     {
-      "name": "BUSINESS DIRECTOR",
-      "hq_country": "",
-      "lbma_category": "",
-      "lbma_type": "",
-      "aliases": [],
-      "memberships": {
-        "SBMA": true,
-        "SBMA Category": "Affiliate"
-      },
-      "shfe_id": ""
-    },
-    {
       "name": "C.HAFNER GmbH + Co. KG",
       "hq_country": "Germany",
       "lbma_category": "Affiliate Member",
@@ -1478,18 +1454,6 @@
       ],
       "memberships": {
         "SGE International Board": true
-      },
-      "shfe_id": ""
-    },
-    {
-      "name": "CEO",
-      "hq_country": "",
-      "lbma_category": "",
-      "lbma_type": "",
-      "aliases": [],
-      "memberships": {
-        "SBMA": true,
-        "SBMA Category": "Affiliate"
       },
       "shfe_id": ""
     },
@@ -1617,18 +1581,6 @@
       "aliases": [],
       "memberships": {
         "JPX/TOCOM": true
-      },
-      "shfe_id": ""
-    },
-    {
-      "name": "CHIEF EXECUTIVE OFFICER",
-      "hq_country": "",
-      "lbma_category": "",
-      "lbma_type": "",
-      "aliases": [],
-      "memberships": {
-        "SBMA": true,
-        "SBMA Category": "Affiliate"
       },
       "shfe_id": ""
     },
@@ -2436,18 +2388,6 @@
       "shfe_id": ""
     },
     {
-      "name": "Clara Chang",
-      "hq_country": "",
-      "lbma_category": "",
-      "lbma_type": "",
-      "aliases": [],
-      "memberships": {
-        "SBMA": true,
-        "SBMA Category": "Affiliate"
-      },
-      "shfe_id": ""
-    },
-    {
       "name": "Clasic Bullion Jewellery Pte Ltd",
       "hq_country": "",
       "lbma_category": "",
@@ -3172,18 +3112,6 @@
       "shfe_id": ""
     },
     {
-      "name": "Emily Oh",
-      "hq_country": "",
-      "lbma_category": "",
-      "lbma_type": "",
-      "aliases": [],
-      "memberships": {
-        "SBMA": true,
-        "SBMA Category": "Affiliate"
-      },
-      "shfe_id": ""
-    },
-    {
       "name": "Epoch Capital Pty Ltd.*2",
       "hq_country": "",
       "lbma_category": "",
@@ -3231,30 +3159,6 @@
     },
     {
       "name": "Executive Director, Head of Commodities Sales – APAC",
-      "hq_country": "",
-      "lbma_category": "",
-      "lbma_type": "",
-      "aliases": [],
-      "memberships": {
-        "SBMA": true,
-        "SBMA Category": "Affiliate"
-      },
-      "shfe_id": ""
-    },
-    {
-      "name": "Fabian Lew",
-      "hq_country": "",
-      "lbma_category": "",
-      "lbma_type": "",
-      "aliases": [],
-      "memberships": {
-        "SBMA": true,
-        "SBMA Category": "Affiliate"
-      },
-      "shfe_id": ""
-    },
-    {
-      "name": "Facebook",
       "hq_country": "",
       "lbma_category": "",
       "lbma_type": "",
@@ -4223,18 +4127,6 @@
       "memberships": {
         "LBMA Member": true,
         "LBMA Affiliate": true
-      },
-      "shfe_id": ""
-    },
-    {
-      "name": "He has joined SBMA since February, 2022.",
-      "hq_country": "",
-      "lbma_category": "",
-      "lbma_type": "",
-      "aliases": [],
-      "memberships": {
-        "SBMA": true,
-        "SBMA Category": "Affiliate"
       },
       "shfe_id": ""
     },
@@ -6019,18 +5911,6 @@
       "shfe_id": ""
     },
     {
-      "name": "Lee Jia Yi",
-      "hq_country": "",
-      "lbma_category": "",
-      "lbma_type": "",
-      "aliases": [],
-      "memberships": {
-        "SBMA": true,
-        "SBMA Category": "Affiliate"
-      },
-      "shfe_id": ""
-    },
-    {
       "name": "Legend Precious Gold Company Limited/ Co. Ltd.",
       "hq_country": "",
       "lbma_category": "",
@@ -6078,18 +5958,6 @@
       ],
       "memberships": {
         "SGE Main Board": true
-      },
-      "shfe_id": ""
-    },
-    {
-      "name": "Linkedin",
-      "hq_country": "",
-      "lbma_category": "",
-      "lbma_type": "",
-      "aliases": [],
-      "memberships": {
-        "SBMA": true,
-        "SBMA Category": "Affiliate"
       },
       "shfe_id": ""
     },
@@ -6273,42 +6141,6 @@
       "memberships": {
         "SBMA": true,
         "SBMA Category": "Local Assoc"
-      },
-      "shfe_id": ""
-    },
-    {
-      "name": "Margaret Wong",
-      "hq_country": "",
-      "lbma_category": "",
-      "lbma_type": "",
-      "aliases": [],
-      "memberships": {
-        "SBMA": true,
-        "SBMA Category": "Affiliate"
-      },
-      "shfe_id": ""
-    },
-    {
-      "name": "MARKETING & COMMUNICATIONS EXECUTIVE",
-      "hq_country": "",
-      "lbma_category": "",
-      "lbma_type": "",
-      "aliases": [],
-      "memberships": {
-        "SBMA": true,
-        "SBMA Category": "Affiliate"
-      },
-      "shfe_id": ""
-    },
-    {
-      "name": "MARKETING & COMMUNICATIONS OFFICER",
-      "hq_country": "",
-      "lbma_category": "",
-      "lbma_type": "",
-      "aliases": [],
-      "memberships": {
-        "SBMA": true,
-        "SBMA Category": "Affiliate"
       },
       "shfe_id": ""
     },
@@ -7014,150 +6846,6 @@
       "shfe_id": ""
     },
     {
-      "name": "Mr Alan Liew",
-      "hq_country": "",
-      "lbma_category": "",
-      "lbma_type": "",
-      "aliases": [],
-      "memberships": {
-        "SBMA": true,
-        "SBMA Category": "Affiliate"
-      },
-      "shfe_id": ""
-    },
-    {
-      "name": "Mr Andrew Clarke",
-      "hq_country": "",
-      "lbma_category": "",
-      "lbma_type": "",
-      "aliases": [],
-      "memberships": {
-        "SBMA": true,
-        "SBMA Category": "Affiliate"
-      },
-      "shfe_id": ""
-    },
-    {
-      "name": "Mr Bernard Sin",
-      "hq_country": "",
-      "lbma_category": "",
-      "lbma_type": "",
-      "aliases": [],
-      "memberships": {
-        "SBMA": true,
-        "SBMA Category": "Affiliate"
-      },
-      "shfe_id": ""
-    },
-    {
-      "name": "Mr Kazuya Naoki",
-      "hq_country": "",
-      "lbma_category": "",
-      "lbma_type": "",
-      "aliases": [],
-      "memberships": {
-        "SBMA": true,
-        "SBMA Category": "Affiliate"
-      },
-      "shfe_id": ""
-    },
-    {
-      "name": "Mr KL Yap",
-      "hq_country": "",
-      "lbma_category": "",
-      "lbma_type": "",
-      "aliases": [],
-      "memberships": {
-        "SBMA": true,
-        "SBMA Category": "Affiliate"
-      },
-      "shfe_id": ""
-    },
-    {
-      "name": "Mr Nikos Kavalis",
-      "hq_country": "",
-      "lbma_category": "",
-      "lbma_type": "",
-      "aliases": [],
-      "memberships": {
-        "SBMA": true,
-        "SBMA Category": "Affiliate"
-      },
-      "shfe_id": ""
-    },
-    {
-      "name": "Mr Nuttapong Hirunyasiri",
-      "hq_country": "",
-      "lbma_category": "",
-      "lbma_type": "",
-      "aliases": [],
-      "memberships": {
-        "SBMA": true,
-        "SBMA Category": "Affiliate"
-      },
-      "shfe_id": ""
-    },
-    {
-      "name": "Mr Raman Walia",
-      "hq_country": "",
-      "lbma_category": "",
-      "lbma_type": "",
-      "aliases": [],
-      "memberships": {
-        "SBMA": true,
-        "SBMA Category": "Affiliate"
-      },
-      "shfe_id": ""
-    },
-    {
-      "name": "Mr Shaokai Fan",
-      "hq_country": "",
-      "lbma_category": "",
-      "lbma_type": "",
-      "aliases": [],
-      "memberships": {
-        "SBMA": true,
-        "SBMA Category": "Affiliate"
-      },
-      "shfe_id": ""
-    },
-    {
-      "name": "Mr Vinh Nguyen",
-      "hq_country": "",
-      "lbma_category": "",
-      "lbma_type": "",
-      "aliases": [],
-      "memberships": {
-        "SBMA": true,
-        "SBMA Category": "Affiliate"
-      },
-      "shfe_id": ""
-    },
-    {
-      "name": "Ms Crystal Xu",
-      "hq_country": "",
-      "lbma_category": "",
-      "lbma_type": "",
-      "aliases": [],
-      "memberships": {
-        "SBMA": true,
-        "SBMA Category": "Affiliate"
-      },
-      "shfe_id": ""
-    },
-    {
-      "name": "Ms Pawan Nawawattanasub",
-      "hq_country": "",
-      "lbma_category": "",
-      "lbma_type": "",
-      "aliases": [],
-      "memberships": {
-        "SBMA": true,
-        "SBMA Category": "Affiliate"
-      },
-      "shfe_id": ""
-    },
-    {
       "name": "MTS Gold Global Trading Pte Ltd",
       "hq_country": "",
       "lbma_category": "",
@@ -7624,18 +7312,6 @@
       "shfe_id": ""
     },
     {
-      "name": "OPERATIONS & ADMIN EXECUTIVE",
-      "hq_country": "",
-      "lbma_category": "",
-      "lbma_type": "",
-      "aliases": [],
-      "memberships": {
-        "SBMA": true,
-        "SBMA Category": "Affiliate"
-      },
-      "shfe_id": ""
-    },
-    {
       "name": "Orient Finance Holdings (Hong Kong) Ltd.",
       "hq_country": "",
       "lbma_category": "",
@@ -7855,18 +7531,6 @@
       ],
       "memberships": {
         "SGE Main Board": true
-      },
-      "shfe_id": ""
-    },
-    {
-      "name": "Privacy Policy",
-      "hq_country": "",
-      "lbma_category": "",
-      "lbma_type": "",
-      "aliases": [],
-      "memberships": {
-        "SBMA": true,
-        "SBMA Category": "Affiliate"
       },
       "shfe_id": ""
     },
@@ -8106,18 +7770,6 @@
       "aliases": [],
       "memberships": {
         "LME Clear": true
-      },
-      "shfe_id": ""
-    },
-    {
-      "name": "Regional Director, Greater China",
-      "hq_country": "",
-      "lbma_category": "",
-      "lbma_type": "",
-      "aliases": [],
-      "memberships": {
-        "SBMA": true,
-        "SBMA Category": "Affiliate"
       },
       "shfe_id": ""
     },
@@ -9667,7 +9319,7 @@
       "aliases": [],
       "memberships": {
         "SBMA": true,
-        "SBMA Category": "Affiliate"
+        "SBMA Category": "Foreign Assoc"
       },
       "shfe_id": ""
     },
@@ -9961,18 +9613,6 @@
       "memberships": {
         "LBMA Member": true,
         "LBMA Full Member": true
-      },
-      "shfe_id": ""
-    },
-    {
-      "name": "Terms and Conditions of Use",
-      "hq_country": "",
-      "lbma_category": "",
-      "lbma_type": "",
-      "aliases": [],
-      "memberships": {
-        "SBMA": true,
-        "SBMA Category": "Affiliate"
       },
       "shfe_id": ""
     },
@@ -10529,18 +10169,6 @@
       "shfe_id": ""
     },
     {
-      "name": "Twitter",
-      "hq_country": "",
-      "lbma_category": "",
-      "lbma_type": "",
-      "aliases": [],
-      "memberships": {
-        "SBMA": true,
-        "SBMA Category": "Affiliate"
-      },
-      "shfe_id": ""
-    },
-    {
       "name": "TXG Bullion Sdn Bhd",
       "hq_country": "",
       "lbma_category": "",
@@ -10763,18 +10391,6 @@
       "memberships": {
         "LBMA Member": true,
         "LBMA Full Member": true
-      },
-      "shfe_id": ""
-    },
-    {
-      "name": "Vice President",
-      "hq_country": "",
-      "lbma_category": "",
-      "lbma_type": "",
-      "aliases": [],
-      "memberships": {
-        "SBMA": true,
-        "SBMA Category": "Affiliate"
       },
       "shfe_id": ""
     },

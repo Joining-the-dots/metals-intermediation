@@ -1,0 +1,327 @@
+{
+  "metadata": {
+    "built": "2026-04-28",
+    "version": "v1"
+  },
+  "deal_types": [
+    {
+      "id": "PXF",
+      "name": "Pre-Export Finance (PXF)",
+      "category": "Producer financing",
+      "counterparty": "Miners + refiners with secured offtake",
+      "trigger_signals": [
+        "Capex announcement at a mine in late development",
+        "First-production milestone",
+        "New offtake agreement disclosed in MD&A",
+        "Major refi cycle for export-revenue producers"
+      ],
+      "tags_relevant": [
+        "VC-Mining",
+        "VC-Refining"
+      ],
+      "intermediation_role": "Direct lender or syndicate participant",
+      "ticket_size": "$50m – $1bn",
+      "tenor": "1-5 years revolving",
+      "competitor_notes": "ING, Standard Chartered, BNP, Natixis, ICBC dominate; Citi growing"
+    },
+    {
+      "id": "InventoryFin",
+      "name": "Inventory Finance / Repos",
+      "category": "Working-capital financing against physical metal",
+      "counterparty": "Refiners, traders, fabricators holding warranted metal",
+      "trigger_signals": [
+        "Rising LME stock levels at specific warehouse → owner needs financing",
+        "Spread between cash-3m forward (contango) widening",
+        "Trader secondary equity raise (signal of stretched RCF)",
+        "Smelter quarterly report shows growing concentrate inventory"
+      ],
+      "tags_relevant": [
+        "VC-Refining",
+        "VC-Smelting",
+        "VC-Industrial",
+        "VC-OTC"
+      ],
+      "intermediation_role": "Lender against LME warrants or shadow warrants; repo principal",
+      "ticket_size": "$10m – $500m",
+      "tenor": "30-365 days, rolled",
+      "competitor_notes": "Trafigura, Glencore, Sucden, Marex, ICBC Standard, Natixis"
+    },
+    {
+      "id": "Streaming",
+      "name": "Streaming & Royalty Deals",
+      "category": "Forward-purchase of production at fixed discount",
+      "counterparty": "Mid-cap miners needing non-dilutive capital",
+      "trigger_signals": [
+        "Junior with funded feasibility study",
+        "Mid-cap with capex >50% of market cap pending",
+        "Distressed equity unable to issue at premium",
+        "Restart financing (e.g. uranium juniors)"
+      ],
+      "tags_relevant": [
+        "VC-Mining"
+      ],
+      "intermediation_role": "Co-investor alongside Wheaton/Franco/Triple Flag/Royal Gold/Sandstorm",
+      "ticket_size": "$50m – $500m",
+      "tenor": "Life-of-mine",
+      "competitor_notes": "Wheaton, Franco-Nevada, Triple Flag, Royal Gold, Sandstorm, Nomad — high IRR competitive market"
+    },
+    {
+      "id": "Offtake",
+      "name": "Offtake-Linked Structured Trade Finance",
+      "category": "Term finance secured against contracted offtake",
+      "counterparty": "Producers + smelters with multi-year offtakes",
+      "trigger_signals": [
+        "Long-term offtake agreement signed",
+        "New refinery commissioning",
+        "Battery materials offtake with auto-OEM as anchor",
+        "Concentrate offtake to a smelter (TC/RC negotiation)"
+      ],
+      "tags_relevant": [
+        "VC-Mining",
+        "VC-Smelting",
+        "VC-Refining",
+        "VC-Concentrate"
+      ],
+      "intermediation_role": "Structurer + lender; agency role on syndicate",
+      "ticket_size": "$100m – $2bn",
+      "tenor": "3-10 years"
+    },
+    {
+      "id": "TC-RC-Repack",
+      "name": "Smelter TC/RC Repack",
+      "category": "Securitisation of treatment + refining charge revenue",
+      "counterparty": "Custom Cu/Zn/Pb/Ni smelters",
+      "trigger_signals": [
+        "TC/RC environment compressing",
+        "Smelter needing capex but unable to issue corporate debt",
+        "Concentrate-to-cathode spread widening"
+      ],
+      "tags_relevant": [
+        "VC-Smelting"
+      ],
+      "intermediation_role": "Structurer of TC/RC-backed notes",
+      "ticket_size": "$50m – $300m",
+      "tenor": "3-7 years"
+    },
+    {
+      "id": "ProjectFinance",
+      "name": "Mine Project Finance",
+      "category": "Limited-recourse debt for greenfield/expansion",
+      "counterparty": "Single-asset SPVs at mid-cap miners",
+      "trigger_signals": [
+        "DFS/FEED published",
+        "FID announcement",
+        "Equity raise gap between feasibility and construction"
+      ],
+      "tags_relevant": [
+        "VC-Mining"
+      ],
+      "intermediation_role": "Lead arranger or club participant",
+      "ticket_size": "$100m – $3bn",
+      "tenor": "7-15 years amortising"
+    },
+    {
+      "id": "WorkingCap",
+      "name": "Working Capital Lines",
+      "category": "Revolving credit for producers/fabricators/refiners",
+      "counterparty": "Fabricators, jewellery retailers, refiners",
+      "trigger_signals": [
+        "Indian gold-jewellery festival season",
+        "Chinese New Year retail prep",
+        "Refiner inventory build for capacity expansion",
+        "Smelter restart"
+      ],
+      "tags_relevant": [
+        "VC-Fab",
+        "VC-Retail",
+        "VC-Refining"
+      ],
+      "intermediation_role": "Lender + cash-management",
+      "ticket_size": "$10m – $1bn"
+    },
+    {
+      "id": "MetalLeasing",
+      "name": "Precious Metals Leasing",
+      "category": "Gold/silver loans to refiners and jewellers",
+      "counterparty": "Indian + Chinese jewellers, refiners, fabricators",
+      "trigger_signals": [
+        "Tanishq/Kalyan/Malabar quarterly working capital cycle",
+        "Refiner raw material acquisition",
+        "Indian wedding-season inventory build"
+      ],
+      "tags_relevant": [
+        "Au-Jewellery",
+        "Ag-Jewellery",
+        "VC-Retail",
+        "VC-Refining"
+      ],
+      "intermediation_role": "Bullion bank metal-lender",
+      "ticket_size": "Tonnes — variable"
+    },
+    {
+      "id": "BatteryOfftake",
+      "name": "Battery Materials Offtake / Streaming",
+      "category": "OEM-anchored offtake-linked debt for battery metals",
+      "counterparty": "Ni/Co/Li/Mn miners + cathode makers",
+      "trigger_signals": [
+        "OEM long-term offtake disclosed",
+        "Battery cell maker gigafactory FID",
+        "IRA/CBAM-driven Western capacity build",
+        "Indonesian HPAL project FID"
+      ],
+      "tags_relevant": [
+        "Ni-EVBatt",
+        "VC-Mining",
+        "VC-Fab"
+      ],
+      "intermediation_role": "Structurer of OEM-linked debt",
+      "ticket_size": "$100m – $2bn"
+    },
+    {
+      "id": "GreenSteelTransition",
+      "name": "Green Steel / Decarbonisation Transition Finance",
+      "category": "Sustainability-linked + transition finance",
+      "counterparty": "Steelmakers + smelters investing in DR-EAF, H2-DRI, low-C Al",
+      "trigger_signals": [
+        "DRI/EAF expansion announcement",
+        "Hydrogen-based steelmaking pilot",
+        "EU CBAM compliance investment"
+      ],
+      "tags_relevant": [
+        "Steel-Construction",
+        "Steel-Auto",
+        "Al-AutoAero",
+        "Pt-Hydrogen",
+        "VC-Smelting"
+      ],
+      "intermediation_role": "ESG-linked lender + KPI structurer",
+      "ticket_size": "$200m – $5bn"
+    },
+    {
+      "id": "MA",
+      "name": "M&A Advisory + Bridge Finance",
+      "category": "Bridge debt + transaction advisory",
+      "counterparty": "Acquirer or target in metals M&A",
+      "trigger_signals": [
+        "Deal announcement",
+        "Strategic review",
+        "Hostile takeover defence"
+      ],
+      "tags_relevant": [
+        "VC-Mining",
+        "VC-Smelting",
+        "VC-Refining",
+        "VC-Industrial"
+      ],
+      "intermediation_role": "Bridge lender, M&A advisor, take-out underwriter",
+      "ticket_size": "$500m – $20bn"
+    },
+    {
+      "id": "DCT",
+      "name": "Deal-Contingent Trades (DCT)",
+      "category": "Bespoke hedges contingent on transaction close",
+      "counterparty": "Acquirer + target in metals M&A; project sponsors at FID",
+      "trigger_signals": [
+        "M&A announcement with cross-border FX exposure (e.g. AUD acquirer of USD-asset)",
+        "Project FID with multi-year commodity hedging requirement at financial close",
+        "Equity raise denominated in different currency to underlying assets",
+        "Financing condition precedent contingent on hedge in place"
+      ],
+      "tags_relevant": [
+        "VC-Mining",
+        "VC-Smelting",
+        "VC-Industrial"
+      ],
+      "intermediation_role": "Hedge provider — contingent forward + option structurer (premium up-front, settle only on close)",
+      "ticket_size": "Notional $100m – $5bn; premium 0.5-3% of notional",
+      "tenor": "Until deal close (typically 3-12 months) or break date",
+      "competitor_notes": "Few specialists: Macquarie (#1), GS, JPM, Citi, BNP, Standard Chartered. Highly bespoke; relationship-led origination."
+    },
+    {
+      "id": "BackToBack",
+      "name": "Back-to-Back Intermediation (Buy from A → Finance → Sell to B)",
+      "category": "Credit-insertion / risk-transformation trade",
+      "counterparty": "Two named counterparties where one is unable to face the other directly",
+      "trigger_signals": [
+        "Counterparty A has product but can't sell to counterparty B (credit, sanctions, KYC)",
+        "Counterparty B has demand but cannot post collateral / lacks credit lines with A",
+        "Sanctions regimes split natural buy-sell pair (e.g. Russian metal needing Asian intermediation)",
+        "Single-name credit limit constraints on producer-end-user pair",
+        "Tax/structure optimisation for cross-border physical sale"
+      ],
+      "tags_relevant": [
+        "VC-OTC",
+        "VC-Concentrate",
+        "VC-Refining"
+      ],
+      "intermediation_role": "Principal in both legs; takes credit + market risk between A and B; sized to balance-sheet capacity",
+      "ticket_size": "$5m – $500m per back-to-back; rolling book",
+      "tenor": "Days to weeks per trade; ongoing relationship",
+      "competitor_notes": "Trafigura, Glencore, IXM, Mercuria already do this for traders' own clients. Bank-side intermediation is opportunistic — best when relationship sits on both sides + risk transformation has structural margin."
+    },
+    {
+      "id": "ExistingDealParticipation",
+      "name": "Participation in Existing Deals (Secondary / Syndicate Joins)",
+      "category": "Lower-risk pickup of already-executed financings",
+      "counterparty": "Same names as primary deals, easier to underwrite when familiar",
+      "trigger_signals": [
+        "Originally-syndicated deal where a participant is selling down (loan secondary market)",
+        "Existing corporate revolver up for renewal or upsize",
+        "Project finance facility being amended (covenant amend, ticking-fee opportunity)",
+        "Trader RCF club roll-over (annual renewal cycle, typically Sept-Nov)",
+        "Refi of existing PXF — much lower KYC effort versus new origination",
+        "Distressed loan trades (par or sub-par)"
+      ],
+      "tags_relevant": [
+        "VC-Mining",
+        "VC-Smelting",
+        "VC-Refining",
+        "VC-OTC"
+      ],
+      "intermediation_role": "Buyer in secondary; participant in incremental tranche; member of existing club",
+      "ticket_size": "$10m – $500m+ per ticket",
+      "tenor": "Existing facility tenor",
+      "why_easier": "Borrower already familiar with Bloomberg-tagged docs; KYC/AML pack reusable; pricing visible from primary; relationship preserved.",
+      "where_to_look": [
+        "LSTA + LMA secondary loan trading desks",
+        "Refinitiv DealScan / Bloomberg LOAN<GO>",
+        "Issuer 10-Q footnotes disclosing facility upsizes",
+        "Annual report 'subsequent events' for refi pipeline",
+        "S&P Global Market Intelligence Mining transaction database",
+        "Quarterly earnings calls — 'we expect to refinance our $X facility in Q4'"
+      ]
+    },
+    {
+      "id": "InventoryEvidence",
+      "name": "Inventory-Held Evidence / Warrant-Backed Lending",
+      "category": "Lending against demonstrable physical metal stock",
+      "counterparty": "Anyone disclosed as holding LME-warranted metal, SHFE registered metal, or vaulted bullion",
+      "trigger_signals": [
+        "LME stocks rising at a specific warehouse + named-cancelled-warrants disclosure",
+        "Trader files '13F-equivalent' showing concentrated metal position",
+        "Smelter quarterly report disclosing finished-goods inventory build",
+        "Bullion ETF disclosing custody holdings (GLD, SLV, IAU, SPPP, U.UN, YCA)",
+        "Indian/Chinese jewellery quarterly inventory disclosure (% of revenue)",
+        "Customs hub data showing physical metal accumulation (Yangshan, Rotterdam, NOLA)",
+        "Provenance blockchain (aXedras) showing LBMA bar movements"
+      ],
+      "tags_relevant": [
+        "VC-OTC",
+        "VC-Vaulting",
+        "VC-Industrial",
+        "VC-Retail"
+      ],
+      "intermediation_role": "Lender against title (LME warrant) or pledged inventory; security agent",
+      "ticket_size": "$5m – $1bn",
+      "tenor": "30 days to 3 years",
+      "data_pointers": [
+        "LME daily stocks report — https://www.lme.com/en/market-data/lme-stocks-data",
+        "SHFE weekly stocks — https://www.shfe.com.cn/eng/",
+        "COMEX eligible/registered — https://www.cmegroup.com/markets/metals.html",
+        "Yangshan Cu premium (SMM)",
+        "Rotterdam + Singapore + LME hub premium series (Argus / Platts)",
+        "ETF custodian disclosures (LBMA reporting, monthly)"
+      ]
+    }
+  ]
+}
