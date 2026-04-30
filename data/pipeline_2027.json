@@ -1,0 +1,2942 @@
+{
+  "metadata": {
+    "version": "v1",
+    "built": "2026-04-29",
+    "total_firms_scored": 98,
+    "firms_with_2027": 61,
+    "firms_with_news": 7,
+    "scoring_weights": "See build_pipeline_2027.py docstring"
+  },
+  "ranked": [
+    {
+      "firm": "Codelco",
+      "score": 53.2,
+      "reasons": [
+        "+10  Has 1 2027 expiry",
+        "+3   2027 trade finance / PXF",
+        "+9.2   News mentions (97)",
+        "+12   Debt / refinancing news (4)",
+        "+16   M&A / acquisition news (4)",
+        "+2   Listed (transparency)",
+        "+1   Multiple deal types (sophistication)"
+      ],
+      "evidence_items": 20,
+      "items_2027": 1,
+      "items_2026_2028": 5,
+      "rolling_facilities": 3,
+      "news_mentions": 97,
+      "top_news_triggers": {
+        "permit": 4,
+        "M&A": 4,
+        "transition": 5,
+        "accident": 8,
+        "regulatory": 1,
+        "debt": 4
+      },
+      "enrichment": {
+        "listing": "Unlisted (Chilean state)",
+        "ticker": "—",
+        "market_cap_usd_bn": "N/A (state)",
+        "public_or_private": "State-owned",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "Q2 (Chuqui closure pending)",
+        "primary_banker": "JPM/HSBC sovereign",
+        "debt_maturity_summary": "BBB-/Baa1; ~$23bn debt; major issuer 144A",
+        "hedge_stress": "Low",
+        "inventory_evidence": "Concentrate stockpiles"
+      },
+      "linked_news": [
+        {
+          "title": "New Chile Leader Faces Codelco Dilemma: Dividends or Debt Relief - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeVFVUHBXbEwtQXEzWGZvOXRQNnRtdnNfb0NyS0IxQ1ZyMXByMHJCM3k2S3RTdlJTbjBOM0UtSTZNQ1NPRlVyRFk3NEV2TjBZaWN3NVNrenlwYTV4czBrd1F5ZFVNZFg5aHNhc1RaOWhtb0ZLSURZcjFjOUxXazhqeFpudjl1VDhqUFZrZzh2dHJNQ3NsbHFlQUJCLXdsck45NjhUMnFLYzIwVlI2N0RoVzY4NHU?oc=5",
+          "pubDate": "Mon, 27 Apr 2026 12:00:00 GMT",
+          "triggers": [],
+          "score": 1
+        },
+        {
+          "title": "Codelco defends US$25bn debt amid debate over partial privatization in Chile - BNamericas",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdEpWNllGZnYxX21ZYWtjdGhiLXZnay03SzdpWG5uZ3VuLUR0dHlhcmhVS3B1aUJIVWN6ME5UMmhtLVNWN3Ywb04xSkQ1ZDZoZlhyZE5yREFhMVFGUnFfTDJlaHhEREkyNnlhY2JPd0lqSzkzTWdvdTVBYXNDOGVFRnFZSGFJTExSZ2s3V3JyUE1IWWVPek1FeWozalA1cDFRWHhXNjZkekkxTFQyamJxUS1Id3pSWWxZ?oc=5",
+          "pubDate": "Tue, 21 Apr 2026 21:26:04 GMT",
+          "triggers": [],
+          "score": 1
+        },
+        {
+          "title": "Codelco targets higher 2027 output to reclaim top copper spot - Mining.com",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOGJXcUxUMU9mbzlhQWhBY3MtWFBkUVhHWHhZTGVnRTZuUVVXTHNGM29hWjFvSkVrMWtybGMtU1JqNXpjS1lFb2NRcElaVkc1aFRUWklISFhib1NFVlV4eURoUnZQRk9WN3dLczVta1BoQW1ZWG83TE9RVmZTbkZYNmxtdjMtdWNnUmttcVliNlZXMW8?oc=5",
+          "pubDate": "Fri, 17 Apr 2026 20:55:14 GMT",
+          "triggers": [],
+          "score": 1
+        },
+        {
+          "title": "Codelco Targets Higher 2027 Output to Reclaim Top Copper Spot - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX3A3bndyX1hKYm9KUHVDX3VRTFpYd2JZaXU4Q1Q0Z3hSUW9HRHhXVktuVlZLcGdxMkwtNndKSWhnX1N3QmN5RzhtQ3dEVDZqMU5lczVQWjV2Nm1ORHVkRlV0TlpXbmNuNEtJZ2dzWVdlaWFjc29lZl9aVm9CZE9ZYTAtVzljLWdfcTBaN0FHZlNzVjE5bC1qeXRRZGcwN0Q1S20zWlp3bTlaeHRkOTlaeXhB?oc=5",
+          "pubDate": "Fri, 17 Apr 2026 07:00:00 GMT",
+          "triggers": [],
+          "score": 1
+        },
+        {
+          "title": "Hindustan Copper says no JV discussions underway with Codelco, flags ongoing assessment - ETLegalWorld.com",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPTVFWRU9tSVFSaUd0WnV2N3lIeHNYYlJYdDJnV0dUNWd6YU14Z1JMOXBESktUMW53N1o0MGtzNVQzN19xOGNVd1VfNGRrSzA4Q1J4aFgyNk5yN2Z5VWcyd1BJRnpSYm5pdWRrSjFyY1RFSlBPNmRMUTkzMFZySTVtTVNNclVXbF90LV9mbm5wWkJOSHd2ZXNROHdDQWo4RVNvMjM1MkJtQ2xNM0Ryb0k4UURLN3JYSFFfdUJYaWRoOXhmVGxvbHF2aElDTU9hM1VfRS00VjZDS2sxOTRScFh2dXJFM2FJaFg4d2FsbmJGNXVxcXBmU256Y9IB_gFBVV95cUxNUzhJZkk0VFB1cEcydlJsb05QNEtONDhpeDVzY29zQ29XRTVBYzR2VkV5a0hqdndDT2dtOTJ6aTV6UTI4SHRDUkE3VWY0dTdQU0ExOXpxaXFTeWZZS2tYUEJwWmV1dWJRNURpOVM0c1pvN01DT3BxSmZJVm5ydVdQQkxEMFJZclR2SWtXMnFfamJJVTVjMjkwRU1NdGZWa1FQS0dwdFZfUlZKVy02SEhkM2NvMnR1cElwX1FOcjhWX0E0S0tDVVhEMVlfZFpuT0pCQmh2WlBrZHI0TEttTEUzeDFwcExIUmkwaVo4RjRIN3NMbjNubFgwRUU4dzM3UQ?oc=5",
+          "pubDate": "Thu, 16 Apr 2026 11:44:23 GMT",
+          "triggers": [],
+          "score": 1
+        },
+        {
+          "title": "Anglo American, Codelco seek separate environmental OKs for shared Chile copper project - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYWRRSy1nSFdpVjVyRTRsZWd6aUpLVnh4Rm5YWDUwWnhiZl9OU3pDSExwZDd3d3pzYUlRRXhTaWNlZU8zNDFuNzFJQlpNVTE1dnRuV19mTWlwb1kwQ3F4ZXhVa1dEQ2hMcFl4SEhIS1RMLTRWcTBtOEtSa2RsbTFIREpJNUJKQzNrc0o3RWhsY1ZKUW1lTUFIVGMtaU5yZnVqTzBtSVl3M3RPdnJuWUJHZkNYUmVyYTBiYUJnZDZOSThRUQ?oc=5",
+          "pubDate": "Thu, 16 Apr 2026 07:00:00 GMT",
+          "triggers": [],
+          "score": 2
+        },
+        {
+          "title": "Codelco, Anglo pursue twin environmental approvals for shared Chile copper pit - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUU9BemF5VUx1R1RNdnBic0hYYzQtV0ZWYTdSWU5meHM5OVBjcEI4dTFpTk80ejQ0TXpFeUp6Z0ZlNnhmSlVoclhPU3Mza2xOdTc2RmpjZFAwVHdaWW1Lbl83Tmk5NUJpLV9sQTgtRFBNWTZBSkNsMHhLN0dTVndJU1ZDQnU1T1lQbnNkTHp4MmJMQXdHUm5jTjBGX2tkZzRIMHZtVlZ6RVh6RTR6NEV1TWFyZnJVRGRPanJETEo4TEM2d3c?oc=5",
+          "pubDate": "Thu, 16 Apr 2026 07:00:00 GMT",
+          "triggers": [
+            "permit"
+          ],
+          "score": 3
+        },
+        {
+          "title": "Codelco, Anglo pursue twin environmental approvals for shared Chile copper pit - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaHFkTFdabWJfbWVaQVdkMXN4YzM4Mk9wZWhkaDhwckhRNXlOUWszcGJqQVJUenNLR3JIN1lKTjBaYmdHeW8zeWNiMy1nbUkxeV9vZ0NlcXNTNk00eExoNlJWQXFDaDZrc004RG5ueThKQUNXUUpRQ0V5TkJVUlh2NzBlQjVfZ2dCM0YxMWRVLW9OODNXbkhnYms5bUViR3lxN3UyQXI0M2p3cnRCQm9HTW82TldLbHlJeWxDcWM4c19Uc19yVFRBSENUSXVKV2hYbnZ1TjJyWEhxb1VsbXBZcw?oc=5",
+          "pubDate": "Thu, 16 Apr 2026 07:00:00 GMT",
+          "triggers": [
+            "permit"
+          ],
+          "score": 3
+        }
+      ]
+    },
+    {
+      "firm": "ArcelorMittal",
+      "score": 37.5,
+      "reasons": [
+        "+5   Near-2027: 1 expiry in 2026",
+        "     3 expiry in 2028",
+        "+7.5   News mentions (42)",
+        "+4   M&A / acquisition news (1)",
+        "+4   Restructuring / distress signal (1)",
+        "+3   Capex / FID news (1)",
+        "+2   Listed (transparency)",
+        "+5   Sanctions exposure",
+        "+3   Mid-cap ($1-50bn) — sweet spot",
+        "+3   High cost-curve position (Q3/Q4)",
+        "+1   Multiple deal types (sophistication)"
+      ],
+      "evidence_items": 16,
+      "items_2027": 0,
+      "items_2026_2028": 4,
+      "rolling_facilities": 4,
+      "news_mentions": 42,
+      "top_news_triggers": {
+        "transition": 15,
+        "regulatory": 1,
+        "capex": 1,
+        "accident": 1,
+        "restructuring": 1,
+        "M&A": 1
+      },
+      "enrichment": {
+        "listing": "Euronext",
+        "ticker": "MT",
+        "market_cap_usd_bn": 22,
+        "public_or_private": "Public",
+        "sanctions_status": "Clean (Russian assets sold)",
+        "cost_curve_position": "Q2-Q3",
+        "primary_banker": "Multiple",
+        "debt_maturity_summary": "BBB-",
+        "hedge_stress": "Medium",
+        "inventory_evidence": "Slab + finished steel"
+      },
+      "linked_news": [
+        {
+          "title": "ArcelorMittal has revised its long-term decarbonization strategy - GMK Center",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOclRTVzBfSkVVakFEMm85Tkh1cXQyS0Y4clc1ZWliNDVoUHBONy1XNkJ3SzZyVlNab0NxNWtlQWozYkdyRy1zT3JObU5aTndOSS1RSl9tVnFPa25tZWtWXy1UWGExUklMbzhhSUxiZjdlY2h1Z0REeE9nRGtEVkw5ajNTaHRNUThuMkRsSFBUODhpQmhGTUYw0gGcAUFVX3lxTE4wZDN5TGdGdVc5VmI2TU1vbmI4U2w2TW9IZmhHTTkwaHZjQ1l5RHlfbk5XS2c5cV9vRDU0UjQwbHhRYk1CaXZYUTFIb2FwYzRqZldlcUxpV09QbndkZ1QzeTBTU29QSG15Nk5VNWk1aHBCeG9ES3ptX1lqbjR3M0ZyaEZwWXltckZPUC1IcUUwbDhZaEZ4UGxSSVNZTQ?oc=5",
+          "pubDate": "Tue, 28 Apr 2026 08:25:36 GMT",
+          "triggers": [
+            "transition"
+          ],
+          "score": 3
+        },
+        {
+          "title": "Corinth Pipeworks and ArcelorMittal reconfirm collaboration on low carbon steel - World Pipelines",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNW5IUmNHT3UtXzlYVWdrX1ZVRllqYkg2SWhaRjJ3cEdQeGJWWUROZXEwRk56VHdzN21HQ3ZXeWJKdXRZazNCOWhSeEpVYjNwOGtnZWFGb0NsOExjMW5ZWlFMUWdHQkZ5cnNpbE81SGZaUm5STGVUeGtQNjdLb2lVZUp3N20tX1hkeHFRRktmclducGppd0RZM2xqbVRueW9xSDdUamhxVXU2VHM4LVdmUHVjWjlzOGUxU0xLdW1DQ09haXhFb21uaDJZSktNcm16bFpnMUFGaUVpQdIB3wFBVV95cUxNUTh1WUk2akFlb0lyQ1hoX3BaT3poSExxU3BTdGxnT25Ob2hJaGtjeGF1VktGYnh6OUVlcm1leDI1QWNKSURKcDh3VnUyc19vVWtKYVFNNHJDQjVUUFlFa1FnZVE3bTIxOHRaTV9JLTc3Q01jdU53SGR2UWpKTWNSLVJqejZJZlVXN0RUcUdycHZtWGJUdm0zYnRGbjNiQjFoZ19kZUpEb2x3STNoM1Uzc2taYjhrQUNLYWlxWEhXTmhWRXRrQnpUMHRhSnZCcWhMV3o2c2VEdExzWU1CVzRn?oc=5",
+          "pubDate": "Mon, 20 Apr 2026 07:00:00 GMT",
+          "triggers": [],
+          "score": 1
+        },
+        {
+          "title": "Iron Ore Pellets Market to Reach $128 Billion by 2035 with Vale, Rio Tinto, ArcelorMittal Driving Steel Industry Growth - The Norfolk Daily News",
+          "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPV1hwajExOG85UXZDRmNYbHVCYWIydk8xWlN0dEV5ZVcxeWZOWm5ILWU4bVRFQ1BiSnVPWW94NF9tRjM4V3lINndkZHBFM2EwSUdzb2xFMU5Pa2JWb3pwR3hrMlVVRy1ZMlVmRVlqSG5MNTFNY01jREd5V1FENmRfOUZubXVQN0lNT2VrSFpjc0tjTzZuR0ctZmpzeVl3dnQzaG4zV1NBeWZZVXVfWXhMZzZ5b3c1d2lsYmwxR2xnVS1IVU1JNHdRTU55TUNMaEd5TTFNS1pUcDJiMW01M1pXdWgzd3FpQXMtRENuekdzaDZUWXNlNjdfbkNtMGs3RFRFaG56STc0YXpvbWNULTF6aWVRYlNxNTNkV1hZVy1fdXhPUQ?oc=5",
+          "pubDate": "Fri, 27 Mar 2026 07:00:00 GMT",
+          "triggers": [
+            "transition"
+          ],
+          "score": 3
+        },
+        {
+          "title": "South Africa's 74.98% tariff on Chinese steel could offer protection to ArcelorMittal, yet underlying vulnerabilities remain a concern - bitget.com",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lS3c5SjJIYXcyeWdCcm1mc0Jha0hqQi1WRXctMkpMT285ck5GdGNnMFcwSFVidGhmMlRadjVsWHRyUlVBZllKZ21BZHFyc05Uc2JEUjhVUllYWVlCVHfSAWNBVV95cUxQYU9pd2k5WExpdlRzR0U3ZV96Rm5KZDZ0bTRPZzJ6a2cwdnBYeEJvRWZOQ1ZvODBMSFpMcUNnMWVSM2d6T0dQVnlSSFBfdE1vUlgyY3FCZlJrMG9fMjV4N1pUcXc?oc=5",
+          "pubDate": "Thu, 19 Mar 2026 07:00:00 GMT",
+          "triggers": [
+            "regulatory"
+          ],
+          "score": 3
+        },
+        {
+          "title": "ArcelorMittal Posts Resilient 2025 Results, Raises Dividend and Bets on Energy‑Transition Growth - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPSVlRVEowWU42czc1OUlOem8zUFRrYTY4ZXR5YkxpSllFb25MeXpQZkNWRnhOSXZwTW5EUHFna0MyZ1JFT1QtRi1YM0JEd09KVUZqTFNFQ0U1Q0lIREpqM291bWhFNnJzcEt6bnFOQ0lQMHh4Wm00cVZacXVjNVVPZW5xbFlGdGZJczJRRXljb3E0RTF0STl2SlZjcFBadE93cDZpdnBrcEtnQWJ2Z2FvczZWeFJEbXRtRzZ0ckNuOV9LaWdyZDhueUFJbFRYb1hJX2hnaEZzNWdNQWJxb2tkU0hXSDN4MUkzSnVlOXg2UzhCYzFqU0NoVEhNb0dXa2JmSEdF?oc=5",
+          "pubDate": "Sun, 08 Feb 2026 08:00:00 GMT",
+          "triggers": [],
+          "score": 1
+        },
+        {
+          "title": "Suzlon Strengthens India’s Green Steel Transition with 248.5 MW Wind Power Project for ArcelorMittal - WindInsider",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLUpMNWp1dWFwY2VyQmNlVjdvSDl2LVJKa1F0eHhPQXRCNlJ6TUFReFl4cnV2TDlaU3BHZG9QWHNLUnRBdTdEbHdaOTVzR3FTbC00bjN0Vnc5cUhBTkd6YXVfMVgtbVJoejIyYVJJSkV2YlloN05CTmRhT2kyclZxZ0tZUWlLa2dIYWFLQ0NqU0lMUXFLd1ItSXMzSk15TDZwVnR6ZTlsdTJGZzFsVFdiakJPVEhFXzZkNU1icm1maHlfNGxuRXJ2NExkY3VQZE1u0gHWAUFVX3lxTFBtZTdNUXZJMnlRaVBETXJpTFVYa3RoMzFOeGpYRmZCNVYwR0RWNThfQW9XWTl4RWhnX1BTX1l3X09OOHM4TWdQNGxEaXp4R1pTcEROd0lBQUlMbklTUGZhUS03aW91VHBFWWN5VzBxSTVDbl9qY09vUjJFelU1aW9DdkZRbHFTVV92a2ZxRDlZempXMzJqUVJwX1ZfLW9BTmpvODBhMEQ3QmxCaE1UQlJ4RkxLSW5JSnRPUzl3ZXRwcGR5dGhOUHJwaW90OHctb1gtYlctY3c?oc=5",
+          "pubDate": "Thu, 29 Jan 2026 08:00:00 GMT",
+          "triggers": [
+            "transition"
+          ],
+          "score": 3
+        },
+        {
+          "title": "Federal government offers more cash to delayed ‘green steel’ project at ArcelorMittal Dofasco - The Spec",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmt0V1hOcWpPVkU4amRQd3BtRnM3Y0dVUUMxTE1CY2dOSERfR1hpbEhaTlhlb2l3ZE9Kc1pFUzFCYXJxa3RsNUs5U2xkWkppUE5ucDl5SnNYNEFHT0JsQ0lmSWc2MlNjbEloZ2Vzc2EtU2Zhb09xTTZLYXgyZ1BEZzlOVVZOMlh2MWpvenVrM2RINTgtS2RtMWFPUktvaWhYQWRBR0NCLXdmNTZmOHJrc0QzdktzeExPdXc?oc=5",
+          "pubDate": "Tue, 20 Jan 2026 08:00:00 GMT",
+          "triggers": [
+            "transition"
+          ],
+          "score": 3
+        },
+        {
+          "title": "ArcelorMittal Dofasco quietly extends 'green' steel timeline from 2028 to 2050, gets $50M more from Ottawa - CBC",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNXkwbFlWRlB1T0ZPOW5UZFVWOFFMYnduY1RsRk1PWmV1TDZVQ256XzRqU3loTXRSZlpTSXNKWEpiSGpLNTd6VWNSd000blNkOVNYYnBoN0wxVFBTV09TdGRTNHE1eWttLWhuWHRFekhwaWI1NVV5aHFUb3dDVWtyMVlmRXlQdEFzSF9fbmlnNE9CMW92TldMS29Id2IycF91bVExMA?oc=5",
+          "pubDate": "Wed, 14 Jan 2026 08:00:00 GMT",
+          "triggers": [],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "firm": "Tata Steel",
+      "score": 33.2,
+      "reasons": [
+        "     2 expiry in 2028",
+        "+8.2   News mentions (58)",
+        "+3   Debt / refinancing news (1)",
+        "+9   Capex / FID news (7)",
+        "+2   Listed (transparency)",
+        "+3   Mid-cap ($1-50bn) — sweet spot",
+        "+3   High cost-curve position (Q3/Q4)"
+      ],
+      "evidence_items": 7,
+      "items_2027": 0,
+      "items_2026_2028": 2,
+      "rolling_facilities": 3,
+      "news_mentions": 58,
+      "top_news_triggers": {
+        "capex": 7,
+        "transition": 2,
+        "debt": 1,
+        "accident": 2
+      },
+      "enrichment": {
+        "listing": "NSE/BSE",
+        "ticker": "TATASTEEL",
+        "market_cap_usd_bn": 18,
+        "public_or_private": "Public",
+        "sanctions_status": "Clean (UK transition pressure)",
+        "cost_curve_position": "Q2 (India), Q4 (UK)",
+        "primary_banker": "SBI/Multiple",
+        "debt_maturity_summary": "BB+",
+        "hedge_stress": "Medium",
+        "inventory_evidence": "Modest"
+      },
+      "linked_news": [
+        {
+          "title": "UK steel industry has ‘two months to be saved’, warns Tata Steel - MSN",
+          "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOZzR6WkVBWTFzTU56Ny1Sa2R2aUViMGJ0Ynh5dUt5U3R2QUo1UEhVNmZDTU5WOW92VGgyTW1waGs0ZU1NTUpCbVR5eHFjanFxcjdpQkVzcHFKYk44NUtLZGxPLXl0ZERPUVNhTHZGQXFTZnM1djlXYlVmUmpWWFJkaUNkTEk5WmFjNHhzR0xJTGR5X0hpcmV3czlUdEtSY3RLSGswWWFLd1JCQ3ZBdWdKTlN5TVY3NUZYRE53U0dmS1FwTjdnYWdNa1NpYnRYTTdLYy1kOE5WZkUwRS1BY0RyNmVvVVZGNzVUN2hTSjVNMnpMc1RDYUdkWGxOOWF2UnVIRXg4eFRIZlFIZmZ1MzNndTJNV2JHU1lBTi1RM3NQdEhsb05SLXVBOUNldlhONThfWmdiazJpZVEzaFFCMlIxN0YzemJuT2xlc0gtOFY5MFZ4MmFWQ0d6T1gyUXhBSXJmbkdGcg?oc=5",
+          "pubDate": "Mon, 27 Apr 2026 03:59:59 GMT",
+          "triggers": [],
+          "score": 1
+        },
+        {
+          "title": "Tata Steel India clocks record crude steel production of 23.48 mt in FY26 - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPa3FTNDZRVDJuTzdmQjlUaThMOGs1OW9SY2tUN2xHYk9hbVV4NTU4OWZnaExZeHVkanl4bW9JYXo4NVVRdllWbFN5Nm5jUjdGNnZJOF9QeTBNRVhfa08xeW5qaW5TVVdKSGUxbmhad2pUUzRrZ3UzUElfVGdfc3BhWDBPMGFzenpWQ1FpZ085VWQ1aEdfb2F6WkJISGs5dFF6V1pzSUFIZXRfUWdvOXF3V3R5WUp0NlVlNHdNYktIM05sa0tjVkI5TXBCZUFrOHdSNHdjZXNyYzdoUdIB3wFBVV95cUxQQ0k4TU00c2NwRl94Z3ByTTFSQUs4dVh5WmFYZTNUSHZub0N0RGRXTVZyM0l4MXZaZ3BVUElwekNwVzFVZEVDZngwamxPbzFMQ0l3NndSZEprRUFfRXdJQmxtS01sWENrbUh4cjFVbDM2cnVtT0d3TndlM2w4SVdOTjN5Ti1ldmtEYnBtTWw0U21ROGY2UHMtaFJ6M1NkN0pUcUVEYzU4VWRhcFRKTHVzeGlyaV9Kd1daNFQ1WlUyTEhoMmRDdjlWR0UxWXRHb3dKdUp4RjNFVTY3SnNLN3Nz?oc=5",
+          "pubDate": "Tue, 07 Apr 2026 07:00:00 GMT",
+          "triggers": [],
+          "score": 1
+        },
+        {
+          "title": "From 14-hour shifts to lottery win for former Tata Steel workers - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LUmtBV0lBU2c4Z1FqNGdOTTNfc1JsNVVwYTM2OFpjckR3eEtaLTF6TXFZQXRBdE8xRGRGNG51bmdRem1fTXpDWXh3dzlRLWdDYk1KcjFlSTZ6R1lM?oc=5",
+          "pubDate": "Wed, 01 Apr 2026 07:00:00 GMT",
+          "triggers": [],
+          "score": 1
+        },
+        {
+          "title": "Former Port Talbot Tata Steel workers win £1m on National Lottery - Wales Online",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVVVxM0FBTXlzVW94V2NSeVhhbmh1aTkwbWo0WEdBQjN5M0hMekpMTV9mSFN4a1A3YktXblAtWGJReTViMEl4bUJGUFRzTy1tRmdQNlJoczJ2NVVtaW1xT2hqaFJMamV3UE5GVGpZT3lkU25lTlZTM3dyNDRsY2xQUV9KMlNSdEpBQXc4RtIBkgFBVV95cUxNUWxxdllVNUh2QlB1bkN3cEVCakFIX0hGNzR4ZlFHU0VBd0d1YnNOV0RFU2h1bjI3Xy10M1liYVAwa3RjT1BDWWhlcFpuelVuYm04ZnV0bTBaSmU0MDNvMTdXOVlQM044RktTaE03a0tic2U2b0NoWmlra2dsbFZMYjNPNVRramc1R3BYdDlHeVdHUQ?oc=5",
+          "pubDate": "Tue, 31 Mar 2026 07:00:00 GMT",
+          "triggers": [],
+          "score": 1
+        },
+        {
+          "title": "Statement on behalf of the Tata Steel / Port Talbot Transition Board - GOV.UK",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT2x3TTZDNDFVZy1qdGJEbmxnSXRmZkpKOVNHZWpXV0lUb2pNOXhnQl9PWEgzRXNRMlRURzNtTFlWUGs5cHo5TDVrUXB5R1V3dVZtQ1cwYmtaTDg0Z0xWMWdsVEtvTFdOWG9SSm13VnVJYWJYN1hwQ2dXcjEzU2tfY3NOVmFhaEZYZU5SNGhhdVg3NVNJMmtSUU85SmRCSGtRSHUyaGhlcw?oc=5",
+          "pubDate": "Thu, 26 Mar 2026 07:00:00 GMT",
+          "triggers": [],
+          "score": 1
+        },
+        {
+          "title": "Businesses Invited to Apply for Up to £1.5m as New Tata Steel Transition Fund Opens - Business News Wales",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSlFjcXd2dHRfdDd3WlNFZWRmZFFuYllibjZ5ZkI1T21zSGtIUTIwdzRvbTlpVUJkTHF0SllmeWVhUGIycDBPc2g0dTd5aW1rOFNvQ1RYMldoRHNfOWVGZ29uMkxtejhMdGRpX293d0ZzSTZlZ0tMdlNtYl9kMTdiWXB1dG5CSEpsMklTY25SeEQ4akNnaHF5dF9mQUhxVjY2NW1lTWNCZW9FS1p6b1JIem9KUQ?oc=5",
+          "pubDate": "Mon, 23 Mar 2026 07:00:00 GMT",
+          "triggers": [],
+          "score": 1
+        },
+        {
+          "title": "Businesses invited to apply for grants of up to £1.5m as new Tata Steel transition fund opens - Insider Media Ltd",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRk1SejE4M3l5N2ZCYXRqRUptM0tlcmlwcDJNeWlveHpjSDJtaC1UUnVhQTlLUWxmWjVKX0c1a2lDZHVCem1TR2hJM0EyTG9UdFFDY3V4ZFR5Q3ZvdlIwN3pUUFB0MGh3Rm9FXzExYWxTUzUzNFVYUnBYT0JpS3ZSWFZhaGRFTmlnYzAwTzlkYVNJRG90OFVhTTNOdHNtYVZyTHhURDNWUS1ybmNsZWhCR1J2ZjNWVFM5VFdXWUhtYU54ejg4ZW45LXRWRGo?oc=5",
+          "pubDate": "Sun, 22 Mar 2026 07:00:00 GMT",
+          "triggers": [],
+          "score": 1
+        },
+        {
+          "title": "UK steel industry has ‘two months to be saved’, warns Tata Steel - Business Live",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQnF0V19fM0t1d2wyRkxKcUw5NURzODBNVzZ1RzdaanVkX2lZcE5hXzV2V2xxQkIwSThvMjZCVjJSZjhiTkZTb2lTZWxzWEZJMGFydGlibGdBRUluU2kxS2FRTnhtUDRJSWNTUktFN1NYaHBtd0lBZE5fV2dRSUlVUHE3X0tRcDkwYVZ30gGQAUFVX3lxTE5NMjUxeHkyWm5vOURzb3N3NVV3am9oMmFqVTdVaEVqQkFpRTFmWVJTdUR5U3ZNVnh6dWxXV1I3bDRQS2ktOGtRa3AxZjhVeElZWGxOVDRQY3gxTFdEUEhKU1lvQm9WdUhrUW9DaWxuYWdpeXdCZFBYbzh3enprUjFhTDJRbGpZWkRkUUdPalNZQw?oc=5",
+          "pubDate": "Wed, 11 Feb 2026 08:00:00 GMT",
+          "triggers": [],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "firm": "Korea Zinc",
+      "score": 33,
+      "reasons": [
+        "+10  Has 3 2027 expiry",
+        "+6   Multiple 2027 expiries (3)",
+        "+4   2027 RCF (refi window)",
+        "+4   2027 M&A bridge / take-out",
+        "+2   Listed (transparency)",
+        "+3   Mid-cap ($1-50bn) — sweet spot",
+        "+3   High hedge / treasury stress",
+        "+1   Multiple deal types (sophistication)"
+      ],
+      "evidence_items": 6,
+      "items_2027": 3,
+      "items_2026_2028": 0,
+      "rolling_facilities": 1,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "KOSPI",
+        "ticker": "010130",
+        "market_cap_usd_bn": 6,
+        "public_or_private": "Public",
+        "sanctions_status": "Clean (US-Korea proxy battle 2024-25)",
+        "cost_curve_position": "Q1 (Zn smelting)",
+        "primary_banker": "Korean banks + Citi",
+        "debt_maturity_summary": "A",
+        "hedge_stress": "HIGH (proxy fight)",
+        "inventory_evidence": "Zn/Pb/Au/Ag stockpiles"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "POSCO",
+      "score": 32,
+      "reasons": [
+        "+10  Has 4 2027 expiry",
+        "+9   Multiple 2027 expiries (4)",
+        "+4   2027 RCF (refi window)",
+        "+3   2027 trade finance / PXF",
+        "+2   Listed (transparency)",
+        "+3   Mid-cap ($1-50bn) — sweet spot",
+        "+1   Multiple deal types (sophistication)"
+      ],
+      "evidence_items": 13,
+      "items_2027": 4,
+      "items_2026_2028": 4,
+      "rolling_facilities": 3,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "KOSPI/NYSE",
+        "ticker": "PKX",
+        "market_cap_usd_bn": 22,
+        "public_or_private": "Public",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "Q1",
+        "primary_banker": "KEB Hana/KB",
+        "debt_maturity_summary": "BBB+",
+        "hedge_stress": "Low",
+        "inventory_evidence": "Modest"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Freeport-McMoRan",
+      "score": 30.2,
+      "reasons": [
+        "+10  Has 4 2027 expiry",
+        "+9   Multiple 2027 expiries (4)",
+        "+4   2027 RCF (refi window)",
+        "+3.2   News mentions (4)",
+        "+2   Listed (transparency)",
+        "+1   Large-cap (lower probability)",
+        "+1   Multiple deal types (sophistication)"
+      ],
+      "evidence_items": 13,
+      "items_2027": 4,
+      "items_2026_2028": 2,
+      "rolling_facilities": 4,
+      "news_mentions": 4,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "NYSE",
+        "ticker": "FCX",
+        "market_cap_usd_bn": 60,
+        "public_or_private": "Public",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "Q2",
+        "primary_banker": "Multiple GIBs",
+        "debt_maturity_summary": "BBB- IG; deleveraged post-2016 crisis",
+        "hedge_stress": "Low",
+        "inventory_evidence": "Concentrate at Atlantic Copper"
+      },
+      "linked_news": [
+        {
+          "title": "Hedge Funds Build Core Stakes In Freeport-McMoRan For Copper Gold Themes - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMEFoa0NZYms1bGR1Z0NucXhEQzloRl9CLURDSmpjanYzaU93R1VaSnVoNndWa2VBRURaRkl6Ul92UEx5TnlpQ0RmTE0xZFhsR0haSmNMb2RQMEN6dHFsOFljTUJ4LXZfMk9Fb1o4eEoyc29iamdVT0hjTmJzNHNXaUtDdGh1NllXR2RWRGtKNllEcEJ6UV9VY1Zn?oc=5",
+          "pubDate": "Sat, 11 Apr 2026 07:00:00 GMT",
+          "triggers": [],
+          "score": 1
+        },
+        {
+          "title": "Is Freeport-McMoRan Inc. (FCX) the Best Copper Stock to Buy According to Hedge Funds? - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNC1BdHNSNUNtSDN2QUFWSEZRTzBzZ2lLaXRzS2ppVk10WjV0Qy1aeU1nNjhNX1lGZjFvM0lyOTIyVENRZ3luZWRWbDRVVmY3ZXNxeWRlUFpQZVV4LTgzRW5mRTd5a1FMUTVUWURVemtlSkwwQmVOckNrakFNanozag?oc=5",
+          "pubDate": "Thu, 12 Dec 2024 08:00:00 GMT",
+          "triggers": [],
+          "score": 1
+        },
+        {
+          "title": "Better Buy: Freeport-McMoRan Inc. vs. Barrick Gold Corporation - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV3podjgtazdMQ1Nwb1Bwem4xV0xnNkhaQkNBZG5hWC00M1cyMGpybldKSFA0dEFjaHlUTWNDOGh3VGJ1M3BwZktkMWlIWEZ3eG5CY1o2NE9FT2F6X1ZybmVCdG5ROVppbjlpbi1faXN3WFBDemhneE9TNEJldm9wcm1jMU5pVXRsOFU5VXdfT0V2M1UzSi1YNWNxT3Vpdw?oc=5",
+          "pubDate": "Wed, 11 Apr 2018 07:00:00 GMT",
+          "triggers": [],
+          "score": 1
+        },
+        {
+          "title": "Freeport-McMoRan Swaps Debt for Equity - 24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR1V0bVl5RlRnUnUyQVBqbzB5ZXI4NGpwZDN2U3A2S1A1d2U2X0o3T2hXaXBKUzB3bkFmNnJDUjlPTDU1bjd1cHZLOWNzTGhFUFRWT1V1TC1wMFA5VzNCc2ZMWnBiV3k4bHc5NEliZlRCU3o1SHVhY0RRYnBzR2N3TDlGb1BQcEFKRVpSTVRNQ1M1bWZFRWc?oc=5",
+          "pubDate": "Fri, 24 Jun 2016 07:00:00 GMT",
+          "triggers": [],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "firm": "Severstal",
+      "score": 30,
+      "reasons": [
+        "+10  Has 2 2027 expiry",
+        "+3   Multiple 2027 expiries (2)",
+        "+4   2027 RCF (refi window)",
+        "+2   Listed (transparency)",
+        "+5   Sanctions exposure",
+        "+3   Mid-cap ($1-50bn) — sweet spot",
+        "+3   High hedge / treasury stress"
+      ],
+      "evidence_items": 3,
+      "items_2027": 2,
+      "items_2026_2028": 0,
+      "rolling_facilities": 1,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "MOEX (LSE delisted)",
+        "ticker": "CHMF",
+        "market_cap_usd_bn": 12,
+        "public_or_private": "Public",
+        "sanctions_status": "Sanctioned (UK/EU)",
+        "cost_curve_position": "Q1 (vertically integrated)",
+        "primary_banker": "Russian banks",
+        "debt_maturity_summary": "Closed off Western markets",
+        "hedge_stress": "HIGH",
+        "inventory_evidence": "—"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Aberdeen Standard",
+      "score": 29,
+      "reasons": [
+        "+10  Has 6 2027 expiry",
+        "+15   Multiple 2027 expiries (6)",
+        "+4   2027 RCF (refi window)"
+      ],
+      "evidence_items": 6,
+      "items_2027": 6,
+      "items_2026_2028": 0,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "",
+        "ticker": "",
+        "market_cap_usd_bn": "",
+        "public_or_private": "",
+        "sanctions_status": "Unverified",
+        "cost_curve_position": "",
+        "primary_banker": "",
+        "debt_maturity_summary": "",
+        "hedge_stress": "",
+        "inventory_evidence": ""
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Glencore",
+      "score": 28,
+      "reasons": [
+        "+10  Has 1 2027 expiry",
+        "+4   2027 RCF (refi window)",
+        "+2   Listed (transparency)",
+        "+5   Sanctions exposure",
+        "+1   Large-cap (lower probability)",
+        "+3   High cost-curve position (Q3/Q4)",
+        "+2   Inventory evidence (1)",
+        "+1   Multiple deal types (sophistication)"
+      ],
+      "evidence_items": 18,
+      "items_2027": 1,
+      "items_2026_2028": 2,
+      "rolling_facilities": 6,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "LSE",
+        "ticker": "GLEN",
+        "market_cap_usd_bn": 60,
+        "public_or_private": "Public",
+        "sanctions_status": "Clean (some sanctioned counterparties)",
+        "cost_curve_position": "Q3-Q4 Cu (Mt Isa, Mopani)",
+        "primary_banker": "Multiple",
+        "debt_maturity_summary": "BBB+ IG; trading book + corporate",
+        "hedge_stress": "Medium (active book)",
+        "inventory_evidence": "YES — major LME warrant holder, physical book + warehouses"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Aurubis",
+      "score": 28,
+      "reasons": [
+        "+10  Has 3 2027 expiry",
+        "+6   Multiple 2027 expiries (3)",
+        "+4   2027 RCF (refi window)",
+        "+2   Listed (transparency)",
+        "+3   Mid-cap ($1-50bn) — sweet spot",
+        "+2   Inventory evidence (1)",
+        "+1   Multiple deal types (sophistication)"
+      ],
+      "evidence_items": 9,
+      "items_2027": 3,
+      "items_2026_2028": 1,
+      "rolling_facilities": 1,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "FSE Prime",
+        "ticker": "NDA",
+        "market_cap_usd_bn": 4,
+        "public_or_private": "Public",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "Q1 (Cu smelting)",
+        "primary_banker": "DB / Commerzbank",
+        "debt_maturity_summary": "BBB+",
+        "hedge_stress": "Low",
+        "inventory_evidence": "Concentrate + Cu cathode + minor metals"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "UBS",
+      "score": 27,
+      "reasons": [
+        "+10  Has 4 2027 expiry",
+        "+9   Multiple 2027 expiries (4)",
+        "+4   2027 RCF (refi window)",
+        "+2   Listed (transparency)",
+        "+1   Large-cap (lower probability)",
+        "+1   Multiple deal types (sophistication)"
+      ],
+      "evidence_items": 16,
+      "items_2027": 4,
+      "items_2026_2028": 0,
+      "rolling_facilities": 7,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "SIX/NYSE",
+        "ticker": "UBS",
+        "market_cap_usd_bn": 100,
+        "public_or_private": "Public",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "—",
+        "primary_banker": "Self",
+        "debt_maturity_summary": "A+",
+        "hedge_stress": "—",
+        "inventory_evidence": "YES — LPMCL clearing; absorbed CS bullion"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "First Quantum",
+      "score": 26,
+      "reasons": [
+        "+10  Has 1 2027 expiry",
+        "+4   2027 RCF (refi window)",
+        "+2   Listed (transparency)",
+        "+3   Mid-cap ($1-50bn) — sweet spot",
+        "+3   High hedge / treasury stress",
+        "+3   High cost-curve position (Q3/Q4)",
+        "+1   Multiple deal types (sophistication)"
+      ],
+      "evidence_items": 14,
+      "items_2027": 1,
+      "items_2026_2028": 1,
+      "rolling_facilities": 4,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "TSX",
+        "ticker": "FM",
+        "market_cap_usd_bn": 11,
+        "public_or_private": "Public",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "Q3-Q4 (Cobre Panamá suspended)",
+        "primary_banker": "RBC/BMO/Standard Chartered",
+        "debt_maturity_summary": "B+ HY; Cobre Panamá refi pending",
+        "hedge_stress": "HIGH (Cobre suspension)",
+        "inventory_evidence": "Concentrate stockpile in Panamá"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Nippon Steel",
+      "score": 26,
+      "reasons": [
+        "+10  Has 2 2027 expiry",
+        "+3   Multiple 2027 expiries (2)",
+        "+4   2027 M&A bridge / take-out",
+        "+3   2027 trade finance / PXF",
+        "+2   Listed (transparency)",
+        "+3   Mid-cap ($1-50bn) — sweet spot",
+        "+1   Multiple deal types (sophistication)"
+      ],
+      "evidence_items": 13,
+      "items_2027": 2,
+      "items_2026_2028": 2,
+      "rolling_facilities": 3,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "TSE",
+        "ticker": "5401",
+        "market_cap_usd_bn": 26,
+        "public_or_private": "Public",
+        "sanctions_status": "Clean (US Steel deal politicised)",
+        "cost_curve_position": "Q1-Q2",
+        "primary_banker": "MUFG/Mizuho",
+        "debt_maturity_summary": "A",
+        "hedge_stress": "Low",
+        "inventory_evidence": "Modest"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "LG Energy Solution",
+      "score": 25.2,
+      "reasons": [
+        "+10  Has 3 2027 expiry",
+        "+6   Multiple 2027 expiries (3)",
+        "+4   2027 RCF (refi window)",
+        "+2.2   News mentions (2)",
+        "+2   Listed (transparency)",
+        "+1   Large-cap (lower probability)"
+      ],
+      "evidence_items": 8,
+      "items_2027": 3,
+      "items_2026_2028": 0,
+      "rolling_facilities": 0,
+      "news_mentions": 2,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "KOSPI",
+        "ticker": "373220",
+        "market_cap_usd_bn": 70,
+        "public_or_private": "Public",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "—",
+        "primary_banker": "—",
+        "debt_maturity_summary": "AA-",
+        "hedge_stress": "Medium",
+        "inventory_evidence": "Cell inventory"
+      },
+      "linked_news": [
+        {
+          "title": "LG Energy Solution aims to lead battery market facing 'value shift' - The Korea Times",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMHFBRmpEQnVhZGw4a2o3TUVmQzExek1GM1h4b1kydnNQeFNCWngzeUhVcU9wS2J6U3RmWWtSVWFRT1hfTGdpZlJraTBRRkZFU1B5SGlrTkVJNkhzXzdOR1h4eGxKZjZLMXcyeUR4aExJc1JBTmphQktlV08teVhHY1dvVXJYQjNjcXNFVmJ4WHNGLTNHM3laZFNpRG8zcHc5VWtXWkJ2WG0xYjliSkNSa3ZoYmUyN2ZrVHdBRlB5Z9IBxAFBVV95cUxQdGdjdGFEQllBRWcyMHlZaHQ2M3E0alBwanRmbmtnczRQVVY1SE9nYWZyN0h0Q3dqam9lN1VDaVQ2UDJpelJaVC1KQ0M0MnYySGJkRHBmcjNOX1Z2ZXF6Um92MGs4OW5Xd2xQTHJadnZWX2ItUlp3bG1TM1drLW1IUzFZSXYyRXIxbjZyXzJyQjhQdmF0eVFFSHEwSjRZRUlzLV9ySDgzZ0ptU2VtSnhON3pheUljT3RUQWtpYzRNcEwyXzFf?oc=5",
+          "pubDate": "Tue, 24 Mar 2026 07:00:00 GMT",
+          "triggers": [],
+          "score": 1
+        },
+        {
+          "title": "Australia's Anson signs lithium supply deal with LG Energy Solution; shares soar - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSktfbXEtVVVYT191cUV3Y0JUb1JwQ0U2VTdzREktc1Y4cEk4NjFCd1FGOUU4YjFxTUI5X2JaNGFUYlhyd3I0Vm9NWGQ3eldiRWNBUDVnTVVmZDZDU2lVdjRmUlZyQjkycHY3UlBucUNfenZBemhTZTY3Nk5PME1sQ25DMmFDSWJRVDY4a3U1aGVlNERCekNQRzlDT1pLNmFhVkhJUGV4bXhnQlNVMExiQ3NxOFNpRXp1V25udG55SQ?oc=5",
+          "pubDate": "Wed, 24 Sep 2025 07:00:00 GMT",
+          "triggers": [],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "firm": "Orano",
+      "score": 25,
+      "reasons": [
+        "+10  Has 2 2027 expiry",
+        "+3   Multiple 2027 expiries (2)",
+        "+4   2027 RCF (refi window)",
+        "+2   Listed (transparency)",
+        "+3   High hedge / treasury stress",
+        "+3   High cost-curve position (Q3/Q4)"
+      ],
+      "evidence_items": 6,
+      "items_2027": 2,
+      "items_2026_2028": 2,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "Unlisted (French state 90%)",
+        "ticker": "—",
+        "market_cap_usd_bn": "N/A (state)",
+        "public_or_private": "State-owned",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "Q3 (Niger production-disrupted)",
+        "primary_banker": "BNP Paribas / SocGen",
+        "debt_maturity_summary": "Refi pressure post-Niger 2023",
+        "hedge_stress": "HIGH",
+        "inventory_evidence": "U3O8 stockpiles"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Whitehaven Coal",
+      "score": 23.2,
+      "reasons": [
+        "+10  Has 1 2027 expiry",
+        "+4   2027 M&A bridge / take-out",
+        "+2.2   News mentions (2)",
+        "+3   Debt / refinancing news (1)",
+        "+4   Restructuring / distress signal (1)"
+      ],
+      "evidence_items": 1,
+      "items_2027": 1,
+      "items_2026_2028": 0,
+      "rolling_facilities": 0,
+      "news_mentions": 2,
+      "top_news_triggers": {
+        "debt": 1,
+        "restructuring": 1
+      },
+      "enrichment": {
+        "listing": "",
+        "ticker": "",
+        "market_cap_usd_bn": "",
+        "public_or_private": "",
+        "sanctions_status": "Unverified",
+        "cost_curve_position": "",
+        "primary_banker": "",
+        "debt_maturity_summary": "",
+        "hedge_stress": "",
+        "inventory_evidence": ""
+      },
+      "linked_news": [
+        {
+          "title": "Whitehaven Coal Funding Boost: $600M Debt Refinancing - Discovery Alert",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRXJUWmJxamtNZHpyLVZZOG9NOHhiQ0V6Z3hsSlFWTzhrb1NtZ0hyOFNGbmtnWm5oclZlWnVlOVdqSnJELUlIZnNNRE9nYXhlV0tlcE5vM09FU2NTbkZ2OVZOelRyNm5FdndmaVhLcWszblIwNS1aUG54eEVnTEY3MGtBMWpvcTFxMmlab05leF9sdw?oc=5",
+          "pubDate": "Mon, 13 Apr 2026 07:00:00 GMT",
+          "triggers": [
+            "debt"
+          ],
+          "score": 3
+        },
+        {
+          "title": "Whitehaven Coal Debt Restructuring Cuts Costs by $40M - Discovery Alert",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUDkzdmpGX0VPNVFPQXdhdDRTNkVQbnpsWUJYRHRQR29SXzBDVEZKS0oxMnV5Y05oWThROXZmMTFxcHVWLXp5b1prcHlTSkJuSlZGLS1tZXV3dklMQkFOd2NoSzRzaURXVzFpRWFCRk5CdGNVZmVETTNCMTJJNG8tc3Q1WS1ZZk5LMGpQVS0xS2Y0cnMx?oc=5",
+          "pubDate": "Mon, 13 Apr 2026 07:00:00 GMT",
+          "triggers": [
+            "restructuring"
+          ],
+          "score": 3
+        }
+      ]
+    },
+    {
+      "firm": "Fortescue Metals",
+      "score": 23,
+      "reasons": [
+        "+10  Has 2 2027 expiry",
+        "+3   Multiple 2027 expiries (2)",
+        "+4   2027 RCF (refi window)",
+        "+2   Listed (transparency)",
+        "+3   Mid-cap ($1-50bn) — sweet spot",
+        "+1   Multiple deal types (sophistication)"
+      ],
+      "evidence_items": 11,
+      "items_2027": 2,
+      "items_2026_2028": 1,
+      "rolling_facilities": 3,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "ASX",
+        "ticker": "FMG",
+        "market_cap_usd_bn": 50,
+        "public_or_private": "Public",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "Q1",
+        "primary_banker": "ANZ/Macquarie/JPM",
+        "debt_maturity_summary": "BBB- IG",
+        "hedge_stress": "Low",
+        "inventory_evidence": "Limited"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Vale",
+      "score": 22,
+      "reasons": [
+        "+10  Has 1 2027 expiry",
+        "+3   2027 trade finance / PXF",
+        "+2   Listed (transparency)",
+        "+3   Mid-cap ($1-50bn) — sweet spot",
+        "+3   High cost-curve position (Q3/Q4)",
+        "+1   Multiple deal types (sophistication)"
+      ],
+      "evidence_items": 21,
+      "items_2027": 1,
+      "items_2026_2028": 6,
+      "rolling_facilities": 4,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "B3/NYSE",
+        "ticker": "VALE",
+        "market_cap_usd_bn": 50,
+        "public_or_private": "Public",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "Q1 (Fe), Q3 (Ni)",
+        "primary_banker": "Itaú/JPM",
+        "debt_maturity_summary": "BBB- IG; staggered to 2034",
+        "hedge_stress": "Low",
+        "inventory_evidence": "Pellet stockpiles"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "KGHM",
+      "score": 22,
+      "reasons": [
+        "+10  Has 1 2027 expiry",
+        "+3   2027 trade finance / PXF",
+        "+2   Listed (transparency)",
+        "+3   Mid-cap ($1-50bn) — sweet spot",
+        "+3   High cost-curve position (Q3/Q4)",
+        "+1   Multiple deal types (sophistication)"
+      ],
+      "evidence_items": 6,
+      "items_2027": 1,
+      "items_2026_2028": 2,
+      "rolling_facilities": 1,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "WSE",
+        "ticker": "KGH",
+        "market_cap_usd_bn": 6,
+        "public_or_private": "Public (state-influenced)",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "Q3-Q4",
+        "primary_banker": "Polish state banks + Citi",
+        "debt_maturity_summary": "Modest leverage",
+        "hedge_stress": "Medium",
+        "inventory_evidence": "Cu+Ag at Głogów"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Yellow Cake plc",
+      "score": 21,
+      "reasons": [
+        "+10  Has 1 2027 expiry",
+        "+4   2027 RCF (refi window)",
+        "+2   Listed (transparency)",
+        "+3   Mid-cap ($1-50bn) — sweet spot",
+        "+2   Inventory evidence (1)"
+      ],
+      "evidence_items": 2,
+      "items_2027": 1,
+      "items_2026_2028": 0,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "LSE",
+        "ticker": "YCA",
+        "market_cap_usd_bn": 1.5,
+        "public_or_private": "Public",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "—",
+        "primary_banker": "Berenberg/Numis",
+        "debt_maturity_summary": "Pure equity vehicle",
+        "hedge_stress": "—",
+        "inventory_evidence": "YES — physical U3O8 holding company (~22 Mlbs)"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Norsk Hydro",
+      "score": 21,
+      "reasons": [
+        "+10  Has 2 2027 expiry",
+        "+3   Multiple 2027 expiries (2)",
+        "+3   2027 trade finance / PXF",
+        "+2   Listed (transparency)",
+        "+3   Mid-cap ($1-50bn) — sweet spot"
+      ],
+      "evidence_items": 7,
+      "items_2027": 2,
+      "items_2026_2028": 3,
+      "rolling_facilities": 1,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "Oslo Børs",
+        "ticker": "NHY",
+        "market_cap_usd_bn": 13,
+        "public_or_private": "Public (Norwegian state 34%)",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "Q2",
+        "primary_banker": "DNB / SEB",
+        "debt_maturity_summary": "BBB",
+        "hedge_stress": "Low",
+        "inventory_evidence": "Modest"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Bosch",
+      "score": 21,
+      "reasons": [
+        "+10  Has 3 2027 expiry",
+        "+6   Multiple 2027 expiries (3)",
+        "+4   2027 RCF (refi window)",
+        "+1   Multiple deal types (sophistication)"
+      ],
+      "evidence_items": 12,
+      "items_2027": 3,
+      "items_2026_2028": 2,
+      "rolling_facilities": 3,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "",
+        "ticker": "",
+        "market_cap_usd_bn": "",
+        "public_or_private": "",
+        "sanctions_status": "Unverified",
+        "cost_curve_position": "",
+        "primary_banker": "",
+        "debt_maturity_summary": "",
+        "hedge_stress": "",
+        "inventory_evidence": ""
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Peabody Energy",
+      "score": 20.2,
+      "reasons": [
+        "+10  Has 1 2027 expiry",
+        "+4   2027 M&A bridge / take-out",
+        "+2.2   News mentions (2)",
+        "+4   M&A / acquisition news (1)"
+      ],
+      "evidence_items": 1,
+      "items_2027": 1,
+      "items_2026_2028": 0,
+      "rolling_facilities": 0,
+      "news_mentions": 2,
+      "top_news_triggers": {
+        "M&A": 1
+      },
+      "enrichment": {
+        "listing": "",
+        "ticker": "",
+        "market_cap_usd_bn": "",
+        "public_or_private": "",
+        "sanctions_status": "Unverified",
+        "cost_curve_position": "",
+        "primary_banker": "",
+        "debt_maturity_summary": "",
+        "hedge_stress": "",
+        "inventory_evidence": ""
+      },
+      "linked_news": [
+        {
+          "title": "Peabody Energy Terminates $4.9 Billion Anglo American Coal Acquisition - Discovery Alert",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNk5OUXl6bDUzMTNMSEx2UGFoR281VXBGSHFzejVBNFlkT1dUdzh1MEZWRUVGY2tZLWZIalZST0M0OEZVdHdCLTRGdFpUV1Y2SThxMm9oVFhyNzVqWnNUTWZ6bU9pMldtLVBtQ1NKTkZGeWxaS2dTRFVIZFBjYW9LalliRFBMa1V3ZWl4eWN1U0NnZw?oc=5",
+          "pubDate": "Wed, 20 Aug 2025 07:00:00 GMT",
+          "triggers": [
+            "M&A"
+          ],
+          "score": 4
+        },
+        {
+          "title": "Peabody Energy reviewing options related to deal with Anglo American - Mining.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeEEtaFY3MGJVdWZsX0FvUV8zLS1UbXJaSlVPbm5GZUtTVDZIcGVVYTdvT3BST0lMbFMwb0s1aDVxRDdBLU8xNU9nSU9rY2pPQTZ1UFQweDB0bHFTWDhFWlZHZXpCdmZqVVQtMDZQSlZsYnlJeFBGQjFVcHVhMFVQSXo3d2QzM3hjUjZiWTdqOWJKbXJuampvRFktU3M?oc=5",
+          "pubDate": "Tue, 08 Apr 2025 07:00:00 GMT",
+          "triggers": [],
+          "score": 2
+        }
+      ]
+    },
+    {
+      "firm": "Sumitomo Metal Mining",
+      "score": 20,
+      "reasons": [
+        "+10  Has 3 2027 expiry",
+        "+6   Multiple 2027 expiries (3)",
+        "+4   2027 RCF (refi window)"
+      ],
+      "evidence_items": 11,
+      "items_2027": 3,
+      "items_2026_2028": 3,
+      "rolling_facilities": 4,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "",
+        "ticker": "",
+        "market_cap_usd_bn": "",
+        "public_or_private": "",
+        "sanctions_status": "Unverified",
+        "cost_curve_position": "",
+        "primary_banker": "",
+        "debt_maturity_summary": "",
+        "hedge_stress": "",
+        "inventory_evidence": ""
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Coil Coatings",
+      "score": 20,
+      "reasons": [
+        "+10  Has 3 2027 expiry",
+        "+6   Multiple 2027 expiries (3)",
+        "+4   2027 RCF (refi window)"
+      ],
+      "evidence_items": 3,
+      "items_2027": 3,
+      "items_2026_2028": 0,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "",
+        "ticker": "",
+        "market_cap_usd_bn": "",
+        "public_or_private": "",
+        "sanctions_status": "Unverified",
+        "cost_curve_position": "",
+        "primary_banker": "",
+        "debt_maturity_summary": "",
+        "hedge_stress": "",
+        "inventory_evidence": ""
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Toyota Motor",
+      "score": 20,
+      "reasons": [
+        "+10  Has 2 2027 expiry",
+        "+3   Multiple 2027 expiries (2)",
+        "+4   2027 RCF (refi window)",
+        "+2   Listed (transparency)",
+        "+1   Large-cap (lower probability)"
+      ],
+      "evidence_items": 9,
+      "items_2027": 2,
+      "items_2026_2028": 0,
+      "rolling_facilities": 3,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "TSE/NYSE",
+        "ticker": "TM",
+        "market_cap_usd_bn": 250,
+        "public_or_private": "Public",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "—",
+        "primary_banker": "MUFG / Mizuho",
+        "debt_maturity_summary": "AAA-/Aa3",
+        "hedge_stress": "Low",
+        "inventory_evidence": "Steel + Pt-Pd-Rh autocat coil/precious metal stockpiles"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Constellation Energy",
+      "score": 20,
+      "reasons": [
+        "+10  Has 3 2027 expiry",
+        "+6   Multiple 2027 expiries (3)",
+        "+4   2027 RCF (refi window)"
+      ],
+      "evidence_items": 9,
+      "items_2027": 3,
+      "items_2026_2028": 1,
+      "rolling_facilities": 3,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "",
+        "ticker": "",
+        "market_cap_usd_bn": "",
+        "public_or_private": "",
+        "sanctions_status": "Unverified",
+        "cost_curve_position": "",
+        "primary_banker": "",
+        "debt_maturity_summary": "",
+        "hedge_stress": "",
+        "inventory_evidence": ""
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "NexGen Energy",
+      "score": 19,
+      "reasons": [
+        "+10  Has 1 2027 expiry",
+        "+4   2027 RCF (refi window)",
+        "+2   Listed (transparency)",
+        "+3   Mid-cap ($1-50bn) — sweet spot"
+      ],
+      "evidence_items": 5,
+      "items_2027": 1,
+      "items_2026_2028": 0,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "TSX/NYSE/ASX",
+        "ticker": "NXE",
+        "market_cap_usd_bn": 4,
+        "public_or_private": "Public",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "TBD (development)",
+        "primary_banker": "RBC/BMO",
+        "debt_maturity_summary": "Project finance pending",
+        "hedge_stress": "—",
+        "inventory_evidence": "—"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "BHP Group",
+      "score": 18,
+      "reasons": [
+        "+10  Has 1 2027 expiry",
+        "+4   2027 RCF (refi window)",
+        "+2   Listed (transparency)",
+        "+1   Large-cap (lower probability)",
+        "+1   Multiple deal types (sophistication)"
+      ],
+      "evidence_items": 12,
+      "items_2027": 1,
+      "items_2026_2028": 1,
+      "rolling_facilities": 4,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "ASX/LSE/NYSE",
+        "ticker": "BHP",
+        "market_cap_usd_bn": 145,
+        "public_or_private": "Public",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "Q1",
+        "primary_banker": "Multiple GIBs",
+        "debt_maturity_summary": "Investment grade; staggered maturities through 2034",
+        "hedge_stress": "Low",
+        "inventory_evidence": "Limited — flow-through producer"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Continental",
+      "score": 18,
+      "reasons": [
+        "+10  Has 2 2027 expiry",
+        "+3   Multiple 2027 expiries (2)",
+        "+4   2027 RCF (refi window)",
+        "+1   Multiple deal types (sophistication)"
+      ],
+      "evidence_items": 15,
+      "items_2027": 2,
+      "items_2026_2028": 2,
+      "rolling_facilities": 6,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "",
+        "ticker": "",
+        "market_cap_usd_bn": "",
+        "public_or_private": "",
+        "sanctions_status": "Unverified",
+        "cost_curve_position": "",
+        "primary_banker": "",
+        "debt_maturity_summary": "",
+        "hedge_stress": "",
+        "inventory_evidence": ""
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Centrica",
+      "score": 18,
+      "reasons": [
+        "+10  Has 2 2027 expiry",
+        "+3   Multiple 2027 expiries (2)",
+        "+4   2027 RCF (refi window)",
+        "+1   Multiple deal types (sophistication)"
+      ],
+      "evidence_items": 10,
+      "items_2027": 2,
+      "items_2026_2028": 1,
+      "rolling_facilities": 3,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "",
+        "ticker": "",
+        "market_cap_usd_bn": "",
+        "public_or_private": "",
+        "sanctions_status": "Unverified",
+        "cost_curve_position": "",
+        "primary_banker": "",
+        "debt_maturity_summary": "",
+        "hedge_stress": "",
+        "inventory_evidence": ""
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "ABB",
+      "score": 18,
+      "reasons": [
+        "+10  Has 2 2027 expiry",
+        "+3   Multiple 2027 expiries (2)",
+        "+4   2027 RCF (refi window)",
+        "+1   Multiple deal types (sophistication)"
+      ],
+      "evidence_items": 10,
+      "items_2027": 2,
+      "items_2026_2028": 2,
+      "rolling_facilities": 3,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "",
+        "ticker": "",
+        "market_cap_usd_bn": "",
+        "public_or_private": "",
+        "sanctions_status": "Unverified",
+        "cost_curve_position": "",
+        "primary_banker": "",
+        "debt_maturity_summary": "",
+        "hedge_stress": "",
+        "inventory_evidence": ""
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Rio Tinto",
+      "score": 17,
+      "reasons": [
+        "+10  Has 1 2027 expiry",
+        "+3   2027 trade finance / PXF",
+        "+2   Listed (transparency)",
+        "+1   Large-cap (lower probability)",
+        "+1   Multiple deal types (sophistication)"
+      ],
+      "evidence_items": 21,
+      "items_2027": 1,
+      "items_2026_2028": 1,
+      "rolling_facilities": 7,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "LSE/ASX/NYSE",
+        "ticker": "RIO",
+        "market_cap_usd_bn": 105,
+        "public_or_private": "Public",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "Q1 (Fe), Q2 (Cu)",
+        "primary_banker": "Multiple GIBs",
+        "debt_maturity_summary": "IG; ~$10bn ladder through 2035",
+        "hedge_stress": "Low",
+        "inventory_evidence": "Modest finished metal"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "JPMorgan",
+      "score": 17,
+      "reasons": [
+        "+10  Has 1 2027 expiry",
+        "+4   2027 RCF (refi window)",
+        "+2   Inventory evidence (1)",
+        "+1   Multiple deal types (sophistication)"
+      ],
+      "evidence_items": 21,
+      "items_2027": 1,
+      "items_2026_2028": 3,
+      "rolling_facilities": 7,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {},
+      "linked_news": []
+    },
+    {
+      "firm": "Trafigura",
+      "score": 17,
+      "reasons": [
+        "+10  Has 1 2027 expiry",
+        "+4   2027 RCF (refi window)",
+        "+2   Inventory evidence (1)",
+        "+1   Multiple deal types (sophistication)"
+      ],
+      "evidence_items": 14,
+      "items_2027": 1,
+      "items_2026_2028": 2,
+      "rolling_facilities": 4,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {},
+      "linked_news": []
+    },
+    {
+      "firm": "Carrier Global",
+      "score": 17,
+      "reasons": [
+        "+10  Has 2 2027 expiry",
+        "+3   Multiple 2027 expiries (2)",
+        "+4   2027 RCF (refi window)"
+      ],
+      "evidence_items": 9,
+      "items_2027": 2,
+      "items_2026_2028": 2,
+      "rolling_facilities": 3,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "",
+        "ticker": "",
+        "market_cap_usd_bn": "",
+        "public_or_private": "",
+        "sanctions_status": "Unverified",
+        "cost_curve_position": "",
+        "primary_banker": "",
+        "debt_maturity_summary": "",
+        "hedge_stress": "",
+        "inventory_evidence": ""
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Banque de France",
+      "score": 17,
+      "reasons": [
+        "+10  Has 2 2027 expiry",
+        "+3   Multiple 2027 expiries (2)",
+        "+4   2027 RCF (refi window)"
+      ],
+      "evidence_items": 10,
+      "items_2027": 2,
+      "items_2026_2028": 2,
+      "rolling_facilities": 4,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "",
+        "ticker": "",
+        "market_cap_usd_bn": "",
+        "public_or_private": "",
+        "sanctions_status": "Unverified",
+        "cost_curve_position": "",
+        "primary_banker": "",
+        "debt_maturity_summary": "",
+        "hedge_stress": "",
+        "inventory_evidence": ""
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Can-Pack",
+      "score": 17,
+      "reasons": [
+        "+10  Has 2 2027 expiry",
+        "+3   Multiple 2027 expiries (2)",
+        "+4   2027 RCF (refi window)"
+      ],
+      "evidence_items": 6,
+      "items_2027": 2,
+      "items_2026_2028": 2,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "",
+        "ticker": "",
+        "market_cap_usd_bn": "",
+        "public_or_private": "",
+        "sanctions_status": "Unverified",
+        "cost_curve_position": "",
+        "primary_banker": "",
+        "debt_maturity_summary": "",
+        "hedge_stress": "",
+        "inventory_evidence": ""
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "COMAC",
+      "score": 17,
+      "reasons": [
+        "+10  Has 2 2027 expiry",
+        "+3   Multiple 2027 expiries (2)",
+        "+4   2027 RCF (refi window)"
+      ],
+      "evidence_items": 3,
+      "items_2027": 2,
+      "items_2026_2028": 0,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "",
+        "ticker": "",
+        "market_cap_usd_bn": "",
+        "public_or_private": "",
+        "sanctions_status": "Unverified",
+        "cost_curve_position": "",
+        "primary_banker": "",
+        "debt_maturity_summary": "",
+        "hedge_stress": "",
+        "inventory_evidence": ""
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Big River Steel",
+      "score": 17,
+      "reasons": [
+        "+10  Has 2 2027 expiry",
+        "+3   Multiple 2027 expiries (2)",
+        "+4   2027 RCF (refi window)"
+      ],
+      "evidence_items": 4,
+      "items_2027": 2,
+      "items_2026_2028": 2,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "",
+        "ticker": "",
+        "market_cap_usd_bn": "",
+        "public_or_private": "",
+        "sanctions_status": "Unverified",
+        "cost_curve_position": "",
+        "primary_banker": "",
+        "debt_maturity_summary": "",
+        "hedge_stress": "",
+        "inventory_evidence": ""
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "China Steel Corporation",
+      "score": 17,
+      "reasons": [
+        "+10  Has 2 2027 expiry",
+        "+3   Multiple 2027 expiries (2)",
+        "+4   2027 RCF (refi window)"
+      ],
+      "evidence_items": 12,
+      "items_2027": 2,
+      "items_2026_2028": 2,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "",
+        "ticker": "",
+        "market_cap_usd_bn": "",
+        "public_or_private": "",
+        "sanctions_status": "Unverified",
+        "cost_curve_position": "",
+        "primary_banker": "",
+        "debt_maturity_summary": "",
+        "hedge_stress": "",
+        "inventory_evidence": ""
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Cargill",
+      "score": 17,
+      "reasons": [
+        "+10  Has 2 2027 expiry",
+        "+3   Multiple 2027 expiries (2)",
+        "+4   2027 RCF (refi window)"
+      ],
+      "evidence_items": 9,
+      "items_2027": 2,
+      "items_2026_2028": 2,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "",
+        "ticker": "",
+        "market_cap_usd_bn": "",
+        "public_or_private": "",
+        "sanctions_status": "Unverified",
+        "cost_curve_position": "",
+        "primary_banker": "",
+        "debt_maturity_summary": "",
+        "hedge_stress": "",
+        "inventory_evidence": ""
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "HSBC",
+      "score": 16,
+      "reasons": [
+        "+10  Has 1 2027 expiry",
+        "+3   2027 trade finance / PXF",
+        "+2   Inventory evidence (1)",
+        "+1   Multiple deal types (sophistication)"
+      ],
+      "evidence_items": 23,
+      "items_2027": 1,
+      "items_2026_2028": 5,
+      "rolling_facilities": 7,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {},
+      "linked_news": []
+    },
+    {
+      "firm": "Tenaris",
+      "score": 15,
+      "reasons": [
+        "+10  Has 1 2027 expiry",
+        "+2   Listed (transparency)",
+        "+3   Mid-cap ($1-50bn) — sweet spot"
+      ],
+      "evidence_items": 7,
+      "items_2027": 1,
+      "items_2026_2028": 4,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "NYSE/Borsa Italiana",
+        "ticker": "TEN",
+        "market_cap_usd_bn": 18,
+        "public_or_private": "Public",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "Q1 (OCTG market leader)",
+        "primary_banker": "Multiple",
+        "debt_maturity_summary": "BBB",
+        "hedge_stress": "Low",
+        "inventory_evidence": "Tubular inventory + warehouses"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Sibanye-Stillwater",
+      "score": 15,
+      "reasons": [
+        "+10  Has 1 2027 expiry",
+        "+4   2027 RCF (refi window)",
+        "+1   Multiple deal types (sophistication)"
+      ],
+      "evidence_items": 12,
+      "items_2027": 1,
+      "items_2026_2028": 3,
+      "rolling_facilities": 3,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {},
+      "linked_news": []
+    },
+    {
+      "firm": "CATL",
+      "score": 14,
+      "reasons": [
+        "+10  Has 1 2027 expiry",
+        "+4   2027 RCF (refi window)"
+      ],
+      "evidence_items": 8,
+      "items_2027": 1,
+      "items_2026_2028": 2,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {},
+      "linked_news": []
+    },
+    {
+      "firm": "Alcoa",
+      "score": 14,
+      "reasons": [
+        "     1 expiry in 2028",
+        "+2   Listed (transparency)",
+        "+3   Mid-cap ($1-50bn) — sweet spot",
+        "+3   High cost-curve position (Q3/Q4)",
+        "+1   Multiple deal types (sophistication)"
+      ],
+      "evidence_items": 11,
+      "items_2027": 0,
+      "items_2026_2028": 1,
+      "rolling_facilities": 4,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "NYSE",
+        "ticker": "AA",
+        "market_cap_usd_bn": 7,
+        "public_or_private": "Public",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "Q3-Q4 (US smelters)",
+        "primary_banker": "Multiple",
+        "debt_maturity_summary": "BB+",
+        "hedge_stress": "Medium",
+        "inventory_evidence": "Modest inventory"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "AngloGold Ashanti",
+      "score": 14,
+      "reasons": [
+        "+10  Has 1 2027 expiry",
+        "+4   2027 RCF (refi window)"
+      ],
+      "evidence_items": 9,
+      "items_2027": 1,
+      "items_2026_2028": 1,
+      "rolling_facilities": 3,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {},
+      "linked_news": []
+    },
+    {
+      "firm": "Broadwind",
+      "score": 14,
+      "reasons": [
+        "+10  Has 1 2027 expiry",
+        "+4   2027 RCF (refi window)"
+      ],
+      "evidence_items": 3,
+      "items_2027": 1,
+      "items_2026_2028": 1,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "",
+        "ticker": "",
+        "market_cap_usd_bn": "",
+        "public_or_private": "",
+        "sanctions_status": "Unverified",
+        "cost_curve_position": "",
+        "primary_banker": "",
+        "debt_maturity_summary": "",
+        "hedge_stress": "",
+        "inventory_evidence": ""
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "BHP Nickel West",
+      "score": 14,
+      "reasons": [
+        "+10  Has 1 2027 expiry",
+        "+4   2027 RCF (refi window)"
+      ],
+      "evidence_items": 6,
+      "items_2027": 1,
+      "items_2026_2028": 0,
+      "rolling_facilities": 3,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "",
+        "ticker": "",
+        "market_cap_usd_bn": "",
+        "public_or_private": "",
+        "sanctions_status": "Unverified",
+        "cost_curve_position": "",
+        "primary_banker": "",
+        "debt_maturity_summary": "",
+        "hedge_stress": "",
+        "inventory_evidence": ""
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "BHP Iron Ore",
+      "score": 14,
+      "reasons": [
+        "+10  Has 1 2027 expiry",
+        "+4   2027 RCF (refi window)"
+      ],
+      "evidence_items": 9,
+      "items_2027": 1,
+      "items_2026_2028": 2,
+      "rolling_facilities": 3,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "",
+        "ticker": "",
+        "market_cap_usd_bn": "",
+        "public_or_private": "",
+        "sanctions_status": "Unverified",
+        "cost_curve_position": "",
+        "primary_banker": "",
+        "debt_maturity_summary": "",
+        "hedge_stress": "",
+        "inventory_evidence": ""
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Aleris",
+      "score": 14,
+      "reasons": [
+        "+10  Has 1 2027 expiry",
+        "+4   2027 RCF (refi window)"
+      ],
+      "evidence_items": 3,
+      "items_2027": 1,
+      "items_2026_2028": 2,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "",
+        "ticker": "",
+        "market_cap_usd_bn": "",
+        "public_or_private": "",
+        "sanctions_status": "Unverified",
+        "cost_curve_position": "",
+        "primary_banker": "",
+        "debt_maturity_summary": "",
+        "hedge_stress": "",
+        "inventory_evidence": ""
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Aubert Duval",
+      "score": 14,
+      "reasons": [
+        "+10  Has 1 2027 expiry",
+        "+4   2027 RCF (refi window)"
+      ],
+      "evidence_items": 5,
+      "items_2027": 1,
+      "items_2026_2028": 1,
+      "rolling_facilities": 2,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {},
+      "linked_news": []
+    },
+    {
+      "firm": "Chow Tai Fook",
+      "score": 14,
+      "reasons": [
+        "+10  Has 1 2027 expiry",
+        "+4   2027 RCF (refi window)"
+      ],
+      "evidence_items": 3,
+      "items_2027": 1,
+      "items_2026_2028": 1,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "",
+        "ticker": "",
+        "market_cap_usd_bn": "",
+        "public_or_private": "",
+        "sanctions_status": "Unverified",
+        "cost_curve_position": "",
+        "primary_banker": "",
+        "debt_maturity_summary": "",
+        "hedge_stress": "",
+        "inventory_evidence": ""
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Atlas Iron",
+      "score": 14,
+      "reasons": [
+        "+10  Has 1 2027 expiry",
+        "+4   2027 RCF (refi window)"
+      ],
+      "evidence_items": 6,
+      "items_2027": 1,
+      "items_2026_2028": 2,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "",
+        "ticker": "",
+        "market_cap_usd_bn": "",
+        "public_or_private": "",
+        "sanctions_status": "Unverified",
+        "cost_curve_position": "",
+        "primary_banker": "",
+        "debt_maturity_summary": "",
+        "hedge_stress": "",
+        "inventory_evidence": ""
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Amcor",
+      "score": 14,
+      "reasons": [
+        "+10  Has 1 2027 expiry",
+        "+4   2027 RCF (refi window)"
+      ],
+      "evidence_items": 6,
+      "items_2027": 1,
+      "items_2026_2028": 0,
+      "rolling_facilities": 3,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "",
+        "ticker": "",
+        "market_cap_usd_bn": "",
+        "public_or_private": "",
+        "sanctions_status": "Unverified",
+        "cost_curve_position": "",
+        "primary_banker": "",
+        "debt_maturity_summary": "",
+        "hedge_stress": "",
+        "inventory_evidence": ""
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Ballard Power Systems",
+      "score": 14,
+      "reasons": [
+        "+10  Has 1 2027 expiry",
+        "+4   2027 RCF (refi window)"
+      ],
+      "evidence_items": 7,
+      "items_2027": 1,
+      "items_2026_2028": 3,
+      "rolling_facilities": 1,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "",
+        "ticker": "",
+        "market_cap_usd_bn": "",
+        "public_or_private": "",
+        "sanctions_status": "Unverified",
+        "cost_curve_position": "",
+        "primary_banker": "",
+        "debt_maturity_summary": "",
+        "hedge_stress": "",
+        "inventory_evidence": ""
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Bulgari",
+      "score": 14,
+      "reasons": [
+        "+10  Has 1 2027 expiry",
+        "+4   2027 RCF (refi window)"
+      ],
+      "evidence_items": 2,
+      "items_2027": 1,
+      "items_2026_2028": 1,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "",
+        "ticker": "",
+        "market_cap_usd_bn": "",
+        "public_or_private": "",
+        "sanctions_status": "Unverified",
+        "cost_curve_position": "",
+        "primary_banker": "",
+        "debt_maturity_summary": "",
+        "hedge_stress": "",
+        "inventory_evidence": ""
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "China State Construction",
+      "score": 14,
+      "reasons": [
+        "+10  Has 1 2027 expiry",
+        "+4   2027 RCF (refi window)"
+      ],
+      "evidence_items": 1,
+      "items_2027": 1,
+      "items_2026_2028": 0,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "",
+        "ticker": "",
+        "market_cap_usd_bn": "",
+        "public_or_private": "",
+        "sanctions_status": "Unverified",
+        "cost_curve_position": "",
+        "primary_banker": "",
+        "debt_maturity_summary": "",
+        "hedge_stress": "",
+        "inventory_evidence": ""
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Brilliant Earth",
+      "score": 14,
+      "reasons": [
+        "+10  Has 1 2027 expiry",
+        "+4   2027 RCF (refi window)"
+      ],
+      "evidence_items": 3,
+      "items_2027": 1,
+      "items_2026_2028": 2,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "",
+        "ticker": "",
+        "market_cap_usd_bn": "",
+        "public_or_private": "",
+        "sanctions_status": "Unverified",
+        "cost_curve_position": "",
+        "primary_banker": "",
+        "debt_maturity_summary": "",
+        "hedge_stress": "",
+        "inventory_evidence": ""
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Norilsk Nickel",
+      "score": 13,
+      "reasons": [
+        "+2   Listed (transparency)",
+        "+5   Sanctions exposure",
+        "+3   Mid-cap ($1-50bn) — sweet spot",
+        "+3   High hedge / treasury stress"
+      ],
+      "evidence_items": 1,
+      "items_2027": 0,
+      "items_2026_2028": 0,
+      "rolling_facilities": 1,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "MOEX (Western delisted)",
+        "ticker": "GMKN",
+        "market_cap_usd_bn": 35,
+        "public_or_private": "Public",
+        "sanctions_status": "Russian — Western financial channel restricted",
+        "cost_curve_position": "Q1 (Pd/Pt)",
+        "primary_banker": "Russian banks",
+        "debt_maturity_summary": "Refi via Asian channels",
+        "hedge_stress": "HIGH (sanctions)",
+        "inventory_evidence": "Pd/Pt stockpiles disclosed"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Paladin Energy",
+      "score": 13,
+      "reasons": [
+        "+5   Near-2027: 1 expiry in 2026",
+        "+2   Listed (transparency)",
+        "+3   Mid-cap ($1-50bn) — sweet spot",
+        "+3   High cost-curve position (Q3/Q4)"
+      ],
+      "evidence_items": 2,
+      "items_2027": 0,
+      "items_2026_2028": 1,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "ASX/TSX",
+        "ticker": "PDN",
+        "market_cap_usd_bn": 2,
+        "public_or_private": "Public",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "Q3",
+        "primary_banker": "ANZ/Macquarie",
+        "debt_maturity_summary": "Restart financed; Deep Yellow merger",
+        "hedge_stress": "Medium",
+        "inventory_evidence": "Restart inventory"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Tesla",
+      "score": 13,
+      "reasons": [
+        "+10  Has 1 2027 expiry",
+        "+2   Listed (transparency)",
+        "+1   Large-cap (lower probability)"
+      ],
+      "evidence_items": 9,
+      "items_2027": 1,
+      "items_2026_2028": 3,
+      "rolling_facilities": 3,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "NASDAQ",
+        "ticker": "TSLA",
+        "market_cap_usd_bn": 800,
+        "public_or_private": "Public",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "—",
+        "primary_banker": "GS/MS",
+        "debt_maturity_summary": "BBB",
+        "hedge_stress": "Low",
+        "inventory_evidence": "Battery metals stockpiles + Cu + Al"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Boeing",
+      "score": 13,
+      "reasons": [
+        "+10  Has 2 2027 expiry",
+        "+3   Multiple 2027 expiries (2)"
+      ],
+      "evidence_items": 9,
+      "items_2027": 2,
+      "items_2026_2028": 0,
+      "rolling_facilities": 3,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "",
+        "ticker": "",
+        "market_cap_usd_bn": "",
+        "public_or_private": "",
+        "sanctions_status": "Unverified",
+        "cost_curve_position": "",
+        "primary_banker": "",
+        "debt_maturity_summary": "",
+        "hedge_stress": "",
+        "inventory_evidence": ""
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Baowu Steel",
+      "score": 12,
+      "reasons": [
+        "+10  Has 1 2027 expiry",
+        "+2   Listed (transparency)"
+      ],
+      "evidence_items": 3,
+      "items_2027": 1,
+      "items_2026_2028": 1,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "Subsidiaries listed",
+        "ticker": "—",
+        "market_cap_usd_bn": "Private (state)",
+        "public_or_private": "State-owned",
+        "sanctions_status": "Clean (CBAM exposure)",
+        "cost_curve_position": "Q2",
+        "primary_banker": "Chinese banks",
+        "debt_maturity_summary": "AA Chinese",
+        "hedge_stress": "Low",
+        "inventory_evidence": "Multiple subsidiaries"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Anglo American",
+      "score": 11,
+      "reasons": [
+        "+5   Near-2027: 1 expiry in 2026",
+        "     3 expiry in 2028",
+        "+2   Listed (transparency)",
+        "+3   Mid-cap ($1-50bn) — sweet spot",
+        "+1   Multiple deal types (sophistication)"
+      ],
+      "evidence_items": 15,
+      "items_2027": 0,
+      "items_2026_2028": 4,
+      "rolling_facilities": 4,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "LSE",
+        "ticker": "AAL",
+        "market_cap_usd_bn": 40,
+        "public_or_private": "Public",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "Q1-Q2",
+        "primary_banker": "Multiple",
+        "debt_maturity_summary": "BBB IG; under restructuring 2024-25 (PGM, coal divestments)",
+        "hedge_stress": "Medium",
+        "inventory_evidence": "Diamond + PGM stockpiles"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Antofagasta",
+      "score": 11,
+      "reasons": [
+        "     3 expiry in 2028",
+        "+2   Listed (transparency)",
+        "+3   Mid-cap ($1-50bn) — sweet spot",
+        "+1   Multiple deal types (sophistication)"
+      ],
+      "evidence_items": 14,
+      "items_2027": 0,
+      "items_2026_2028": 3,
+      "rolling_facilities": 4,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "LSE",
+        "ticker": "ANTO",
+        "market_cap_usd_bn": 22,
+        "public_or_private": "Public",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "Q1",
+        "primary_banker": "Multiple",
+        "debt_maturity_summary": "BBB+ IG",
+        "hedge_stress": "Low",
+        "inventory_evidence": "Limited"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Teck Resources",
+      "score": 11,
+      "reasons": [
+        "     2 expiry in 2028",
+        "+2   Listed (transparency)",
+        "+3   Mid-cap ($1-50bn) — sweet spot",
+        "+1   Multiple deal types (sophistication)"
+      ],
+      "evidence_items": 15,
+      "items_2027": 0,
+      "items_2026_2028": 2,
+      "rolling_facilities": 4,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "TSX/NYSE",
+        "ticker": "TECK",
+        "market_cap_usd_bn": 28,
+        "public_or_private": "Public",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "Q2 (post coal sale)",
+        "primary_banker": "Canadian banks + GS",
+        "debt_maturity_summary": "BBB- IG; post-Glencore-coal-sale recap",
+        "hedge_stress": "Low",
+        "inventory_evidence": "Modest"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Commercial Metals",
+      "score": 11,
+      "reasons": [
+        "+10  Has 1 2027 expiry",
+        "+1   Multiple deal types (sophistication)"
+      ],
+      "evidence_items": 11,
+      "items_2027": 1,
+      "items_2026_2028": 2,
+      "rolling_facilities": 3,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "",
+        "ticker": "",
+        "market_cap_usd_bn": "",
+        "public_or_private": "",
+        "sanctions_status": "Unverified",
+        "cost_curve_position": "",
+        "primary_banker": "",
+        "debt_maturity_summary": "",
+        "hedge_stress": "",
+        "inventory_evidence": ""
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Kazatomprom",
+      "score": 10,
+      "reasons": [
+        "+2   Listed (transparency)",
+        "+5   Sanctions exposure",
+        "+3   Mid-cap ($1-50bn) — sweet spot"
+      ],
+      "evidence_items": 2,
+      "items_2027": 0,
+      "items_2026_2028": 0,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "LSE/AIX",
+        "ticker": "KAP",
+        "market_cap_usd_bn": 12,
+        "public_or_private": "Public (Kaz state 75%)",
+        "sanctions_status": "Clean (Russia adjacency monitoring)",
+        "cost_curve_position": "Q1 (lowest-cost ISR)",
+        "primary_banker": "Citi/Halyk",
+        "debt_maturity_summary": "Low leverage",
+        "hedge_stress": "Low",
+        "inventory_evidence": "Stockpile management active"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Cleveland-Cliffs",
+      "score": 10,
+      "reasons": [
+        "+5   Near-2027: 1 expiry in 2026",
+        "     4 expiry in 2028",
+        "+2   Listed (transparency)",
+        "+3   Mid-cap ($1-50bn) — sweet spot"
+      ],
+      "evidence_items": 9,
+      "items_2027": 0,
+      "items_2026_2028": 5,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "NYSE",
+        "ticker": "CLF",
+        "market_cap_usd_bn": 7,
+        "public_or_private": "Public",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "Q2 (US integrated)",
+        "primary_banker": "Multiple",
+        "debt_maturity_summary": "B+",
+        "hedge_stress": "Medium",
+        "inventory_evidence": "US iron ore + steel"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Boliden",
+      "score": 10,
+      "reasons": [
+        "     1 expiry in 2028",
+        "+2   Listed (transparency)",
+        "+3   Mid-cap ($1-50bn) — sweet spot"
+      ],
+      "evidence_items": 8,
+      "items_2027": 0,
+      "items_2026_2028": 1,
+      "rolling_facilities": 3,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "Nasdaq Stockholm",
+        "ticker": "BOL",
+        "market_cap_usd_bn": 8,
+        "public_or_private": "Public",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "Q2",
+        "primary_banker": "SEB / Nordea",
+        "debt_maturity_summary": "BBB+",
+        "hedge_stress": "Low",
+        "inventory_evidence": "Multiple metals at Rönnskär"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Cameco",
+      "score": 8,
+      "reasons": [
+        "+2   Listed (transparency)",
+        "+3   Mid-cap ($1-50bn) — sweet spot",
+        "+2   Inventory evidence (1)",
+        "+1   Multiple deal types (sophistication)"
+      ],
+      "evidence_items": 14,
+      "items_2027": 0,
+      "items_2026_2028": 0,
+      "rolling_facilities": 4,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "TSX/NYSE",
+        "ticker": "CCJ",
+        "market_cap_usd_bn": 25,
+        "public_or_private": "Public",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "Q2",
+        "primary_banker": "RBC/BMO/Citi",
+        "debt_maturity_summary": "BBB- IG",
+        "hedge_stress": "Low",
+        "inventory_evidence": "Strategic U3O8 inventory"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Southern Copper",
+      "score": 8,
+      "reasons": [
+        "     3 expiry in 2028",
+        "+2   Listed (transparency)",
+        "+1   Large-cap (lower probability)"
+      ],
+      "evidence_items": 8,
+      "items_2027": 0,
+      "items_2026_2028": 3,
+      "rolling_facilities": 3,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "NYSE",
+        "ticker": "SCCO",
+        "market_cap_usd_bn": 95,
+        "public_or_private": "Public",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "Q2",
+        "primary_banker": "Banamex/JPM",
+        "debt_maturity_summary": "BBB+ IG",
+        "hedge_stress": "Low",
+        "inventory_evidence": "Limited"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "BYD",
+      "score": 8,
+      "reasons": [
+        "     2 expiry in 2028",
+        "+2   Listed (transparency)",
+        "+1   Large-cap (lower probability)"
+      ],
+      "evidence_items": 6,
+      "items_2027": 0,
+      "items_2026_2028": 2,
+      "rolling_facilities": 3,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "HKEX/SZSE",
+        "ticker": "1211.HK",
+        "market_cap_usd_bn": 100,
+        "public_or_private": "Public",
+        "sanctions_status": "Clean (US tariff exposure)",
+        "cost_curve_position": "—",
+        "primary_banker": "Chinese banks",
+        "debt_maturity_summary": "A",
+        "hedge_stress": "Low",
+        "inventory_evidence": "Vertical integration including LFP cathodes"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Volkswagen",
+      "score": 8,
+      "reasons": [
+        "     2 expiry in 2028",
+        "+2   Listed (transparency)",
+        "+1   Large-cap (lower probability)"
+      ],
+      "evidence_items": 15,
+      "items_2027": 0,
+      "items_2026_2028": 2,
+      "rolling_facilities": 6,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "FSE",
+        "ticker": "VOW3",
+        "market_cap_usd_bn": 60,
+        "public_or_private": "Public",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "—",
+        "primary_banker": "DB/CB",
+        "debt_maturity_summary": "BBB+",
+        "hedge_stress": "Medium (FX + commodity)",
+        "inventory_evidence": "PGM + battery metal stockpiles"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Sprott Physical Uranium Trust",
+      "score": 7,
+      "reasons": [
+        "+2   Listed (transparency)",
+        "+3   Mid-cap ($1-50bn) — sweet spot",
+        "+2   Inventory evidence (1)"
+      ],
+      "evidence_items": 1,
+      "items_2027": 0,
+      "items_2026_2028": 0,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "TSX",
+        "ticker": "U.UN",
+        "market_cap_usd_bn": 4,
+        "public_or_private": "Public trust",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "—",
+        "primary_banker": "Sprott/RBC",
+        "debt_maturity_summary": "Equity-funded",
+        "hedge_stress": "—",
+        "inventory_evidence": "YES — physical U3O8 trust (~70 Mlbs)"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Tanishq",
+      "score": 7,
+      "reasons": [
+        "+2   Listed (transparency)",
+        "+3   Mid-cap ($1-50bn) — sweet spot",
+        "+2   Inventory evidence (1)"
+      ],
+      "evidence_items": 2,
+      "items_2027": 0,
+      "items_2026_2028": 0,
+      "rolling_facilities": 2,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "Via Titan (NSE/BSE)",
+        "ticker": "TITAN",
+        "market_cap_usd_bn": 40,
+        "public_or_private": "Public (parent Titan)",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "—",
+        "primary_banker": "Indian banks",
+        "debt_maturity_summary": "Investment grade",
+        "hedge_stress": "Low (gold metal-leasing buyer)",
+        "inventory_evidence": "YES — substantial unallocated metal book"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Mitsui & Co",
+      "score": 6,
+      "reasons": [
+        "+5   Near-2027: 2 expiry in 2026",
+        "     2 expiry in 2028",
+        "+1   Multiple deal types (sophistication)"
+      ],
+      "evidence_items": 13,
+      "items_2027": 0,
+      "items_2026_2028": 4,
+      "rolling_facilities": 3,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {},
+      "linked_news": []
+    },
+    {
+      "firm": "NMDC",
+      "score": 5,
+      "reasons": [
+        "+2   Listed (transparency)",
+        "+3   Mid-cap ($1-50bn) — sweet spot"
+      ],
+      "evidence_items": 1,
+      "items_2027": 0,
+      "items_2026_2028": 0,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "NSE/BSE",
+        "ticker": "NMDC",
+        "market_cap_usd_bn": 8,
+        "public_or_private": "Public (Indian state)",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "Q2",
+        "primary_banker": "SBI",
+        "debt_maturity_summary": "Low leverage",
+        "hedge_stress": "Low",
+        "inventory_evidence": "Domestic stockpiles"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Champion Iron",
+      "score": 5,
+      "reasons": [
+        "+2   Listed (transparency)",
+        "+3   Mid-cap ($1-50bn) — sweet spot"
+      ],
+      "evidence_items": 1,
+      "items_2027": 0,
+      "items_2026_2028": 0,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "TSX/ASX",
+        "ticker": "CIA",
+        "market_cap_usd_bn": 2,
+        "public_or_private": "Public",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "Q1 (DR-grade premium)",
+        "primary_banker": "BMO/RBC",
+        "debt_maturity_summary": "Low leverage",
+        "hedge_stress": "Low",
+        "inventory_evidence": "Pellet feed concentrate"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Mercuria",
+      "score": 5,
+      "reasons": [
+        "     3 expiry in 2028"
+      ],
+      "evidence_items": 8,
+      "items_2027": 0,
+      "items_2026_2028": 3,
+      "rolling_facilities": 4,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {},
+      "linked_news": []
+    },
+    {
+      "firm": "Kalyan Jewellers",
+      "score": 5,
+      "reasons": [
+        "+2   Listed (transparency)",
+        "+3   Mid-cap ($1-50bn) — sweet spot"
+      ],
+      "evidence_items": 1,
+      "items_2027": 0,
+      "items_2026_2028": 0,
+      "rolling_facilities": 1,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "NSE/BSE",
+        "ticker": "KALYANKJIL",
+        "market_cap_usd_bn": 7,
+        "public_or_private": "Public",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "—",
+        "primary_banker": "Indian banks",
+        "debt_maturity_summary": "Modest",
+        "hedge_stress": "Medium",
+        "inventory_evidence": "YES — gold inventory financed via metal loans"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Tsingshan Holding",
+      "score": 5,
+      "reasons": [
+        "+2   Listed (transparency)",
+        "+3   High hedge / treasury stress"
+      ],
+      "evidence_items": 1,
+      "items_2027": 0,
+      "items_2026_2028": 0,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "Unlisted (private)",
+        "ticker": "—",
+        "market_cap_usd_bn": "Private",
+        "public_or_private": "Private",
+        "sanctions_status": "Clean (US IRA exposure)",
+        "cost_curve_position": "Q1 (Indonesian NPI)",
+        "primary_banker": "Chinese + Indonesian banks",
+        "debt_maturity_summary": "—",
+        "hedge_stress": "HIGH (2022 Ni squeeze)",
+        "inventory_evidence": "Massive Ni + stainless integrated"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Hindustan Zinc",
+      "score": 5,
+      "reasons": [
+        "+2   Listed (transparency)",
+        "+3   Mid-cap ($1-50bn) — sweet spot"
+      ],
+      "evidence_items": 2,
+      "items_2027": 0,
+      "items_2026_2028": 0,
+      "rolling_facilities": 1,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "BSE/NSE",
+        "ticker": "HINDZINC",
+        "market_cap_usd_bn": 22,
+        "public_or_private": "Public (Vedanta sub)",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "Q1",
+        "primary_banker": "SBI/HDFC",
+        "debt_maturity_summary": "AAA Indian",
+        "hedge_stress": "Medium (parent)",
+        "inventory_evidence": "Concentrate stockpiles"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Jiangxi Copper",
+      "score": 5,
+      "reasons": [
+        "+2   Listed (transparency)",
+        "+3   Mid-cap ($1-50bn) — sweet spot"
+      ],
+      "evidence_items": 2,
+      "items_2027": 0,
+      "items_2026_2028": 0,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "HKEX/SSE",
+        "ticker": "0358.HK",
+        "market_cap_usd_bn": 18,
+        "public_or_private": "Public (state)",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "Q2",
+        "primary_banker": "Chinese banks",
+        "debt_maturity_summary": "AAA Chinese",
+        "hedge_stress": "Low",
+        "inventory_evidence": "Cu cathode + Au + Ag"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Mitsubishi Corp",
+      "score": 5,
+      "reasons": [
+        "     2 expiry in 2028"
+      ],
+      "evidence_items": 10,
+      "items_2027": 0,
+      "items_2026_2028": 2,
+      "rolling_facilities": 3,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {},
+      "linked_news": []
+    },
+    {
+      "firm": "Barrick Mining",
+      "score": 5,
+      "reasons": [
+        "     1 expiry in 2028"
+      ],
+      "evidence_items": 9,
+      "items_2027": 0,
+      "items_2026_2028": 1,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {},
+      "linked_news": []
+    },
+    {
+      "firm": "BHP Mitsubishi Alliance",
+      "score": 5,
+      "reasons": [
+        "     2 expiry in 2028"
+      ],
+      "evidence_items": 6,
+      "items_2027": 0,
+      "items_2026_2028": 2,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "",
+        "ticker": "",
+        "market_cap_usd_bn": "",
+        "public_or_private": "",
+        "sanctions_status": "Unverified",
+        "cost_curve_position": "",
+        "primary_banker": "",
+        "debt_maturity_summary": "",
+        "hedge_stress": "",
+        "inventory_evidence": ""
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Banco de Portugal",
+      "score": 5,
+      "reasons": [
+        "     1 expiry in 2028"
+      ],
+      "evidence_items": 1,
+      "items_2027": 0,
+      "items_2026_2028": 1,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "",
+        "ticker": "",
+        "market_cap_usd_bn": "",
+        "public_or_private": "",
+        "sanctions_status": "Unverified",
+        "cost_curve_position": "",
+        "primary_banker": "",
+        "debt_maturity_summary": "",
+        "hedge_stress": "",
+        "inventory_evidence": ""
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Bechtel",
+      "score": 5,
+      "reasons": [
+        "     4 expiry in 2028"
+      ],
+      "evidence_items": 15,
+      "items_2027": 0,
+      "items_2026_2028": 4,
+      "rolling_facilities": 6,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "",
+        "ticker": "",
+        "market_cap_usd_bn": "",
+        "public_or_private": "",
+        "sanctions_status": "Unverified",
+        "cost_curve_position": "",
+        "primary_banker": "",
+        "debt_maturity_summary": "",
+        "hedge_stress": "",
+        "inventory_evidence": ""
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "ICBC Standard",
+      "score": 4,
+      "reasons": [
+        "+2   Listed (transparency)",
+        "+2   Inventory evidence (1)"
+      ],
+      "evidence_items": 1,
+      "items_2027": 0,
+      "items_2026_2028": 0,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "—",
+        "ticker": "—",
+        "market_cap_usd_bn": "N/A (sub of ICBC)",
+        "public_or_private": "Subsidiary",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "—",
+        "primary_banker": "Self",
+        "debt_maturity_summary": "Bank-rated",
+        "hedge_stress": "—",
+        "inventory_evidence": "YES — London vault custodian; LPMCL"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Valcambi",
+      "score": 2,
+      "reasons": [
+        "+2   Inventory evidence (1)"
+      ],
+      "evidence_items": 1,
+      "items_2027": 0,
+      "items_2026_2028": 0,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {},
+      "linked_news": []
+    },
+    {
+      "firm": "Heraeus",
+      "score": 2,
+      "reasons": [
+        "+2   Listed (transparency)"
+      ],
+      "evidence_items": 1,
+      "items_2027": 0,
+      "items_2026_2028": 0,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "Private",
+        "ticker": "—",
+        "market_cap_usd_bn": "Private",
+        "public_or_private": "Private",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "Q1",
+        "primary_banker": "Multiple",
+        "debt_maturity_summary": "—",
+        "hedge_stress": "—",
+        "inventory_evidence": "Multi-metal refining"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Malabar Gold",
+      "score": 2,
+      "reasons": [
+        "+2   Listed (transparency)"
+      ],
+      "evidence_items": 1,
+      "items_2027": 0,
+      "items_2026_2028": 0,
+      "rolling_facilities": 1,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "Private (IPO refiled)",
+        "ticker": "—",
+        "market_cap_usd_bn": "Private",
+        "public_or_private": "Private",
+        "sanctions_status": "Clean",
+        "cost_curve_position": "—",
+        "primary_banker": "SBI/HDFC/ICICI",
+        "debt_maturity_summary": "Working capital lines",
+        "hedge_stress": "Medium",
+        "inventory_evidence": "YES — major physical gold inventory"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "China Hongqiao",
+      "score": 2,
+      "reasons": [
+        "+2   Inventory evidence (1)"
+      ],
+      "evidence_items": 3,
+      "items_2027": 0,
+      "items_2026_2028": 0,
+      "rolling_facilities": 1,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {},
+      "linked_news": []
+    },
+    {
+      "firm": "Nyrstar",
+      "score": 2,
+      "reasons": [
+        "+2   Listed (transparency)"
+      ],
+      "evidence_items": 1,
+      "items_2027": 0,
+      "items_2026_2028": 0,
+      "rolling_facilities": 0,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {
+        "listing": "Unlisted (private)",
+        "ticker": "—",
+        "market_cap_usd_bn": "~$15-20bn equity (private)",
+        "public_or_private": "Private",
+        "sanctions_status": "Clean (oversight ongoing — Mongolia case)",
+        "cost_curve_position": "—",
+        "primary_banker": "Multiple",
+        "debt_maturity_summary": "Rolling RCFs ~$70bn",
+        "hedge_stress": "—",
+        "inventory_evidence": "YES — Nyrstar smelters + LME warrants"
+      },
+      "linked_news": []
+    },
+    {
+      "firm": "Newmont",
+      "score": 1,
+      "reasons": [
+        "+1   Multiple deal types (sophistication)"
+      ],
+      "evidence_items": 12,
+      "items_2027": 0,
+      "items_2026_2028": 0,
+      "rolling_facilities": 3,
+      "news_mentions": 0,
+      "top_news_triggers": {},
+      "enrichment": {},
+      "linked_news": []
+    }
+  ]
+}
