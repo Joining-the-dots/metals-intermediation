@@ -545,110 +545,278 @@ function ValueChainPage({ data }) {
 function EvidencePage({ data }) {
   const [q, setQ] = useState("");
   const [type, setType] = useState("");
+  const [expFilter, setExpFilter] = useState("");
+  const [originFilter, setOriginFilter] = useState("");
+  const [expanded, setExpanded] = useState({});
   const firms = data?.firms || {};
   const types = data?.metadata?.evidence_types || [];
 
-  const all = useMemo(() => Object.entries(firms).flatMap(
-    ([firm, items]) => items.map(it => ({ ...it, firm }))
-  ), [firms]);
+  // Build per-firm summary
+  const firmRows = useMemo(() => {
+    return Object.entries(firms).map(([firm, items]) => {
+      const evTypes = [...new Set(items.map(it => it.type))].filter(Boolean);
+      const has2027 = items.some(it => it.expires_2027);
+      const expiriesNumeric = items.map(it => typeof it.expiry === "number" ? it.expiry : null).filter(x => x !== null);
+      const earliestExpiry = expiriesNumeric.length ? Math.min(...expiriesNumeric) : null;
+      const hasRolling = items.some(it => typeof it.expiry === "string" && /rolling/i.test(it.expiry));
+      const hasCurated = items.some(it => !it._source_origin || !it._source_origin.includes("scrape"));
+      const hasScrape = items.some(it => it._source_origin && it._source_origin.includes("scrape"));
+      return { firm, items, evTypes, has2027, earliestExpiry, hasRolling, hasCurated, hasScrape };
+    }).sort((a, b) => {
+      // sort: 2027 first, then by # items desc, then alpha
+      if (a.has2027 !== b.has2027) return b.has2027 - a.has2027;
+      if (b.items.length !== a.items.length) return b.items.length - a.items.length;
+      return a.firm.localeCompare(b.firm);
+    });
+  }, [firms]);
 
-  const filtered = all.filter(it => {
-    const hay = [it.firm, it.type, it.source, it.snippet, it.period].join(" ");
-    if (!matchesQuery(hay, q)) return false;
-    if (type && it.type !== type) return false;
+  const filtered = firmRows.filter(r => {
+    if (q) {
+      const hay = [r.firm, r.evTypes.join(" "),
+                   r.items.map(i => i.snippet || "").join(" "),
+                   r.items.map(i => i.source || "").join(" ")].join(" ");
+      if (!matchesQuery(hay, q)) return false;
+    }
+    if (type && !r.evTypes.includes(type)) return false;
+    if (expFilter === "2027" && !r.has2027) return false;
+    if (expFilter === "2026-2028") {
+      if (!r.earliestExpiry || r.earliestExpiry < 2026 || r.earliestExpiry > 2028) return false;
+    }
+    if (expFilter === "rolling" && !r.hasRolling) return false;
+    if (originFilter === "curated" && !r.hasCurated) return false;
+    if (originFilter === "scrape" && !r.hasScrape) return false;
     return true;
   });
+
+  const total2027 = firmRows.filter(r => r.has2027).length;
+  const totalItems = Object.values(firms).reduce((s, v) => s + v.length, 0);
+
+  const TYPE_COLOURS = {
+    "hedge": "bg-blue-100 text-blue-800",
+    "RCF": "bg-purple-100 text-purple-800",
+    "trade_finance": "bg-cyan-100 text-cyan-800",
+    "offtake": "bg-emerald-100 text-emerald-800",
+    "streaming_royalty": "bg-amber-100 text-amber-800",
+    "metal_leasing": "bg-yellow-100 text-yellow-800",
+    "M&A_bridge": "bg-rose-100 text-rose-800",
+    "structured_trade": "bg-indigo-100 text-indigo-800",
+    "warrant_backed": "bg-lime-100 text-lime-800",
+    "filing": "bg-slate-100 text-slate-700",
+    "back_to_back": "bg-pink-100 text-pink-800",
+    "DCT": "bg-fuchsia-100 text-fuchsia-800",
+    "existing_facility": "bg-teal-100 text-teal-800",
+    "inventory_finance": "bg-orange-100 text-orange-800",
+    "bond": "bg-violet-100 text-violet-800",
+  };
+  const tc = (t) => TYPE_COLOURS[t] || "bg-slate-100 text-slate-700";
 
   return (
     <div>
       <h2 className="text-2xl font-bold mb-2">Trade & Finance Evidence
-        <span className="text-slate-500 text-base"> ({all.length} items, {Object.keys(firms).length} firms)</span>
+        <span className="text-slate-500 text-base"> · {Object.keys(firms).length} firms · {totalItems} items</span>
+        {total2027 > 0 && <span className="ml-3 bg-amber-200 text-amber-900 text-sm rounded px-3 py-1">★ {total2027} firms with 2027 expiry</span>}
       </h2>
-      <p className="text-sm text-slate-500 mb-4">Curated from public filings (SEC EDGAR, LSE RNS, ASX, HKEX, SEDAR+) + issuer IR. Live scrape pipeline (<code>scrape_evidence.py</code>) extends this; run when egress allowlist or Chrome is open.</p>
+      <p className="text-sm text-slate-500 mb-4">Click any firm row to expand its evidence. Filter by deal type, expiry window, or origin.</p>
+
       <div className="flex gap-3 mb-1 flex-wrap">
-        <input className="flex-1 min-w-[300px] border border-slate-300 rounded px-3 py-2"
+        <input className="flex-1 min-w-[260px] border border-slate-300 rounded px-3 py-2"
                placeholder="Search firm, evidence, source… use AND / OR" value={q}
                onChange={e => setQ(e.target.value)} />
         <select className="border border-slate-300 rounded px-3 py-2" value={type}
                 onChange={e => setType(e.target.value)}>
-          <option value="">All evidence types</option>
+          <option value="">All deal types</option>
           {types.map(t => <option key={t} value={t}>{t}</option>)}
+        </select>
+        <select className="border border-slate-300 rounded px-3 py-2" value={expFilter}
+                onChange={e => setExpFilter(e.target.value)}>
+          <option value="">All expiries</option>
+          <option value="2027">★ 2027 only ({total2027})</option>
+          <option value="2026-2028">2026-2028 window</option>
+          <option value="rolling">Rolling facilities</option>
+        </select>
+        <select className="border border-slate-300 rounded px-3 py-2" value={originFilter}
+                onChange={e => setOriginFilter(e.target.value)}>
+          <option value="">All evidence</option>
+          <option value="curated">Curated only (high-detail)</option>
+          <option value="scrape">SEC scrape only</option>
         </select>
       </div>
       <SearchHelp />
-      <p className="text-sm text-slate-500 mb-2 mt-3">Showing {filtered.length} of {all.length}</p>
+      <p className="text-sm text-slate-500 mb-2 mt-3">Showing {filtered.length} of {firmRows.length} firms</p>
+
       <div className="bg-white border border-slate-200 rounded-lg overflow-hidden">
-        <table className="w-full text-sm">
-          <thead className="bg-slate-100 text-left">
-            <tr><th className="p-3">Firm</th><th className="p-3">Type</th><th className="p-3">Source</th><th className="p-3">Snippet</th><th className="p-3">Period</th></tr>
-          </thead>
-          <tbody>
-            {filtered.slice(0, 200).map((it, i) => (
-              <tr key={i} className="border-t hover:bg-amber-50">
-                <td className="p-3 font-medium whitespace-nowrap">{it.firm}</td>
-                <td className="p-3"><span className="bg-amber-100 text-amber-800 text-xs rounded px-2 py-0.5 whitespace-nowrap">{it.type}</span></td>
-                <td className="p-3 text-xs text-slate-700">
-                  <span className="block font-semibold">{it.source_type}</span>
-                  <a href={it.url} className="text-blue-700 hover:underline" target="_blank" rel="noreferrer">{it.source}</a>
-                </td>
-                <td className="p-3 text-sm text-slate-700">{it.snippet}</td>
-                <td className="p-3 text-xs text-slate-500 whitespace-nowrap">{it.period}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
+        <div className="grid grid-cols-12 gap-3 bg-slate-100 text-xs font-semibold text-slate-600 uppercase tracking-wider px-4 py-3 border-b">
+          <div className="col-span-3">Firm</div>
+          <div className="col-span-1 text-center">Items</div>
+          <div className="col-span-5">Deal Types</div>
+          <div className="col-span-2">Earliest Expiry</div>
+          <div className="col-span-1 text-center">Detail</div>
+        </div>
+        {filtered.slice(0, 250).map(r => {
+          const isOpen = expanded[r.firm];
+          return (
+            <div key={r.firm} className={`border-b ${r.has2027 ? 'bg-amber-50' : 'bg-white'}`}>
+              <div className={`grid grid-cols-12 gap-3 px-4 py-3 cursor-pointer ${r.has2027 ? 'hover:bg-amber-100' : 'hover:bg-slate-50'}`}
+                   onClick={() => setExpanded({...expanded, [r.firm]: !isOpen})}>
+                <div className="col-span-3 font-semibold text-sm flex items-center">
+                  {r.has2027 && <span className="text-amber-700 mr-1">★</span>}
+                  {r.firm}
+                </div>
+                <div className="col-span-1 text-center text-sm font-medium">{r.items.length}</div>
+                <div className="col-span-5 flex flex-wrap gap-1">
+                  {r.evTypes.map(t => <span key={t} className={`text-xs rounded px-2 py-0.5 ${tc(t)}`}>{t}</span>)}
+                </div>
+                <div className="col-span-2 text-xs">
+                  {r.has2027 ? <span className="bg-amber-300 text-amber-900 font-bold rounded px-2 py-0.5">2027 ★</span> :
+                   r.earliestExpiry ? <span>{r.earliestExpiry}</span> :
+                   r.hasRolling ? <span className="text-slate-500">Rolling</span> :
+                   <span className="text-slate-400">—</span>}
+                </div>
+                <div className="col-span-1 text-center text-slate-400">{isOpen ? '▼' : '▶'}</div>
+              </div>
+
+              {isOpen && (
+                <div className="bg-slate-50 px-4 py-3 border-t border-slate-200">
+                  <table className="w-full text-xs">
+                    <thead>
+                      <tr className="text-slate-500">
+                        <th className="text-left pb-2 pr-3">Type</th>
+                        <th className="text-left pb-2 pr-3">Source</th>
+                        <th className="text-left pb-2 pr-3">Snippet</th>
+                        <th className="text-left pb-2 pr-3">Period</th>
+                        <th className="text-left pb-2">Expiry</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {r.items.map((it, i) => (
+                        <tr key={i} className="border-t border-slate-200">
+                          <td className="py-2 pr-3 align-top"><span className={`text-xs rounded px-2 py-0.5 ${tc(it.type)}`}>{it.type}</span></td>
+                          <td className="py-2 pr-3 align-top">
+                            <div className="font-semibold text-slate-700">{it.source_type}</div>
+                            <a href={it.url} className="text-blue-700 hover:underline" target="_blank" rel="noreferrer">{(it.source || "").substring(0,80)}</a>
+                          </td>
+                          <td className="py-2 pr-3 align-top text-slate-700">{it.snippet}</td>
+                          <td className="py-2 pr-3 align-top text-slate-500">{it.period}</td>
+                          <td className="py-2 align-top">{it.expiry !== undefined ?
+                            <span className={it.expires_2027 ? "font-bold bg-amber-300 text-amber-900 rounded px-2 py-0.5" : ""}>{String(it.expiry)}</span>
+                            : <span className="text-slate-400">—</span>}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
+            </div>
+          );
+        })}
       </div>
+      {filtered.length > 250 && <p className="text-xs text-slate-500 mt-2">Showing first 250 firms; refine filters to narrow.</p>}
     </div>
   );
 }
 
 function NewsPage({ data }) {
   const items = data?.items || [];
+  const topFirms = data?.top_firms || [];
+  const meta = data?.metadata || {};
   const [q, setQ] = useState("");
   const [trigger, setTrigger] = useState("");
+  const [firm, setFirm] = useState("");
+  const [minScore, setMinScore] = useState(0);
+
+  const allTriggers = useMemo(() => [...new Set(items.flatMap(it => it.triggers || []))].sort(), [items]);
+  const allFirms = useMemo(() => [...new Set(items.flatMap(it => it.firms || []))].sort(), [items]);
+
   const filtered = items.filter(it => {
-    const hay = [it.title, it.summary, (it.firms || []).join(" "), (it.triggers || []).join(" ")].join(" ");
+    const hay = [it.title, it.description, (it.firms || []).join(" "), (it.triggers || []).join(" ")].join(" ");
     if (!matchesQuery(hay, q)) return false;
     if (trigger && !(it.triggers || []).includes(trigger)) return false;
+    if (firm && !(it.firms || []).includes(firm)) return false;
+    if ((it.score || 0) < minScore) return false;
     return true;
   });
-  const allTriggers = [...new Set(items.flatMap(it => it.triggers || []))];
 
   return (
     <div>
-      <h2 className="text-2xl font-bold mb-2">News Feed <span className="text-slate-500 text-base">({items.length})</span></h2>
-      <p className="text-sm text-slate-500 mb-4">RSS feed from top metals news sources, entity-tagged to firms in DB and scored on deal-trigger taxonomy. Run <code>news_pipeline.py</code> (cron 1-3hr) to refresh.</p>
+      <h2 className="text-2xl font-bold mb-2">News Feed <span className="text-slate-500 text-base">({items.length} items, {meta.unique_firms_mentioned || 0} firms mentioned)</span></h2>
+      <p className="text-sm text-slate-500 mb-4">{meta.source ? `Built ${meta.built} from ${meta.source}` : 'Refresh by running news_pipeline.py.'}</p>
+
       {items.length === 0 ? (
         <div className="bg-amber-50 border border-amber-200 rounded p-4 text-sm">
           <p className="font-semibold">No news loaded yet.</p>
-          <p className="mt-1">Run <code>cd github_package && pip install feedparser --break-system-packages && python news_pipeline.py</code> to populate <code>data/news_feed.json</code>.</p>
+          <p className="mt-1">Use the news pipeline to populate <code>data/news_feed.json</code>.</p>
         </div>
       ) : (
         <>
-          <div className="flex gap-3 mb-1">
-            <input className="flex-1 border border-slate-300 rounded px-3 py-2"
-                   placeholder="Filter news… use AND / OR" value={q}
+          <div className="grid grid-cols-3 gap-4 mb-4">
+            <div className="bg-white border border-slate-200 rounded-lg p-3">
+              <p className="text-xs text-slate-500">Items</p>
+              <p className="text-2xl font-bold">{items.length}</p>
+            </div>
+            <div className="bg-white border border-slate-200 rounded-lg p-3">
+              <p className="text-xs text-slate-500">Firms mentioned</p>
+              <p className="text-2xl font-bold">{meta.unique_firms_mentioned || allFirms.length}</p>
+            </div>
+            <div className="bg-white border border-slate-200 rounded-lg p-3">
+              <p className="text-xs text-slate-500">Triggers tagged</p>
+              <p className="text-2xl font-bold">{allTriggers.length}</p>
+            </div>
+          </div>
+
+          {topFirms.length > 0 && (
+            <div className="bg-white border border-slate-200 rounded-lg p-4 mb-4">
+              <h3 className="text-sm font-semibold mb-2">Top firms by mention count</h3>
+              <div className="flex flex-wrap gap-2">
+                {topFirms.slice(0, 12).map(f => (
+                  <button key={f.firm} onClick={() => setFirm(f.firm)}
+                    className={`text-xs rounded px-2 py-1 ${firm === f.firm ? 'bg-amber-300 text-amber-900' : 'bg-slate-100 hover:bg-amber-100'}`}>
+                    {f.firm} <span className="text-slate-500">({f.mentions})</span>
+                  </button>
+                ))}
+                {firm && <button onClick={() => setFirm('')} className="text-xs rounded px-2 py-1 bg-rose-100 hover:bg-rose-200 text-rose-700">Clear ✕</button>}
+              </div>
+            </div>
+          )}
+
+          <div className="flex gap-3 mb-1 flex-wrap">
+            <input className="flex-1 min-w-[200px] border border-slate-300 rounded px-3 py-2"
+                   placeholder="Filter news — title, description, firm, trigger… AND / OR" value={q}
                    onChange={e => setQ(e.target.value)} />
+            <select className="border border-slate-300 rounded px-3 py-2" value={firm}
+                    onChange={e => setFirm(e.target.value)}>
+              <option value="">All firms ({allFirms.length})</option>
+              {allFirms.slice(0, 80).map(f => <option key={f} value={f}>{f}</option>)}
+            </select>
             <select className="border border-slate-300 rounded px-3 py-2" value={trigger}
                     onChange={e => setTrigger(e.target.value)}>
               <option value="">All triggers</option>
               {allTriggers.map(t => <option key={t} value={t}>{t}</option>)}
             </select>
+            <select className="border border-slate-300 rounded px-3 py-2" value={minScore}
+                    onChange={e => setMinScore(parseInt(e.target.value))}>
+              <option value={0}>Any score</option>
+              <option value={3}>Score 3+</option>
+              <option value={5}>Score 5+ (high signal)</option>
+              <option value={8}>Score 8+ (strongest)</option>
+            </select>
           </div>
           <SearchHelp />
-          <p className="text-sm text-slate-500 mb-2 mt-3">Showing {filtered.length}</p>
+          <p className="text-sm text-slate-500 mb-2 mt-3">Showing {filtered.length} of {items.length}</p>
           <div className="flex flex-col gap-3">
-            {filtered.slice(0, 100).map((it, i) => (
-              <div key={i} className="bg-white border border-slate-200 rounded-lg p-4">
-                <div className="flex justify-between items-start">
-                  <h3 className="font-semibold"><a href={it.url} className="text-blue-700 hover:underline" target="_blank" rel="noreferrer">{it.title}</a></h3>
-                  <span className="text-xs text-slate-500 whitespace-nowrap ml-2">{it.published}</span>
+            {filtered.slice(0, 200).map((it, i) => (
+              <div key={i} className="bg-white border border-slate-200 rounded-lg p-4 hover:shadow">
+                <div className="flex justify-between items-start gap-3">
+                  <h3 className="font-semibold flex-1"><a href={it.url} className="text-blue-700 hover:underline" target="_blank" rel="noreferrer">{it.title}</a></h3>
+                  <div className="flex flex-col items-end">
+                    <span className="text-xs text-slate-500 whitespace-nowrap">{it.pubDate}</span>
+                    <span className="text-xs bg-amber-100 text-amber-900 rounded px-2 py-0.5 mt-1">score {it.score || 0}</span>
+                  </div>
                 </div>
                 <p className="text-xs text-slate-500 mt-1">{it.source}</p>
-                <p className="text-sm text-slate-700 mt-2">{it.summary}</p>
+                <p className="text-sm text-slate-700 mt-2">{it.description}</p>
                 <div className="flex flex-wrap gap-1 mt-2">
-                  {(it.firms || []).map(f => <span key={f} className="bg-emerald-100 text-emerald-800 text-xs rounded px-2 py-0.5">{f}</span>)}
-                  {(it.triggers || []).map(t => <span key={t} className="bg-rose-100 text-rose-800 text-xs rounded px-2 py-0.5">{t}</span>)}
+                  {(it.firms || []).map(f => <span key={f} onClick={() => setFirm(f)} className="cursor-pointer bg-emerald-100 hover:bg-emerald-200 text-emerald-800 text-xs rounded px-2 py-0.5">{f}</span>)}
+                  {(it.triggers || []).map(t => <span key={t} onClick={() => setTrigger(t)} className="cursor-pointer bg-rose-100 hover:bg-rose-200 text-rose-800 text-xs rounded px-2 py-0.5">{t}</span>)}
                 </div>
               </div>
             ))}
